@@ -1,15 +1,7 @@
 {
   "hooks": {
-    "SessionStart": [
-      {
-        "matcher": "startup|resume|clear|compact",
-        "hooks": [
-          {
-            "type": "command",
-            "command": "printf 'Diazverso: em pedidos do canal, leia %s antes de agir. Em retomadas, consulte projeto, etapa, revisão e aprovações no Content Lab. Abra só a skill da ação na tabela. Ao delegar, envie esse estado e a rota.\\n' \"${CLAUDE_PLUGIN_ROOT}/skills/diazverso/SKILL.md\""
-          }
-        ]
-      }
+    "PreToolUse": [
+      { "matcher": "mcp__.*content-lab__(creative_write|script_edit|stage_approve|render_start|motion_kit)", "hooks": [{ "type": "command", "command": "node", "args": ["${CLAUDE_PLUGIN_ROOT}/hooks/regras.mjs"], "timeout": 5 }] }
     ]
   }
 }

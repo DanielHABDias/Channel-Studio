@@ -9,5 +9,6 @@
       "source": "./",
       "description": "Regras, fluxo e skills do canal Diazverso, com produção pelo Content Lab."
     }
-  ]
+  ],
+  "description": "Plugin do canal Diazverso."
 }

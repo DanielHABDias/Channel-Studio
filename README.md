@@ -1,47 +1,49 @@
 # Diazverso
 
-Plugin para pesquisar pautas, criar e revisar roteiros, organizar Google Docs/Sheets, preparar thumbnails e Nox, planejar edição Remotion e entregar um kit para publicação manual.
+Plugin do canal Diazverso para Claude: pesquisa, embalagem, roteiro, mídia, edição, revisão, Shorts e posts. A produção acontece no [Content Lab](https://github.com/DanielHABDias/ContentLab), que tem o próprio plugin.
 
-## Uso
-
-A skill de entrada é [diazverso](skills/diazverso/SKILL.md): regras do canal, fluxo e qual skill abrir. A produção acontece pelo Content Lab via MCP ([diazverso-contentlab](skills/diazverso-contentlab/SKILL.md)). Peça “vamos criar um vídeo para o Diazverso”. A skill de entrada traz as regras de contexto e a tabela de qual skill abrir.
-
-## Requisitos
-
-- Google Drive, Docs e Sheets conectados para operações nesses serviços.
-- Executor com Python para os utilitários locais; Node, React, Remotion e, para as cenas 3D, `@remotion/three`, `three` e `@react-three/fiber` no projeto de edição (o Content Lab já traz todos); FFmpeg para inspeção audiovisual.
-- Ferramenta de imagem para gerar artes e acesso às mídias com direitos conferidos.
-
-As skills não fornecem essas conexões nem instalam dependências automaticamente. A edição é feita no Content Lab (app separado e neutro), pelo MCP: o kit de motion é dele, e este plugin traz as regras do canal e o pacote do Nox, importado em cada projeto com `character_import`.
-
-Nox canônico está em `assets/brand/nox/Nox.png`. Os SFX do kit ficam em `assets/sfx/motion/` (guia em `skills/diazverso-motion/references/som.md`). Fundos procedurais HQ dispensam imagens adicionais.
-
-## Instalação e manutenção
-
-No Claude Code, o plugin traz `.claude-plugin/plugin.json` e um gancho de início de sessão (`hooks/hooks.json`). Esse gancho injeta as regras da skill de entrada em toda conversa, então a IA as segue mesmo sem ter acionado uma skill:
+## Instalar
 
 ```bash
 claude plugin marketplace add DanielHABDias/DiazVerso-Plugin
 claude plugin install diazverso@diazverso
 ```
 
-O manifesto portátil é `plugin.json`; o catálogo `.agents/plugins/marketplace.json` permite instalar pelo repositório em clientes compatíveis.
+Instale também o plugin `contentlab`, que liga o app ao Claude.
 
-No Codex, adicione o catálogo e instale o plugin:
+## Usar
 
-```bash
-codex plugin marketplace add DanielHABDias/DiazVerso-Plugin
-codex plugin add diazverso@diazverso
-```
+Peça em linguagem comum: "vamos criar um vídeo sobre o Knull", "ajusta só a thumbnail B", "revisa a edição do VD_0012". A skill [diazverso](skills/diazverso/SKILL.md) tem as regras do canal e diz qual outra abrir.
 
-No cliente com interface de plugins, adicione o marketplace pelo link https://github.com/DanielHABDias/DiazVerso-Plugin e selecione Diazverso. Inicie uma nova conversa após a instalação. Repositórios privados exigem acesso GitHub autenticado.
+**Comandos com fluxo definido.** Cada um para nos pontos de decisão e espera você escolher:
 
-No ChatGPT com importação de workspace, um administrador usa Plugins → Adicionar → Importar marketplace, informa o mesmo repositório e deixa o caminho vazio. A disponibilidade desse fluxo depende da conta/cliente; colar um link na conversa não instala automaticamente.
+| Comando | Fluxo |
+| --- | --- |
+| `/diazverso:criar-video [tema]` | Temas, tese, títulos, roteiro, mídia, narração, edição, render |
+| `/diazverso:criar-short [origem]` | Trechos ou tema, título, edição vertical, render |
+| `/diazverso:continuar [ID]` | Retomar da etapa em que parou |
 
-Referências oficiais: [empacotamento e marketplaces](https://developers.openai.com/plugins/build/plugins) · [importação GitHub](https://help.openai.com/en/articles/20001504-importing-and-syncing-plugin-marketplaces-from-github). O onboarding confere as capacidades presentes. No Codex e no ChatGPT, a skill de entrada orienta o trabalho quando acionada. No Claude Code, o gancho de sessão aponta para ela e o agente `diazverso-producao` a carrega ao receber uma delegação.
+| Skill | Para |
+| --- | --- |
+| `diazverso` | Regras do canal e rota |
+| `producao` | Início, retomada, render, entrega, Drive, métricas |
+| `pesquisa` | Pauta, tese e fontes |
+| `embalagem` | Título e thumbnail |
+| `roteiro` | Longo e Short |
+| `midia` | Cenas, imagens, trilha e direitos |
+| `edicao` | Beats, cenas, Nox, som e legenda |
+| `revisao` | Roteiro, embalagem e edição |
+| `shorts` | Cortes e Shorts do zero |
+| `posts` | Posts 1:1 |
 
-Na pasta de produção, configure uma instrução persistente no `AGENTS.md` (Codex) ou `CLAUDE.md` (Claude Code) para acionar a skill de entrada, consultar o projeto no Content Lab e ler a rota da ação. Mantenha o estado da produção no Content Lab. Em edição do plugin, siga a [manutenção](skills/diazverso-manutencao/SKILL.md) até a sincronização das versões.
+Agentes: `pesquisador`, `midia`, `editor` (um capítulo por vez) e `revisor` (só leitura).
 
-`scripts/validate_plugin.py` confere estrutura, referências, assets, sintaxe e mapa. `scripts/build_plugin.py --output /caminho/fora/do/repositorio/diazverso.zip` gera o pacote. Essas ferramentas de manutenção não integram o ZIP instalado.
+## Regras travadas
 
-[Manutenção de skills](skills/diazverso-manutencao/SKILL.md) · [Licenças e atribuições](THIRD_PARTY_NOTICES.md)
+Um gancho confere as chamadas ao Content Lab. **Recusa:** roteiro que não termina em "falou", fonte citada na fala, Short com título B, longo sem B, render sem Nox, sem trilha ou sem tela final de 15 a 20 s. **Pergunta a você:** poucas chamadas ou número diferente de cenas com som original. `DIAZVERSO_REGRAS=0` desliga, para usar o app em outro canal.
+
+## Requisitos
+
+Content Lab, Python 3 e FFmpeg. Google Drive, Docs e Sheets são opcionais. O plugin nunca publica nem agenda vídeos.
+
+[Licenças e atribuições](THIRD_PARTY_NOTICES.md)
