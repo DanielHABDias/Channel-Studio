@@ -2,7 +2,8 @@
 
 ## Voz
 
-1. **Preferida:** a voz do criador, gravada ou clonada a partir de amostra com consentimento registrado.
+1. **Preferida:** a voz do criador gravada. Respiro, risada e mudança de tom ficam.
+   A voz clonada dele, com consentimento registrado, é a alternativa: gerar por bloco, com a intenção de cada um, e refazer o que sair sem emoção.
 2. **Alternativa aprovada pelo criador:** voz sintética de licença comercial, escolhida uma vez e mantida no canal. Usar a mesma voz em todos os vídeos de uma série.
 3. Voz sintética nunca imita uma pessoa real sem consentimento dela.
 

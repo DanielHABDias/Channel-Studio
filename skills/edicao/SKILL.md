@@ -57,6 +57,14 @@ Passagem: `fluida` na mesma cena; `empurrar` entre tipos diferentes; `janela` no
 - Repetir composição para dar continuidade; mudar quando muda a ideia.
 - A abertura prova a promessa em 30 s.
 
+## Dinâmico sem picotar
+
+- **Desenhar a energia do capítulo antes dos beats:** sobe, golpe, respira. Dois capítulos seguidos não têm o mesmo desenho.
+- **Cortar na ação**, no olhar ou na palavra, não no relógio. Som da cena seguinte pode entrar antes da imagem.
+- **Um momento por capítulo** que ninguém espera: silêncio, plano parado, volta de uma imagem com outro sentido, piada visual sem fala.
+- Efeito repetido perde força: a mesma transição chamativa, no máximo duas vezes por vídeo.
+- Variar a abertura em relação aos últimos vídeos.
+
 ## Abrir só quando precisar
 
 | Dúvida | Referência |

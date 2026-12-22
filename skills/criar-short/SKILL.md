@@ -15,5 +15,5 @@ Antes: ler `${CLAUDE_PLUGIN_ROOT}/skills/diazverso/SKILL.md` e `${CLAUDE_PLUGIN_
 4. Corte: narração do longo nos tempos reais. Do zero: skill `roteiro`, agente `revisor` e **PARAR** para aprovar o texto e definir quem narra.
 5. Transcrever o áudio do Short com `large-v3`.
 6. Agente `editor`: o Short inteiro, em vertical.
-7. Agente `revisor`: edição. Corrigir. **PARAR:** liberar o render.
+7. Agente `revisor`: edição e cara de IA. Corrigir. **PARAR:** liberar o render.
 8. `render_start`, avisar e encerrar o turno. Quando ele voltar: duração, legenda, som e entrega.

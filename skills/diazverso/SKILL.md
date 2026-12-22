@@ -31,7 +31,7 @@ Pedido de vídeo novo, Short novo ou retomada, mesmo sem o comando: ler `${CLAUD
 | Shorts | `shorts` |
 | Posts 1:1 | `posts` |
 
-Cena nova no **código** do kit: skill `cenas` do plugin do Content Lab.
+Abertura ou momento 3D especial, pontual, em vídeo: `cutscene` do plugin `cinema`. Cena nova no **código** do kit: skill `cenas` do plugin do Content Lab.
 
 ## Delegar
 

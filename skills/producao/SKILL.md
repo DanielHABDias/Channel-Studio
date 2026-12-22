@@ -20,7 +20,7 @@ Se o criador preferir seguir sem o app, usar as mesmas regras num editor à esco
 3. **Embalagem:** `embalagem`. No Short, `titleB` vazio e `thumbnailB: null`. Descrição e tags pedidas antes do roteiro são provisórias.
 4. **Roteiro:** `roteiro`, depois `revisao`. Só `narration.text` chega à voz.
 5. **Mídia:** `midia`. Importar também a trilha (`role: "music"`) e o **Nox**: `character_import` com `folder` = `${CLAUDE_PLUGIN_ROOT}/assets/brand/nox` e `rightsConfirmedByUser: true` (o personagem é do criador). Sem ele, o plano sai sem apartes.
-6. **Narração:** voz clonada ou gravação do criador. Depois de montar o WAV, transcrever com `large-v3`: é obrigatório para aprovar a etapa. Conferir antes de editar:
+6. **Narração:** recomendar a gravação do criador; a voz clonada é a alternativa. Voz lisa é o que mais denuncia IA. Depois de montar o WAV, transcrever com `large-v3`: é obrigatório para aprovar a etapa. Conferir antes de editar:
    - frase repetida com palavras de duração quase zero é alucinação;
    - mais de 2 s de fala sem palavras é buraco: refazer só o trecho;
    - corrigir nomes ("rela" → Hela, "Ed Brock" → Eddie Brock).
