@@ -81,6 +81,11 @@ for f in [*ROOT.glob("*.json"), *(ROOT / ".claude-plugin").glob("*.json"), *(ROO
     json.loads(f.read_text("utf-8"))
 
 assert len(agentes) == 22
+editor = (ROOT/"agents/editor-audiovisual.md").read_text("utf-8")
+for name in ("remotion","hyperframes","three-js","retro-ps2","motion-design"):
+    assert f"skills/{name}/SKILL.md" in editor
+for name in ("shorts","remotion","hyperframes","three-js","revisao-audiovisual"):
+    assert "../edicao-av/SKILL.md" in (ROOT/"skills"/name/"SKILL.md").read_text("utf-8")
 for role, skill in (("editor-audiovisual","edicao-av"),("revisor-audiovisual","revisao-audiovisual")):
     agent = (ROOT/"agents"/(role+".md")).read_text("utf-8")
     assert f"skills/{skill}/SKILL.md" in agent and "skills/motion-design/SKILL.md" in agent

@@ -10,6 +10,11 @@ import re
 from pathlib import Path
 
 
+def validate_dimensions(w, h):
+    if any(type(x) is not int or x <= 0 for x in (w,h)) or w % 2 or h % 2 or (w * 9 != h * 16 and w * 16 != h * 9):
+        raise ValueError("Expected even 16:9 or 9:16 output dimensions")
+
+
 def validate(data: dict) -> dict:
     if not isinstance(data, dict):
         raise ValueError("Composition props must be an object")
@@ -25,13 +30,11 @@ def validate(data: dict) -> dict:
         raise ValueError("Invalid production ID")
     if not isinstance(data["script_version"], str) or not data["script_version"].strip():
         raise ValueError("Missing approved script version")
-    if any(type(data[k]) is not int or data[k] <= 0 for k in ("fps", "width", "height", "duration_frames")):
+    if any(type(data[k]) is not int or data[k] <= 0 for k in ("fps", "duration_frames")):
         raise ValueError("Frame dimensions, FPS and duration must be positive integers")
     if data["fps"] > 120:
         raise ValueError("Unsupported FPS")
-    expected = (1080, 1920) if kind == "SHORT" else (1920, 1080)
-    if (data["width"], data["height"]) != expected:
-        raise ValueError("Output must use the selected HD profile dimensions")
+    validate_dimensions(data["width"], data["height"])
     output = data["output"]
     if not isinstance(output, dict) or set(output) != {"basename", "container", "video_codec"}:
         raise ValueError("Invalid output configuration")

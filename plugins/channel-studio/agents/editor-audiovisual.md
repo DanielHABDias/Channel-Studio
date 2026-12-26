@@ -1,6 +1,6 @@
 ---
 name: editor-audiovisual
-description: "Construir e renderizar cenas originais."
+description: "Construir animações e vídeos explicativos ou convencionais em JavaScript ou TypeScript."
 model: sonnet
 ---
 
@@ -11,3 +11,5 @@ Quando houver continuidade gráfica, abra [motion-design](../skills/motion-desig
 Para atuação animada escolha sob demanda [2D](../skills/animacao-2d/SKILL.md) ou [3D](../skills/animacao-3d/SKILL.md) conforme o projeto. Mantenha a direção da sequência com o editor para preservar a continuidade e evitar repassar o mesmo contexto.
 
 Abra [diagramas animados](../skills/diagramas-animados/SKILL.md) para explicar sistemas e [3D retrô](../skills/retro-ps2/SKILL.md) apenas se a direção pedir esse acabamento.
+
+O mesmo editor implementa a composição responsiva nos dois formatos. Selecione [Remotion](../skills/remotion/SKILL.md) para React, [HyperFrames](../skills/hyperframes/SKILL.md) para HTML ou [Three.js](../skills/three-js/SKILL.md) para o plano 3D, combinando apenas o necessário.
