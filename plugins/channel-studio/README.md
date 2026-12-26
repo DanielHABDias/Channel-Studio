@@ -1,0 +1,30 @@
+# Channel Studio Plugin
+No Claude Code, peça uma entrega específica ou use /channel-studio:setup e /channel-studio:analise-de-referencias. Consulte o [escopo](ESCOPO.md).
+
+- [DiazVerso](canais/diazverso/diazverso_contexto.md)
+- [Programação e IA](canais/programacao-ia/programacao-ia_contexto.md)
+- [Animação](canais/animacao/animacao_contexto.md)
+
+## Especialistas e entradas
+- [estrategista-de-temas](agents/estrategista-de-temas.md) → [estrategia-de-temas](skills/estrategia-de-temas/SKILL.md)
+- [pesquisador](agents/pesquisador.md) → [pesquisa](skills/pesquisa/SKILL.md)
+- [roteirista](agents/roteirista.md) → [roteiro](skills/roteiro/SKILL.md)
+- [checador-de-fatos](agents/checador-de-fatos.md) → [checagem-de-fatos](skills/checagem-de-fatos/SKILL.md)
+- [revisor-de-roteiro](agents/revisor-de-roteiro.md) → [revisao-de-roteiro](skills/revisao-de-roteiro/SKILL.md)
+- [diretor-de-identidade-visual](agents/diretor-de-identidade-visual.md) → [identidade-visual](skills/identidade-visual/SKILL.md)
+- [especialista-em-titulos](agents/especialista-em-titulos.md) → [titulos](skills/titulos/SKILL.md)
+- [especialista-em-thumbnails](agents/especialista-em-thumbnails.md) → [thumbnails](skills/thumbnails/SKILL.md)
+- [especialista-em-descricoes](agents/especialista-em-descricoes.md) → [descricoes](skills/descricoes/SKILL.md)
+- [especialista-em-tags](agents/especialista-em-tags.md) → [tags-e-hashtags](skills/tags-e-hashtags/SKILL.md)
+- [especialista-em-midia](agents/especialista-em-midia.md) → [pesquisa-de-midia](skills/pesquisa-de-midia/SKILL.md)
+- [diretor-de-narracao](agents/diretor-de-narracao.md) → [narracao](skills/narracao/SKILL.md)
+- [designer-de-audio-e-musica](agents/designer-de-audio-e-musica.md) → [design-de-som](skills/design-de-som/SKILL.md)
+- [editor-audiovisual](agents/editor-audiovisual.md) → [edicao-av](skills/edicao-av/SKILL.md)
+- [especialista-em-shorts](agents/especialista-em-shorts.md) → [shorts](skills/shorts/SKILL.md)
+- [especialista-em-posts](agents/especialista-em-posts.md) → [posts](skills/posts/SKILL.md)
+- [revisor-audiovisual](agents/revisor-audiovisual.md) → [revisao-audiovisual](skills/revisao-audiovisual/SKILL.md)
+- [revisor-de-publicacao](agents/revisor-de-publicacao.md) → [revisao-de-publicacao](skills/revisao-de-publicacao/SKILL.md)
+- [gestor-de-publicacao](agents/gestor-de-publicacao.md) → [publicacao-multiplataforma](skills/publicacao-multiplataforma/SKILL.md)
+- [analista-de-desempenho](agents/analista-de-desempenho.md) → [analise-de-desempenho](skills/analise-de-desempenho/SKILL.md)
+- [consultor-audiovisual](agents/consultor-audiovisual.md) → [consultoria-audiovisual](skills/consultoria-audiovisual/SKILL.md)
+- [analista-de-referencias](agents/analista-de-referencias.md) → [analise-de-referencias](skills/analise-de-referencias/SKILL.md)

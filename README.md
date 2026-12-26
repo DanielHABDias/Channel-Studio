@@ -1,49 +1,22 @@
-# Diazverso
+# Channel Studio
+Estúdio de produção para canais independentes. O [Channel Studio Plugin](plugins/channel-studio/README.md) inclui os pacotes no diretório instalado para que também funcionem fora deste repositório.
 
-Plugin do canal Diazverso para Claude: pesquisa, embalagem, roteiro, mídia, edição, revisão, Shorts e posts. A produção acontece no [Content Lab](https://github.com/DanielHABDias/ContentLab), que tem o próprio plugin.
-
-## Instalar
-
-```bash
+## Instalação no Claude Code após merge
+```sh
 claude plugin marketplace add DanielHABDias/DiazVerso-Plugin
-claude plugin install diazverso@diazverso
+claude plugin install channel-studio@channel-studio
 ```
+Em instalação anterior registre origem e escopo, desative diazverso@diazverso e remova apenas o catálogo antigo diazverso após confirmar que não serve outros plugins. Refaça a adição e instalação acima no mesmo escopo. Reinicie a sessão e confira /channel-studio:setup e os agentes. Para reverter use checkout separado de bef5f31 como marketplace local, sem alterar projetos.
 
-Instale também o plugin `contentlab`, que liga o app ao Claude.
+## Migração futura
+Com autorização, renomear o mesmo repositório para Channel-Studio, atualizar repository no manifesto, remotes, instruções e fontes privadas. Testar acesso por SSH/HTTPS com conta autorizada e reinstalar o catálogo com nova origem conservando seu identificador. Não depender de redirecionamento. [Acervo](historico/README.md) fora do pacote.
 
-## Usar
+## Produção
+Para iniciar, escolher canal e objetivo, pesquisar, aprovar promessa e roteiro, produzir, revisar e entregar. Para retomar conferir última versão e aprovações, para Short usar shorts, para peça avulsa ir direto à skill. Exemplo de teste independente em programacao-ia — criar Short em inglês sobre um erro reproduzível, capa e descrição, conferir voz autorizada e ausência de mascote. Repetir em animacao com história original PT-BR e testar separadamente um post DiazVerso.
 
-Peça em linguagem comum: "vamos criar um vídeo sobre o Knull", "ajusta só a thumbnail B", "revisa a edição do VD_0012". A skill [diazverso](skills/diazverso/SKILL.md) tem as regras do canal e diz qual outra abrir.
+Lotes opcionais por canal e etapa. Durante o dia priorizar Roblox e deixar renders, transcrição e extração pesados para janela noturna autorizada. Separar saídas por ID e revisão, verificar espaço e energia, limitar concorrência, registrar falhas por item e retomar apenas incompletos. Nenhum agendamento instalado.
 
-**Comandos com fluxo definido.** Cada um para nos pontos de decisão e espera você escolher:
+Para comparar fluxos use o mesmo prompt, vídeo, ativos, modelo, cache, fps e resolução. Isole ferramentas em sessões separadas. Registre tokens por modelo, chamadas, revisões, tempo humano e render local, tamanho, reabertura, legibilidade, ritmo, sincronia, variedade e aderência em avaliação cega. Uma amostra é indicativa.
 
-| Comando | Fluxo |
-| --- | --- |
-| `/diazverso:criar-video [tema]` | Temas, tese, títulos, roteiro, mídia, narração, edição, render |
-| `/diazverso:criar-short [origem]` | Trechos ou tema, título, edição vertical, render |
-| `/diazverso:continuar [ID]` | Retomar da etapa em que parou |
-
-| Skill | Para |
-| --- | --- |
-| `diazverso` | Regras do canal e rota |
-| `producao` | Início, retomada, render, entrega, Drive, métricas |
-| `pesquisa` | Pauta, tese e fontes |
-| `embalagem` | Título e thumbnail |
-| `roteiro` | Longo e Short |
-| `midia` | Cenas, imagens, trilha e direitos |
-| `edicao` | Beats, cenas, Nox, som e legenda |
-| `revisao` | Roteiro, embalagem e edição |
-| `shorts` | Cortes e Shorts do zero |
-| `posts` | Posts 1:1 |
-
-Agentes: `pesquisador`, `midia`, `editor` (um capítulo por vez) e `revisor` (só leitura).
-
-## Regras travadas
-
-Um gancho confere as chamadas ao Content Lab. **Recusa:** roteiro que não termina em "falou", fonte citada na fala, Short com título B, longo sem B, render sem Nox, sem trilha ou sem tela final de 15 a 20 s. **Pergunta a você:** poucas chamadas ou número diferente de cenas com som original. `DIAZVERSO_REGRAS=0` desliga, para usar o app em outro canal.
-
-## Requisitos
-
-Content Lab, Python 3 e FFmpeg. Google Drive, Docs e Sheets são opcionais. O plugin nunca publica nem agenda vídeos.
-
-[Licenças e atribuições](THIRD_PARTY_NOTICES.md)
+## Reuso
+Preservados scripts e licenças internos. Candidatos vistos no GitHub em dezembro de 2026 incluem [Watch](https://github.com/bradautomates/claude-video), [ÍRIS](https://github.com/HiveControlAgents/iris) e [Video Deconstructor](https://github.com/shivam098/video-deconstructor) com metadados MIT, [HyperFrames](https://github.com/heygen-com/hyperframes) Apache-2.0 e [skills Remotion](https://github.com/remotion-dev/skills) sem licença detectada na consulta. Preferir binários locais para amostragem simples. Nenhum pacote externo incorporado. Antes de adotar conferir versão, licença do artefato, manutenção, scripts de instalação, envio de mídia, integração Claude Code, custo e cobertura contra amostra conhecida.

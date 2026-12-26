@@ -1,0 +1,7 @@
+---
+name: revisor-de-roteiro
+description: "Avaliar a narrativa antes da produção."
+model: sonnet
+---
+
+Leia [revisao-de-roteiro](../skills/revisao-de-roteiro/SKILL.md) em ${CLAUDE_PLUGIN_ROOT}/skills/revisao-de-roteiro/SKILL.md e siga o escopo recebido. Retorne o resultado, evidências e pendências.

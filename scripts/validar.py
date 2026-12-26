@@ -6,7 +6,7 @@ import re
 import sys
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[1] / "plugins/channel-studio"
 LIMITE_SKILL = 6000
 LIMITE_AGENTE = 1800
 LIMITE_DESCRICAO = 260
@@ -80,6 +80,24 @@ for f in ROOT.rglob("*.md"):
 for f in [*ROOT.glob("*.json"), *(ROOT / ".claude-plugin").glob("*.json"), *(ROOT / "hooks").glob("*.json")]:
     json.loads(f.read_text("utf-8"))
 
+assert len(agentes) == 22
+for a in agentes:
+    fields, _ = cabecalho(a)
+    assert fields["model"] == ("opus" if a.stem in {"consultor-audiovisual","estrategista-de-temas"} else "sonnet")
+    assert re.search(r"skills/[a-z-]+/SKILL.md", a.read_text("utf-8"))
+market = json.loads((ROOT.parents[1]/".claude-plugin/marketplace.json").read_text("utf-8"))
+assert len(market["plugins"]) == 1 and market["plugins"][0]["name"] == plugin
+assert (ROOT.parents[1]/market["plugins"][0]["source"]).resolve() == ROOT
+assert not (ROOT/"hooks").exists()
+for file in ROOT.rglob("*"):
+    if file.suffix in {".md",".json",".py",".mjs"}:
+        data = file.read_text("utf-8")
+        assert not re.search("content[ _-]?lab",data,re.I), file
+        if file.suffix == ".json":
+            json.loads(data)
+        if "diazverso" not in file.parts and file.name != "README.md":
+            assert not re.search(r"\bnox\b",data,re.I), file
+ROOT = ROOT/"canais/diazverso"
 # Assets do canal: hash e tamanho registrados, e poses iguais ao catálogo.
 manifesto = json.loads((ROOT / "assets/manifest.json").read_text("utf-8"))["assets"]
 for item in manifesto:
@@ -97,7 +115,7 @@ registrados = {i["path"] for i in manifesto}
 for png in poses.glob("*.png"):
     if f'"{png.name}"' not in catalogo:
         erros.append(f"pose fora do catálogo: {png.name}")
-    if str(png.relative_to(ROOT)) not in registrados:
+    if png.relative_to(ROOT).as_posix() not in registrados:
         erros.append(f"pose fora do manifesto: {png.name}")
 
 if erros:

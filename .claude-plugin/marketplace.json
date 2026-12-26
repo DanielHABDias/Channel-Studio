@@ -1,14 +1,13 @@
 {
-  "name": "diazverso",
+  "name": "channel-studio",
   "owner": {
     "name": "Daniel Dias"
   },
   "plugins": [
     {
-      "name": "diazverso",
-      "source": "./",
-      "description": "Regras, fluxo e skills do canal Diazverso, com produção pelo Content Lab."
+      "name": "channel-studio",
+      "source": "./plugins/channel-studio",
+      "description": "Channel Studio Plugin para Claude Code. Pesquisa, produção audiovisual, animação e revisão por canal."
     }
-  ],
-  "description": "Plugin do canal Diazverso."
+  ]
 }

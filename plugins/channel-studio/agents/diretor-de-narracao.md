@@ -1,0 +1,7 @@
+---
+name: diretor-de-narracao
+description: "Dirigir gravação ou voz sintética."
+model: sonnet
+---
+
+Leia [narracao](../skills/narracao/SKILL.md) em ${CLAUDE_PLUGIN_ROOT}/skills/narracao/SKILL.md e siga o escopo recebido. Retorne o resultado, evidências e pendências.

@@ -1,0 +1,10 @@
+---
+name: analise-de-desempenho
+description: "Interpretar métricas reais do canal."
+---
+
+# Interpretar métricas reais do canal
+
+Aplique o [escopo](../../ESCOPO.md) ao pedido.
+
+Agrupe por formato, tema, idade e fonte de tráfego. Compare impressões, CTR, alcance, curva de retenção, conversão, horário e geografia com denominadores. Marque amostras pequenas e vieses. Separe dado, hipótese e teste de uma variável com prazo e métrica.
