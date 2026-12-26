@@ -24,10 +24,16 @@ with tempfile.TemporaryDirectory() as tmp:
     extra = plugin/"canais/novo-teste"
     extra.mkdir()
     arquivo = extra/"novo-teste_contexto.md"
-    arquivo.write_bytes(b"\\xff")  # leitura indevida falha em UTF-8
+    arquivo.write_bytes(bytes([255]))  # leitura indevida falha em UTF-8
     assert selecionar(plugin) == {"acao":"selecionar", "opcoes":["atlas-teste","novo-teste"]}
     assert selecionar(plugin, ativo=channel.name)["contexto"] == context.read_text("utf-8")
     assert selecionar(plugin, "inexistente", channel.name)["acao"] == "selecionar"
+    try:
+        selecionar(plugin, extra.name)
+    except UnicodeDecodeError:
+        pass
+    else:
+        raise AssertionError("O controle negativo precisa falhar quando selecionado")
     arquivo.write_text("Outro contexto", encoding="utf-8")
     assert selecionar(plugin,"NOVO-TESTE",channel.name)["contexto"] == "Outro contexto"
     context.rename(channel/"incorrect.md")
