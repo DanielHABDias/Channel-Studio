@@ -36,3 +36,7 @@ Crie canais/<id>/<id>_contexto.md com um identificador curto em minúsculas. Reg
 - [analista-de-desempenho](agents/analista-de-desempenho.md) → [analise-de-desempenho](skills/analise-de-desempenho/SKILL.md)
 - [consultor-audiovisual](agents/consultor-audiovisual.md) → [consultoria-audiovisual](skills/consultoria-audiovisual/SKILL.md)
 - [analista-de-referencias](agents/analista-de-referencias.md) → [analise-de-referencias](skills/analise-de-referencias/SKILL.md)
+- [auditor-de-conformidade](agents/auditor-de-conformidade.md) → [conformidade-youtube](skills/conformidade-youtube/SKILL.md) (sob demanda)
+
+## Auditoria opcional
+Use `/channel-studio:conformidade-youtube <id> prevenção` ou `/channel-studio:conformidade-youtube <id> recurso YPP` com aviso sem dados pessoais. Para preservar evidências basta o [manifesto opcional](skills/conformidade-youtube/references/processo.md). Nenhuma etapa adicional na produção.

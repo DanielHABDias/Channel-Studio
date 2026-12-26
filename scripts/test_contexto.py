@@ -1,5 +1,6 @@
 """Validar uma instalação isolada que contém apenas um canal temporário."""
 from pathlib import Path
+import json
 import shutil
 import subprocess
 import sys
@@ -28,6 +29,15 @@ with tempfile.TemporaryDirectory() as tmp:
     assert selecionar(plugin) == {"acao":"selecionar", "opcoes":["atlas-teste","novo-teste"]}
     assert selecionar(plugin, ativo=channel.name)["contexto"] == context.read_text("utf-8")
     assert selecionar(plugin, "inexistente", channel.name)["acao"] == "selecionar"
+    # Resolver pelo mesmo comando indicado pela entrada de auditoria instalada.
+    entry = (plugin/"skills/conformidade-youtube/SKILL.md").read_text("utf-8")
+    assert "${CLAUDE_PLUGIN_ROOT}/scripts/canais.py" in entry
+    def resolver(*args):
+        return json.loads(subprocess.check_output(
+            [sys.executable, str(plugin/"scripts/canais.py"), *args], cwd=root))
+    assert resolver(channel.name, extra.name)["contexto"] == context.read_text("utf-8")
+    assert resolver("../novo-teste", channel.name)["acao"] == "selecionar"
+    assert "contexto" not in resolver()
     try:
         selecionar(plugin, extra.name)
     except UnicodeDecodeError:
