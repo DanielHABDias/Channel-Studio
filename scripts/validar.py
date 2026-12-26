@@ -80,7 +80,19 @@ for f in ROOT.rglob("*.md"):
 for f in [*ROOT.glob("*.json"), *(ROOT / ".claude-plugin").glob("*.json"), *(ROOT / "hooks").glob("*.json")]:
     json.loads(f.read_text("utf-8"))
 
-assert len(agentes) == 22
+assert len(agentes) == 23
+audit = ROOT/"skills/conformidade-youtube/SKILL.md"
+assert audit in [s/"SKILL.md" for s in skills]
+assert cabecalho(audit)[0]["disable-model-invocation"] == "true"
+assert "skills/conformidade-youtube/SKILL.md" in (ROOT/"agents/auditor-de-conformidade.md").read_text("utf-8")
+for doc in ("README.md", "ESCOPO.md"):
+    assert "/channel-studio:conformidade-youtube" in (ROOT/doc).read_text("utf-8")
+for skill in skills:
+    if skill != audit.parent:
+        data = (skill/"SKILL.md").read_text("utf-8")
+        assert "auditor-de-conformidade" not in data and "conformidade-youtube" not in data
+for ref in ("processo", "incidentes", "seguranca"):
+    assert (audit.parent/"references"/(ref+".md")).is_file()
 editor = (ROOT/"agents/editor-audiovisual.md").read_text("utf-8")
 for name in ("remotion","hyperframes","three-js","retro-ps2","motion-design"):
     assert f"skills/{name}/SKILL.md" in editor
