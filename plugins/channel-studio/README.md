@@ -1,9 +1,8 @@
 # Channel Studio Plugin
 No Claude Code, peça uma entrega específica ou use /channel-studio:setup e /channel-studio:analise-de-referencias. Consulte o [escopo](ESCOPO.md).
 
-- [DiazVerso](canais/diazverso/diazverso_contexto.md)
-- [DiasCode](canais/diascode/diascode_contexto.md)
-- [DiasAnimations](canais/diasanimations/diasanimations_contexto.md)
+## Adicionar um canal
+Crie canais/<id>/<id>_contexto.md com um identificador curto em minúsculas. Registre público, idioma, voz se houver, direção visual, formatos e limites de publicação. Acrescente identidade e referências apenas quando úteis. Indique o ID ao chamar uma skill. Não é necessário alterar o plugin ou cadastrar agentes.
 
 ## Fluxos
 - [`/channel-studio:video-longo`](skills/video-longo/SKILL.md) canal e tema ou objetivo

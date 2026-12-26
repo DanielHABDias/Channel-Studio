@@ -7,7 +7,7 @@ from pathlib import Path
 
 import variedade
 
-LIVRE = ["Cara, o Knull perdeu pro próprio filho.", "Em 2018, na Venom 3, ele aparece preso num planeta inteiro feito de simbionte, e ninguém ali sabe que está pisando em cima dele.", "Pô.", "Aí vem o Eddie."]
+LIVRE = ["A chuva parou.", "Depois de quatro semanas de preparo, o grupo chegou ao ponto mais alto da trilha e encontrou uma passagem entre as árvores.", "Silêncio.", "O sol apareceu."]
 
 
 def projeto(pasta, falas, beats, tipo="long"):
@@ -38,7 +38,7 @@ class Variedade(unittest.TestCase):
     def test_marcas_e_ritmo_igual(self):
         b = [beat(i, "titulo", 2) for i in range(14)]
         with tempfile.TemporaryDirectory() as t:
-            r = rodar(projeto(f"{t}/A", ["O Thanos não é um vilão, é um espelho.", "E isso muda tudo."], b))
+            r = rodar(projeto(f"{t}/A", ["O rio não é uma barreira, é um caminho.", "E isso muda tudo."], b))
         for x in ("contraste pronto", "fecho vazio", "beats quase iguais", "mesmo tipo de cena", "das passagens"):
             self.assertIn(x, r)
 

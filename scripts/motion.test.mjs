@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict'
 import {morph,reveal} from '../plugins/channel-studio/skills/motion-design/scripts/motion.mjs'
-import {stage,bindSeek} from '../plugins/channel-studio/skills/animacao-3d/scripts/retro.mjs'
+import {stage,bindSeek} from '../plugins/channel-studio/skills/retro-ps2/scripts/retro.mjs'
 const path={getTotalLength:()=>80,setAttribute(k,v){this[k]=v}}
 for (const [t,offset,opacity] of [[2,0,1],[0,80,0],[1,0,0],[0.5,40,0]]) {
   reveal(path,t,0,1,1)

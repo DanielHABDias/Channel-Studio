@@ -1,9 +1,8 @@
 {
   "name": "channel-studio",
-  "version": "3.2.2",
+  "version": "3.3.0",
   "description": "Channel Studio Plugin para Claude Code. Pesquisa, produção audiovisual, animação e revisão por canal.",
   "author": {
     "name": "Daniel Dias"
-  },
-  "repository": "https://github.com/DanielHABDias/DiazVerso-Plugin"
+  }
 }

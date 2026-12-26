@@ -22,8 +22,8 @@ PNG_SIGNATURE = b"\x89PNG\r\n\x1a\n"
 FRAME_RE = re.compile(r"^frame_(\d{6,9})\.png$")
 MAX_PIXELS = 12_000_000
 MAX_FILE = 55_000_000
-CHECKS = ("cortes", "parallax_fluidez", "legibilidade", "fundo_bordas",
-          "enquadramento", "personagem_identidade", "consistencia_grafica")
+CHECKS = ("cortes", "legibilidade", "fundo_bordas",
+          "enquadramento", "consistencia_grafica")
 
 
 def decode_png(path: Path) -> dict:
@@ -170,8 +170,11 @@ def review(manifest: dict, *, fps: int, manual: dict | None = None) -> dict:
     rows = manifest.get("frames") if isinstance(manifest, dict) else None
     if not isinstance(rows,list) or not rows or len(rows)>120:
         raise ValueError("frames extraction manifest must contain 1..120 frames")
+    checks = list(CHECKS)
+    if isinstance(manual, dict):
+        checks.extend(k for k in ("personagem_identidade", "parallax_fluidez") if k in manual)
     if manual is not None:
-        if not isinstance(manual,dict) or set(manual) != set(CHECKS):
+        if not isinstance(manual,dict) or set(manual) != set(checks):
             raise ValueError("Manual review must cover every visual category")
         for name,item in manual.items():
             if (not isinstance(item,dict) or set(item)!={"status","evidence"} or
@@ -240,9 +243,9 @@ def review(manifest: dict, *, fps: int, manual: dict | None = None) -> dict:
     unapproved = [] if manual is None else [k for k,v in manual.items() if v["status"]!="APROVADO"]
     return {"status":"VISUAL_REVIEW_REQUIRED",
             "frames_analyzed":len(frames), "frame_evidence":frames,
-            "findings":findings,"manual_checks":list(CHECKS),
+            "findings":findings,"manual_checks":checks,
             "manual_evidence_recorded":manual is not None,
-            "manual_pending":list(CHECKS) if manual is None else unapproved,
+            "manual_pending":checks if manual is None else unapproved,
             "visual_qa_approved_by_code":False,
             "personagem_identity_recognized":False,
             "text_legibility_verified_by_code":False,

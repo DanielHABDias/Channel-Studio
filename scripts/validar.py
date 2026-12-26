@@ -99,36 +99,30 @@ for file in ROOT.rglob("*"):
         assert not re.search("content[ _-]?lab",data,re.I), file
         if file.suffix == ".json":
             json.loads(data)
-        if "diazverso" not in file.parts and file.name != "README.md":
-            assert not re.search(r"\bnox\b",data,re.I), file
 assert not (ROOT.parents[1]/"historico").exists()
-for canal in (ROOT/"canais").iterdir():
-    if canal.is_dir():
-        assert not (canal/"skills").exists()
-        assert (canal/(canal.name+"_contexto.md")).is_file()
-for nome in ("diascode", "diasanimations", "diazverso"):
-    assert (ROOT/"canais"/nome).is_dir()
-ROOT = ROOT/"canais/diazverso"
-# Assets do canal: hash e tamanho registrados, e poses iguais ao catálogo.
-manifesto = json.loads((ROOT / "assets/manifest.json").read_text("utf-8"))["assets"]
-for item in manifesto:
-    arq = ROOT / item["path"]
-    if not arq.exists():
-        erros.append(f"asset ausente: {item['path']}")
+canais = [p for p in (ROOT/"canais").iterdir() if p.is_dir()]
+for canal in canais:
+    assert not (canal/"skills").exists()
+    contexto = canal/(canal.name+"_contexto.md")
+    assert contexto.read_text("utf-8").strip(), contexto
+    arquivo = canal/"assets/manifest.json"
+    if not arquivo.exists():
         continue
-    dados = arq.read_bytes()
-    git = hashlib.sha1(b"blob %d\0" % len(dados) + dados).hexdigest()
-    if git != item.get("git_blob_sha1") or len(dados) != item.get("size_bytes"):
-        erros.append(f"asset diferente do manifesto: {item['path']}")
-poses = ROOT / "assets/brand/nox/poses"
-catalogo = (poses / "catalogo.json").read_text("utf-8")
-registrados = {i["path"] for i in manifesto}
-assert len(list(poses.glob("*.png"))) >= 36
-for png in poses.glob("*.png"):
-    if f'"{png.name}"' not in catalogo:
-        erros.append(f"pose fora do catálogo: {png.name}")
-    if png.relative_to(ROOT).as_posix() not in registrados:
-        erros.append(f"pose fora do manifesto: {png.name}")
+    manifesto = json.loads(arquivo.read_text("utf-8"))["assets"]
+    for item in manifesto:
+        arq = (canal/item["path"]).resolve()
+        assert arq.is_relative_to(canal.resolve()), arq
+        dados = arq.read_bytes()
+        git = hashlib.sha1(b"blob %d\0" % len(dados) + dados).hexdigest()
+        assert git == item["git_blob_sha1"] and len(dados) == item["size_bytes"], arq
+
+# Impedir que um pacote específico seja necessário nas definições comuns.
+for file in [*ROOT.rglob("*"), *Path(__file__).parent.glob("*.py"), *(ROOT.parents[1]/".github/workflows").glob("*.yml")]:
+    if ROOT/"canais" in file.parents or file.suffix not in {".md",".json",".py",".mjs",".yml"}:
+        continue
+    data = file.read_text("utf-8")
+    for canal in canais:
+        assert not re.search(r"canais/"+re.escape(canal.name)+r"/",data,re.I), file
 
 if erros:
     print("\n".join(erros))

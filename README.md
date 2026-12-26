@@ -6,13 +6,13 @@ Estúdio de produção para canais independentes. O [Channel Studio Plugin](plug
 claude plugin marketplace add DanielHABDias/DiazVerso-Plugin
 claude plugin install channel-studio@channel-studio
 ```
-Em instalação anterior registre origem e escopo, desative diazverso@diazverso e remova apenas o catálogo antigo diazverso após confirmar que não serve outros plugins. Refaça a adição e instalação acima no mesmo escopo. Reinicie a sessão e confira /channel-studio:setup e os agentes. Para reverter use checkout separado de bef5f31 como marketplace local, sem alterar projetos.
+Em instalação anterior registre origem e escopo, desative a instalação anterior e remova apenas seu catálogo após confirmar que não serve outros plugins. Refaça a adição e instalação acima no mesmo escopo. Reinicie a sessão e confira /channel-studio:setup e os agentes. Para reverter use checkout separado de bef5f31 como marketplace local, sem alterar projetos.
 
 ## Migração futura
-Com autorização, renomear o mesmo repositório para Channel-Studio, atualizar repository no manifesto, remotes, instruções e fontes privadas. Testar acesso por SSH/HTTPS com conta autorizada e reinstalar o catálogo com nova origem conservando seu identificador. Não depender de redirecionamento. [Auditoria da migração](docs/auditoria.md).
+Com autorização, renomear o mesmo repositório para Channel-Studio, atualizar remotes, instruções e fontes privadas. Testar acesso por SSH/HTTPS com conta autorizada e reinstalar o catálogo com nova origem conservando seu identificador. Não depender de redirecionamento. [Auditoria da migração](docs/auditoria.md).
 
 ## Produção
-Para iniciar, escolher canal e objetivo, pesquisar, aprovar promessa e roteiro, produzir, revisar e entregar. Para retomar conferir última versão e aprovações, para Short usar shorts, para peça avulsa ir direto à skill. Exemplo de teste independente em diascode — criar Short em inglês sobre um erro reproduzível, capa e descrição, conferir voz autorizada e ausência de mascote. Repetir em diasanimations com história original PT-BR e testar separadamente um post DiazVerso.
+Para iniciar, escolher canal e objetivo, pesquisar, aprovar promessa e roteiro, produzir, revisar e entregar. Para retomar conferir última versão e aprovações, para Short usar shorts, para peça avulsa ir direto à skill. Veja no guia do plugin como adicionar um canal por contexto.
 
 Lotes opcionais por canal e etapa. Durante o dia priorizar Roblox e deixar renders, transcrição e extração pesados para janela noturna autorizada. Separar saídas por ID e revisão, verificar espaço e energia, limitar concorrência, registrar falhas por item e retomar apenas incompletos. Nenhum agendamento instalado.
 

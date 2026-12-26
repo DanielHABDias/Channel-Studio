@@ -23,8 +23,6 @@ def validate(data: dict) -> dict:
     if not isinstance(data["production_id"], str) or not re.fullmatch(
         r"[A-Za-z0-9][A-Za-z0-9_-]{0,95}", data["production_id"]):
         raise ValueError("Invalid production ID")
-    if data["production_id"].startswith(("VD_", "SH_")) and (kind == "SHORT") != data["production_id"].startswith("SH_"):
-        raise ValueError("Production ID and format disagree")
     if not isinstance(data["script_version"], str) or not data["script_version"].strip():
         raise ValueError("Missing approved script version")
     if any(type(data[k]) is not int or data[k] <= 0 for k in ("fps", "width", "height", "duration_frames")):
