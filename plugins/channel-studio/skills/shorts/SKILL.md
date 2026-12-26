@@ -8,7 +8,7 @@ argument-hint: "[canal e trecho ou ideia]"
 
 Aplique o [escopo](../../ESCOPO.md) ao pedido recebido em $ARGUMENTS. Se faltar algum dado, use o contexto confirmado e esclareça apenas lacunas que impeçam avançar.
 
-especialista-em-shorts define o recorte. Para original, adapte o [fluxo de vídeo](../video-longo/SKILL.md) à promessa única. Para corte, valide o sentido no contexto original e revise o novo enquadramento e a embalagem antes da entrega.
+O especialista-em-shorts aplica os [pontos de intervenção do vídeo](../video-longo/SKILL.md) ao original com uma única promessa. Em corte, aproveite recorte escolhido, falas e áudio válidos. Submeta apenas entregas novas ou materialmente alteradas no escopo pedido. Uma nova embalagem é avaliada em conjunto. Se houver nova locução, siga a etapa de voz. Para vídeo completo, inclua revisão e aprovação final do vertical.
 
 Identifique pergunta e resposta que funcionam isoladas. Para corte, registre tempos de origem, elimine referências sem contexto e preserve sentido. Para original use roteiro. Defina gancho, ordem, cortes, ritmo, pausas, foco e textos condensados. Entregue ao Editor os IDs e tempos de origem e destino. Reutilize a variante vertical da [composição responsiva](../edicao-av/SKILL.md). Se houver apenas vídeo achatado, indique os pontos que exigem reenquadramento pelo Editor. Confira o sentido do início ao fim no telefone.
 

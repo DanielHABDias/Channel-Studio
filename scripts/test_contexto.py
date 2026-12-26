@@ -19,6 +19,17 @@ with tempfile.TemporaryDirectory() as tmp:
     context = channel/"atlas-teste_contexto.md"
     context.write_text("# Atlas\nFrançais. Photographies fixes, coupes franches, sans voix ni personnage.", encoding="utf-8")
     subprocess.run([sys.executable, str(script)], check=True, cwd=root)
+    sys.path.insert(0, str(plugin/"scripts"))
+    from canais import selecionar
+    extra = plugin/"canais/novo-teste"
+    extra.mkdir()
+    arquivo = extra/"novo-teste_contexto.md"
+    arquivo.write_bytes(b"\\xff")  # leitura indevida falha em UTF-8
+    assert selecionar(plugin) == {"acao":"selecionar", "opcoes":["atlas-teste","novo-teste"]}
+    assert selecionar(plugin, ativo=channel.name)["contexto"] == context.read_text("utf-8")
+    assert selecionar(plugin, "inexistente", channel.name)["acao"] == "selecionar"
+    arquivo.write_text("Outro contexto", encoding="utf-8")
+    assert selecionar(plugin,"NOVO-TESTE",channel.name)["contexto"] == "Outro contexto"
     context.rename(channel/"incorrect.md")
     result = subprocess.run([sys.executable, str(script)], cwd=root, capture_output=True, text=True)
     assert result.returncode and context.name in result.stderr

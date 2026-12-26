@@ -5,7 +5,7 @@ Cultura pop e super-heróis em PT-BR para fãs brasileiros. Daniel grava a próp
 
 Abrir o [handoff](HANDOFF.md) ao retomar. Preservar IDs existentes VD_ e SH_ sem inventar numeração. CTA com DIAZVERSO. Posts quadrados 1080×1080 para YouTube, Instagram e Facebook, carrossel de 2 a 10 cards ou quiz/enquete de 2 a 4 opções.
 
-- **Fluxo:** tese → título e thumbnail → roteiro e revisão → aprovação → mídia → narração e transcrição → edição e prévias → render → revisão do MP4 → kit manual. O plugin nunca publica, agenda nem envia.
+- **Entrega:** kit manual para o criador. O plugin nunca publica, agenda nem envia neste canal.
 - **Formato:** longo tem título e thumbnail A e B. Short, só A, em 9:16, normalmente cortado do longo e com chamada para ele.
 - **Roteiro:** gancho no primeiro segundo, fala conversada, prova que avança a tese, humor seco. Fonte e direção fora da fala. Longo: pelo menos duas chamadas naturais no desenvolvimento, inscrição e like no fim, só indicando vídeos reais do canal. Short: uma chamada curta. Última palavra: **falou**.
 

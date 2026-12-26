@@ -5,7 +5,7 @@ Em mudanças use branch, preserve ativos e avisos e execute python scripts/valid
 
 
 ## Fluxos do estúdio
-Escolha o fluxo pela entrega. Para pedidos pontuais use só a skill da etapa. Os 22 especialistas são opções, nunca uma chamada em bloco. Se o plugin não estiver instalado, leia a skill vinculada.
+Encaminhe pedidos naturais e comandos ao mesmo fluxo pelo índice abaixo. A [seleção do canal](plugins/channel-studio/ESCOPO.md) vem antes das decisões do fluxo. Para pedidos pontuais use só a skill da etapa. Os 22 especialistas são opções, nunca uma chamada em bloco. Se o plugin não estiver instalado, leia a skill vinculada.
 
 | Comando e entrada | Entrega |
 | --- | --- |
