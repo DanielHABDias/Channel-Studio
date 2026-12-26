@@ -12,3 +12,9 @@ Confira hash da versão, duração, resolução e áudio. Use amostragem de anal
 Ferramentas locais opcionais para entradas compatíveis — [review_audio.py](scripts/review_audio.py), [review_visual.py](scripts/review_visual.py), [review_technical.py](scripts/review_technical.py), [extract_review_frames.py](scripts/extract_review_frames.py), [validate_composition.py](scripts/validate_composition.py), [variedade.py](scripts/variedade.py), [test_variedade.py](scripts/test_variedade.py). Confira o contrato e os argumentos no script antes de usar. Não converta o projeto inteiro para uma checagem.
 
 Para variedade, compare até cinco pastas do mesmo formato. resumo.json aceita id, tipo, falas (lista de textos) e beats (lista com id, scene, duration em segundos e props com midia). As heurísticas de texto são PT-BR. Para composição HD opcional valide o contrato antes de extrair quadros. Para outro formato, use a amostragem geral. Registre defeito, intervalo, impacto, evidência, reparo e reteste.
+
+## Verificação de continuidade
+Cruze o mapa do editor com a direção do canal. Para cada ligação planejada, veja em velocidade normal e inspecione quadros antes, no meio e após a emenda. A amostra periódica pode perder um flash de um quadro.
+- Compare âncora, escala, direção, velocidade, foco, contraste e troca de fundo. Procure salto, contorno duplicado, opacidade residual e deslocamento do texto. Em [motion design](../motion-design/SKILL.md), confira se a transformação preserva o raciocínio.
+- Confira o mesmo instante por busca e reprodução contínua quando houver sinal de estado acumulado. Marque divergências com quadro, versão e reprodução mínima.
+- Cronometre a leitura no tamanho de destino. Sinalize movimento que encobre o dado, atrasa a fala ou prolonga a cena sem função. Aceite corte motivado. Registre passagem, esperado, observado e menor ajuste possível.

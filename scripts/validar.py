@@ -81,6 +81,10 @@ for f in [*ROOT.glob("*.json"), *(ROOT / ".claude-plugin").glob("*.json"), *(ROO
     json.loads(f.read_text("utf-8"))
 
 assert len(agentes) == 22
+for role, skill in (("editor-audiovisual","edicao-av"),("revisor-audiovisual","revisao-audiovisual")):
+    agent = (ROOT/"agents"/(role+".md")).read_text("utf-8")
+    assert f"skills/{skill}/SKILL.md" in agent and "skills/motion-design/SKILL.md" in agent
+    assert "../motion-design/SKILL.md" in (ROOT/"skills"/skill/"SKILL.md").read_text("utf-8")
 for a in agentes:
     fields, _ = cabecalho(a)
     assert fields["model"] == ("opus" if a.stem in {"consultor-audiovisual","estrategista-de-temas"} else "sonnet")

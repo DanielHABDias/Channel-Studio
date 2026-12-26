@@ -7,3 +7,6 @@ Testar mudança de papel, contradição ou consequência escondida. Na arte ceno
 Conservar direção do olhar entre prova e reação. Nox pode antecipar, sustentar ou reagir com troca pontual de pose. Segurar a silhueta para leitura. Acessórios preservam olhos, capuz e traje. Para passagem de tempo, usar páginas ou mudança de luz mantendo eixo. Sincronizar virada de página ao contato, reservar impacto grave à consequência e cortar a trilha antes de um aparte. Conferir timbre, mix e tradução com a voz real.
 ## Entrega manual
 Ordenar descrição por promessa, capítulos conferidos, fontes das obras, créditos e links verificados. Separar comentário fixado e sugestões de cards com destinos reais. Identificar vínculo comercial se houver. Conferir capa e legenda do Short na área segura do aparelho.
+
+## Continuidade de HQ
+Use o olhar do Nox para levar ao detalhe de um painel. Aproxime a câmera até a borda virar a divisória da próxima comparação. Preserve o desenho do personagem durante a passagem. Uma reação cômica pode justificar corte seco.

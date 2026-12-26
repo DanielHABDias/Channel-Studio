@@ -6,4 +6,5 @@ Conteúdo educativo: explicações de programação e IA (ex.: Spring Boot), tut
 Sem conta ou publicação autorizada. [Referências](referencias/README.md).
 
 ## Continuidade visual
+Motion design contínuo é a direção central. Ligar as cenas pelo percurso do dado ou pela transformação da interface e evitar cortes secos quando possível.
 Priorizar fundo branco ou off-white pastel, com cor pontual nos botões. A janela ilustrada ganha traço, espessura e cor, com três bolinhas, cantos arredondados e contorno fino. No cabeçalho pequeno mostrar o arquivo real, por exemplo Controller.java. Editor claro ou escuro com linhas numeradas, destaque sintático coerente e digitação sincronizada à explicação. Preferir uma cena que se transforma na próxima. Exemplo opcional — apagar texto, aproximar a câmera até o interior escuro virar fundo, revelar elementos brancos e botões coloridos e fazer nascer outra janela clara.
