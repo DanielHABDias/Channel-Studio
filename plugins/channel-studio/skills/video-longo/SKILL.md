@@ -17,3 +17,8 @@ Use o [índice de especialistas](../../README.md) para abrir apenas as técnicas
 5. **Produção.** Com o texto estável, diretor-de-narracao prepara a voz, especialista-em-midia seleciona materiais, designer-de-audio-e-musica esboça trilha e efeitos e editor-audiovisual prepara cenas independentes em paralelo quando útil. Use saídas separadas. O editor integra na linha do tempo com voz final, sincroniza, gera prévia e render. especialista-em-descricoes e especialista-em-tags ajustam metadados ao corte real.
 6. **Conferência.** revisor-audiovisual verifica o arquivo e revisor-de-publicacao cruza conteúdo e pacote. Direcione cada falha apenas ao responsável, preserve aprovações válidas e reteste o trecho e dependências afetadas. Para conflito complexo consulte consultor-audiovisual se compensar.
 7. **Entrega.** gestor-de-publicacao reúne o pacote pela [etapa final](../publicacao-multiplataforma/SKILL.md).
+
+## Histórias animadas
+Use o mesmo fluxo para uma história original. Na pauta defina desejo, obstáculo e consequência. Na embalagem apresente o dilema sem revelar o desfecho. Na revisão confira a lógica das escolhas, os direitos e os fatos reais citados. Antes do acabamento, aprove o ritmo com storyboard e animatic usando áudio guia.
+
+O editor-audiovisual mantém atuação, câmera e montagem na mesma linha do tempo. Abra [edição](../edicao-av/SKILL.md) e apenas a técnica pertinente. Para uma história PS2, siga [animação 3D](../animacao-3d/SKILL.md), valide primeiro um plano com personagem original e cenário modular, depois produza os demais planos e revise o corte com o som final. Para vertical, aplique o recorte de [shorts](../shorts/SKILL.md) na composição.

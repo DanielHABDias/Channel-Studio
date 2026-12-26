@@ -24,7 +24,7 @@ Abrir o [handoff](HANDOFF.md) ao retomar. Preservar IDs existentes VD_ e SH_ sem
 
 ## Nox e acervo
 
-- Comparar cada nova pose com o [PNG neutro](assets/brand/nox/Nox.png). Preservar silhueta, proporções, cores, olhos, roupa e acessórios. Ver [Nox](assets/brand/nox/README.md), [poses](assets/brand/nox/poses/catalogo.json), [manifesto](assets/manifest.json) e [licenças](THIRD_PARTY_NOTICES.md). Passar a pasta deste canal como --root ao [verificador de pose](../../skills/identidade-visual/scripts/character_lock.py). Efeitos ainda exigem escuta. Espelhamento é estética e depende de autorização.
+- Comparar cada nova pose com o [PNG neutro](assets/brand/nox/Nox.png). Preservar silhueta, proporções, cores, olhos, roupa e acessórios. Ver [Nox](assets/brand/nox/README.md), [poses](assets/brand/nox/poses/catalogo.json), [manifesto](assets/manifest.json) e [licenças](THIRD_PARTY_NOTICES.md). Passar a pasta deste canal como --root ao [verificador de pose](../../skills/identidade-visual/scripts/character_lock.py). Conferir efeitos, mix e sincronia no render. Espelhamento é estética e depende de autorização.
 - Consultar conforme a tarefa [formatos](referencias/formatos.md), [amostra pública de 09/12/2026](referencias/base-referencias-diazverso.json) e [análise visual SBJRUVkdHyA](referencias/analise-referencia-SBJRUVkdHyA.md). [FALL](https://www.youtube.com/watch?v=Km8uHqIjNzA), [RunnyIA](https://www.youtube.com/watch?v=qfuCXMMeddc), [Um Nerd](https://www.youtube.com/watch?v=lVvEMBWguVs). Intervalos médios observados de 1,7 s para reação, 1,3 s para explicação e 3,4 s para sustentação da prova, respectivamente.
 
 ## Validação

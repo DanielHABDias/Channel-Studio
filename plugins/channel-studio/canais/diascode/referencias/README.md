@@ -4,3 +4,5 @@
 Teste próprio com um pedido HTTP que se transforma em resposta. Verificar se o trajeto é compreensível sem narração. Não reutilizar marca, conteúdo ou quadros.
 
 Na adaptação, acompanhar o mesmo valor desde a linha destacada até o cartão de resposta. Manter o valor legível enquanto a moldura muda de forma e conferir se a ligação dispensa um corte.
+
+Crédito a Handbook Academy. Usar apenas como inspiração para composição própria. Excluir logotipos, textos e mídia do Reel da entrega.

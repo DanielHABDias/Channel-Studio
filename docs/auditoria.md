@@ -1,5 +1,5 @@
 # Migração do acervo
-Base [af5c436](https://github.com/DanielHABDias/DiazVerso-Plugin/tree/af5c436d82e7bd346466bf5c714c1acebb606be0/historico). Os 91 arquivos podem ser recuperados nessa revisão. O índice abaixo registra o destino funcional ou a retirada por vínculo com o fluxo antigo. Os modelos de roteiro longo e curto viraram campos de pauta, sem exigir documento ou schema de produção. Exemplos com identidade fixa ficam apenas na revisão anterior. Pendências de escuta e render continuam abertas.
+Base [af5c436](https://github.com/DanielHABDias/DiazVerso-Plugin/tree/af5c436d82e7bd346466bf5c714c1acebb606be0/historico). Os 91 arquivos podem ser recuperados nessa revisão. O índice abaixo registra o destino funcional ou a retirada por vínculo com o fluxo antigo. Os modelos de roteiro longo e curto viraram campos de pauta, sem exigir documento ou schema de produção. Exemplos com identidade fixa ficam apenas na revisão anterior.
 - edicao — Direção, movimento, som, poses e ritmo em edicao-av, motion-design, design-de-som e guia DiazVerso. Receitas e nomes de cenas fixas descontinuados.
 - embalagem — Critérios em titulos, thumbnails e guia local. Contratos específicos de Drive e validação de variantes fixas aposentados.
 - midia — Pesquisa, aquisição e direitos. Sem rotas específicas de download.
