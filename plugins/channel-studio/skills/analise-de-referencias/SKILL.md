@@ -1,11 +1,14 @@
 ---
 name: analise-de-referencias
 description: "Decompor vídeo de referência com timecodes."
+argument-hint: "[fonte e pergunta]"
 ---
 
 # Decompor vídeo de referência com timecodes
 
-Aplique o [escopo](../../ESCOPO.md) ao pedido.
+Aplique o [escopo](../../ESCOPO.md) ao pedido recebido em $ARGUMENTS. Se faltar algum dado, use o contexto confirmado e esclareça apenas lacunas que impeçam avançar.
+
+analista-de-referencias delimita a pergunta e a amostra antes da extração.
 
 Execute o procedimento de amostragem abaixo. Por intervalo relacione fala, virada narrativa, escala, tipografia, corte, movimento, desenho sonoro e função. Diferencie medição de inferência. Proponha um princípio e uma cena original para testá-lo, sem copiar nem atribuir causalidade. Só atualize o guia a pedido.
 

@@ -1,4 +1,18 @@
 # Channel Studio
-O Orquestrador do Núcleo segue plugins/channel-studio/ESCOPO.md. Identifique canal, projeto, versão e entrega. Consulte HANDOFF.md na retomada, referências pontuais e <id>_grafo/graph.json apenas se existir e compensar. Gestor de Contexto atualiza incrementalmente. Selecione especialistas pelo README do plugin. Haiku pode auxiliar tarefas simples quando houver ganho. Um escritor por projeto. Só o Orquestrador consolida HANDOFF ao fim, a pedido ou por necessidade crítica, com estado, decisão e próximo passo. Mantenha registros técnicos no projeto.
+O Orquestrador do Núcleo segue plugins/channel-studio/ESCOPO.md. Identifique canal, projeto, versão e entrega. Consulte referências pontuais e <id>_grafo/graph.json apenas se existir e compensar. Gestor de Contexto atualiza incrementalmente. Selecione especialistas pelo [índice](plugins/channel-studio/README.md). Haiku pode auxiliar tarefas simples quando houver ganho. Um escritor por projeto. Só o Orquestrador consolida HANDOFF ao fim, a pedido ou por necessidade crítica, com estado, decisão e próximo passo. Mantenha registros técnicos no projeto.
 
 Não carregar historico como instrução. Em mudanças use branch, preserve ativos e avisos e execute python scripts/validar.py.
+
+
+## Fluxos do estúdio
+Escolha o fluxo pela entrega. Para pedidos pontuais use só a skill da etapa. Os 22 especialistas são opções, nunca uma chamada em bloco. Se o plugin não estiver instalado, leia a skill vinculada.
+
+| Comando e entrada | Entrega |
+| --- | --- |
+| [`/channel-studio:video-longo`](plugins/channel-studio/skills/video-longo/SKILL.md) canal e tema ou objetivo | Da hipótese de clique à entrega |
+| [`/channel-studio:shorts`](plugins/channel-studio/skills/shorts/SKILL.md) canal e trecho ou ideia | Corte ou original vertical |
+| [`/channel-studio:posts`](plugins/channel-studio/skills/posts/SKILL.md) canal, rede e objetivo | Post, Story ou carrossel |
+| [`/channel-studio:analise-de-referencias`](plugins/channel-studio/skills/analise-de-referencias/SKILL.md) fonte e pergunta | Estudo de linguagem audiovisual |
+| [`/channel-studio:analise-de-desempenho`](plugins/channel-studio/skills/analise-de-desempenho/SKILL.md) canal, período e dados | Comparação de resultados |
+| [`/channel-studio:publicacao-multiplataforma`](plugins/channel-studio/skills/publicacao-multiplataforma/SKILL.md) versão, destino e ação | Pacote ou publicação autorizada |
+| [`/channel-studio:retomar`](plugins/channel-studio/skills/retomar/SKILL.md) canal e projeto | Continuar da última versão verificada |

@@ -5,6 +5,15 @@ No Claude Code, peça uma entrega específica ou use /channel-studio:setup e /ch
 - [Programação e IA](canais/programacao-ia/programacao-ia_contexto.md)
 - [Animação](canais/animacao/animacao_contexto.md)
 
+## Fluxos
+- [`/channel-studio:video-longo`](skills/video-longo/SKILL.md) canal e tema ou objetivo
+- [`/channel-studio:shorts`](skills/shorts/SKILL.md) canal e trecho ou ideia
+- [`/channel-studio:posts`](skills/posts/SKILL.md) canal, rede e objetivo
+- [`/channel-studio:analise-de-referencias`](skills/analise-de-referencias/SKILL.md) fonte e pergunta
+- [`/channel-studio:analise-de-desempenho`](skills/analise-de-desempenho/SKILL.md) canal, período e dados
+- [`/channel-studio:publicacao-multiplataforma`](skills/publicacao-multiplataforma/SKILL.md) versão, destino e ação
+- [`/channel-studio:retomar`](skills/retomar/SKILL.md) canal e projeto
+
 ## Especialistas e entradas
 - [estrategista-de-temas](agents/estrategista-de-temas.md) → [estrategia-de-temas](skills/estrategia-de-temas/SKILL.md)
 - [pesquisador](agents/pesquisador.md) → [pesquisa](skills/pesquisa/SKILL.md)
