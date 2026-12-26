@@ -3,7 +3,7 @@
 | Componente | Origem | Licença |
 | --- | --- | --- |
 | Anton (fonte) | https://github.com/googlefonts/AntonFont | [SIL OFL 1.1](assets/brand/fonts/anton/OFL.txt) |
-| skill `midia` (adaptada de find-broll) | https://github.com/gitethanwoo/video-editing/tree/main/skills/find-broll | [MIT](skills/midia/LICENSE) |
+| pesquisa de mídia (adaptada de find-broll) | https://github.com/gitethanwoo/video-editing/tree/main/skills/find-broll | [MIT](../../skills/pesquisa-de-midia/LICENSE) |
 
 Os arquivos LICENSE preservam os avisos dos autores. Os termos das skills não concedem direitos sobre as mídias que elas encontram.
 

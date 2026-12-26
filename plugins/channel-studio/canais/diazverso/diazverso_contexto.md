@@ -1,5 +1,5 @@
 # DiazVerso (Diazverso)
-Cultura pop e super-heróis em PT-BR para fãs brasileiros. Daniel grava a própria voz. Estética de HQ, conversa bem-humorada e prova da obra na tela.
+Cultura pop e super-heróis em PT-BR para fãs brasileiros. Daniel grava a própria voz. Dublagem inglesa opcional em faixa adicional revisada, preservando o áudio original. Estética de HQ, conversa bem-humorada e prova da obra na tela.
 
 ## Produção
 
@@ -24,7 +24,7 @@ Abrir o [handoff](HANDOFF.md) ao retomar. Preservar IDs existentes VD_ e SH_ sem
 
 ## Nox e acervo
 
-- Comparar cada nova pose com o [PNG neutro](assets/brand/nox/Nox.png). Preservar silhueta, proporções, cores, olhos, roupa e acessórios. Ver [Nox](assets/brand/nox/README.md), [poses](assets/brand/nox/poses/catalogo.json), [manifesto](assets/manifest.json) e [licenças](THIRD_PARTY_NOTICES.md). Passar a pasta deste canal como --root ao [verificador de pose](skills/edicao/scripts/character_lock.py). Efeitos ainda exigem escuta. Espelhamento é estética e depende de autorização.
+- Comparar cada nova pose com o [PNG neutro](assets/brand/nox/Nox.png). Preservar silhueta, proporções, cores, olhos, roupa e acessórios. Ver [Nox](assets/brand/nox/README.md), [poses](assets/brand/nox/poses/catalogo.json), [manifesto](assets/manifest.json) e [licenças](THIRD_PARTY_NOTICES.md). Passar a pasta deste canal como --root ao [verificador de pose](../../skills/identidade-visual/scripts/character_lock.py). Efeitos ainda exigem escuta. Espelhamento é estética e depende de autorização.
 - Consultar conforme a tarefa [formatos](referencias/formatos.md), [amostra pública de 09/12/2026](referencias/base-referencias-diazverso.json) e [análise visual SBJRUVkdHyA](referencias/analise-referencia-SBJRUVkdHyA.md). [FALL](https://www.youtube.com/watch?v=Km8uHqIjNzA), [RunnyIA](https://www.youtube.com/watch?v=qfuCXMMeddc), [Um Nerd](https://www.youtube.com/watch?v=lVvEMBWguVs). Intervalos médios observados de 1,7 s para reação, 1,3 s para explicação e 3,4 s para sustentação da prova, respectivamente.
 
 ## Validação
@@ -32,3 +32,5 @@ Abrir o [handoff](HANDOFF.md) ao retomar. Preservar IDs existentes VD_ e SH_ sem
 Antes do render, executar [`node conferir.mjs`](conferir.mjs) na pasta do canal com JSON por stdin conforme [exemplo no teste](conferir.test.mjs). Corrigir bloqueios e resolver alertas com Daniel. Conferir visualmente e por escuta os campos declarados.
 
 Base do canal em `DiazVerso-Plugin` @ `afe9c3b`, pacote Channel Studio. Para voz, identidade e ativos, usar apenas o pacote `canais/diazverso`.
+
+Consulte [direção editorial](referencias/direcao.md) por etapa. Quando ajudar a revelar uma pista, desenhe o contorno de um painel, preencha a cor e transforme a borda em seta apontando para a prova.

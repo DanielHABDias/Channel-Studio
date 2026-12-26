@@ -97,6 +97,13 @@ for file in ROOT.rglob("*"):
             json.loads(data)
         if "diazverso" not in file.parts and file.name != "README.md":
             assert not re.search(r"\bnox\b",data,re.I), file
+assert not (ROOT.parents[1]/"historico").exists()
+for canal in (ROOT/"canais").iterdir():
+    if canal.is_dir():
+        assert not (canal/"skills").exists()
+        assert (canal/(canal.name+"_contexto.md")).is_file()
+for nome in ("diascode", "diasanimations", "diazverso"):
+    assert (ROOT/"canais"/nome).is_dir()
 ROOT = ROOT/"canais/diazverso"
 # Assets do canal: hash e tamanho registrados, e poses iguais ao catálogo.
 manifesto = json.loads((ROOT / "assets/manifest.json").read_text("utf-8"))["assets"]
@@ -112,6 +119,7 @@ for item in manifesto:
 poses = ROOT / "assets/brand/nox/poses"
 catalogo = (poses / "catalogo.json").read_text("utf-8")
 registrados = {i["path"] for i in manifesto}
+assert len(list(poses.glob("*.png"))) >= 36
 for png in poses.glob("*.png"):
     if f'"{png.name}"' not in catalogo:
         erros.append(f"pose fora do catálogo: {png.name}")

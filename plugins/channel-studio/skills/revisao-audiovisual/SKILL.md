@@ -8,3 +8,7 @@ description: "Inspecionar áudio e imagem renderizados."
 Aplique o [escopo](../../ESCOPO.md) ao pedido.
 
 Confira hash da versão, duração, resolução e áudio. Use amostragem de analise-de-referencias e abra trechos suspeitos em velocidade normal. Ouça cortes, cheque continuidade, sincronia labial, legendas, clipping e guia visual. Liste tempo, gravidade, evidência e reteste apenas mudanças e adjacências. Declare lacunas de cobertura.
+
+Ferramentas locais opcionais para entradas compatíveis — [review_audio.py](scripts/review_audio.py), [review_visual.py](scripts/review_visual.py), [review_technical.py](scripts/review_technical.py), [extract_review_frames.py](scripts/extract_review_frames.py), [validate_composition.py](scripts/validate_composition.py), [variedade.py](scripts/variedade.py), [test_variedade.py](scripts/test_variedade.py). Confira o contrato e os argumentos no script antes de usar. Não converta o projeto inteiro para uma checagem.
+
+Para variedade, compare até cinco pastas do mesmo formato. resumo.json aceita id, tipo, falas (lista de textos) e beats (lista com id, scene, duration em segundos e props com midia). As heurísticas de texto são PT-BR. Para composição HD opcional valide o contrato antes de extrair quadros. Para outro formato, use a amostragem geral. Registre defeito, intervalo, impacto, evidência, reparo e reteste.

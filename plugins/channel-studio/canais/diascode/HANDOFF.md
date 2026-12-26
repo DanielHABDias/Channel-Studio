@@ -1,2 +1,2 @@
 # Planejamento 2027
-A definir nome e piloto. Sem produção iniciada.
+Nome provisório escolhido. Piloto e nome definitivo pendentes. Sem produção iniciada.

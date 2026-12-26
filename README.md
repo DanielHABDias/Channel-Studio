@@ -1,7 +1,7 @@
 # Channel Studio
 Estúdio de produção para canais independentes. O [Channel Studio Plugin](plugins/channel-studio/README.md) inclui os pacotes no diretório instalado para que também funcionem fora deste repositório.
 
-## Instalação no Claude Code após merge
+## Instalação no Claude Code
 ```sh
 claude plugin marketplace add DanielHABDias/DiazVerso-Plugin
 claude plugin install channel-studio@channel-studio
@@ -9,7 +9,7 @@ claude plugin install channel-studio@channel-studio
 Em instalação anterior registre origem e escopo, desative diazverso@diazverso e remova apenas o catálogo antigo diazverso após confirmar que não serve outros plugins. Refaça a adição e instalação acima no mesmo escopo. Reinicie a sessão e confira /channel-studio:setup e os agentes. Para reverter use checkout separado de bef5f31 como marketplace local, sem alterar projetos.
 
 ## Migração futura
-Com autorização, renomear o mesmo repositório para Channel-Studio, atualizar repository no manifesto, remotes, instruções e fontes privadas. Testar acesso por SSH/HTTPS com conta autorizada e reinstalar o catálogo com nova origem conservando seu identificador. Não depender de redirecionamento. [Acervo](historico/README.md) fora do pacote.
+Com autorização, renomear o mesmo repositório para Channel-Studio, atualizar repository no manifesto, remotes, instruções e fontes privadas. Testar acesso por SSH/HTTPS com conta autorizada e reinstalar o catálogo com nova origem conservando seu identificador. Não depender de redirecionamento. [Auditoria da migração](docs/auditoria.md).
 
 ## Produção
 Para iniciar, escolher canal e objetivo, pesquisar, aprovar promessa e roteiro, produzir, revisar e entregar. Para retomar conferir última versão e aprovações, para Short usar shorts, para peça avulsa ir direto à skill. Exemplo de teste independente em diascode — criar Short em inglês sobre um erro reproduzível, capa e descrição, conferir voz autorizada e ausência de mascote. Repetir em diasanimations com história original PT-BR e testar separadamente um post DiazVerso.

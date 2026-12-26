@@ -1,2 +1,2 @@
-# Identidade
-Reservado para ativos aprovados com origem, direitos e versão.
+# System Design Motion Graphics + Soft Neo-Brutalism
+Direção provisória com formas acolhedoras e contornos pretos. Dar profundidade com borda deslocada e sombra suave cinza, pastel ou preta. Referência de janelas macOS sem logotipos. Aplicar o [guia do canal](../diascode_contexto.md) e a [técnica de desenho](../../../skills/motion-design/SKILL.md).
