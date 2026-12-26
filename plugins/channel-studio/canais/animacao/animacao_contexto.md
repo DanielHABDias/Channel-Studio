@@ -1,3 +1,0 @@
-# Animação (rótulo provisório). Público brasileiro de histórias de fantasia e superação em PT-BR. Voz sintética natural autorizada. Curtas e episódios em 2D, 3D ou Roblox. Pesquisar tendências nacionais. Abrir com o desejo do protagonista, alternar tensão e pausa, cobrar um custo pela escolha e mostrar sua consequência. Criar personagens, eventos e diálogos próprios. Um mentor ou torneio é referência estrutural, trocar nomes não autoriza adaptação. Título sugere o dilema, capa mostra a emoção em silhueta legível. Avaliar público infantil pelo conteúdo real. Nenhum protagonista herdado sem confirmação.
-
-Nome, paleta, fontes e mascote em aberto. Sem conta ou publicação autorizada. [Identidade](identidade/README.md) e [referências](referencias/README.md).

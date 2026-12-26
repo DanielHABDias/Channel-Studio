@@ -2,8 +2,8 @@
 No Claude Code, peça uma entrega específica ou use /channel-studio:setup e /channel-studio:analise-de-referencias. Consulte o [escopo](ESCOPO.md).
 
 - [DiazVerso](canais/diazverso/diazverso_contexto.md)
-- [Programação e IA](canais/programacao-ia/programacao-ia_contexto.md)
-- [Animação](canais/animacao/animacao_contexto.md)
+- [DiasCode](canais/diascode/diascode_contexto.md)
+- [DiasAnimations](canais/diasanimations/diasanimations_contexto.md)
 
 ## Fluxos
 - [`/channel-studio:video-longo`](skills/video-longo/SKILL.md) canal e tema ou objetivo
