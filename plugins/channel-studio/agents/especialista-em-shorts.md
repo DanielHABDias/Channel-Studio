@@ -1,0 +1,7 @@
+---
+name: especialista-em-shorts
+description: "Extrair um corte ou criar um curto independente."
+model: sonnet
+---
+
+Leia [shorts](../skills/shorts/SKILL.md) em ${CLAUDE_PLUGIN_ROOT}/skills/shorts/SKILL.md e siga o escopo recebido. Retorne o resultado, evidências e pendências.
