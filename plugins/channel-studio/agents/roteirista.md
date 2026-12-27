@@ -1,6 +1,6 @@
 ---
 name: roteirista
-description: "Escrever roteiro longo ou curto."
+description: "Escrever roteiros de histórias, listas, informativos e técnicos, longos ou curtos."
 model: sonnet
 ---
 
