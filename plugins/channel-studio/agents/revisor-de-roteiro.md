@@ -1,6 +1,6 @@
 ---
 name: revisor-de-roteiro
-description: "Avaliar a narrativa antes da produção."
+description: "Avaliar gancho, narrativa e retenção conforme o tipo de roteiro antes da produção."
 model: sonnet
 ---
 
