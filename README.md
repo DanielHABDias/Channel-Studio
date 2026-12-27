@@ -1,22 +1,54 @@
 # Channel Studio
-Estúdio de produção para canais independentes. O [Channel Studio Plugin](plugins/channel-studio/README.md) inclui os pacotes no diretório instalado para que também funcionem fora deste repositório.
 
-## Instalação no Claude Code
+Plugin modular para Claude voltado à produção de conteúdo audiovisual em canais independentes. Reúne agentes e skills especializados em pesquisa, roteiro, narração, motion design, animação, edição, revisão, publicação e análise de desempenho.
+
+O [Channel Studio Plugin](plugins/channel-studio/README.md) contém 23 agentes e 38 skills na versão 3.6.0. As capacidades são reutilizáveis entre canais; cada canal fornece seu próprio contexto, identidade, idioma e referências.
+
+## Instalação
+
+**Claude na web:** em [Plugins](https://claude.ai/plugins), adicione um marketplace a partir de `https://github.com/DanielHABDias/Channel-Studio` e habilite `channel-studio`. A sincronização com Claude Code utiliza a mesma conta quando suportada.
+
+**Claude Code:**
+
 ```sh
-claude plugin marketplace add DanielHABDias/DiazVerso-Plugin
+claude plugin marketplace add DanielHABDias/Channel-Studio
 claude plugin install channel-studio@channel-studio
 ```
-Em instalação anterior registre origem e escopo, desative a instalação anterior e remova apenas seu catálogo após confirmar que não serve outros plugins. Refaça a adição e instalação acima no mesmo escopo. Reinicie a sessão e confira /channel-studio:setup e os agentes. Para reverter use checkout separado de bef5f31 como marketplace local, sem alterar projetos.
 
-## Migração futura
-Com autorização, renomear o mesmo repositório para Channel-Studio, atualizar remotes, instruções e fontes privadas. Testar acesso por SSH/HTTPS com conta autorizada e reinstalar o catálogo com nova origem conservando seu identificador. Não depender de redirecionamento. [Auditoria da migração](docs/auditoria.md).
+Reinicie a sessão e confira `/channel-studio:setup`. Os agentes, hooks e ferramentas locais dependem do ambiente de execução e das permissões disponíveis.
+
+### Atualizar uma instalação anterior
+
+O repositório foi renomeado de DiazVerso-Plugin para Channel-Studio. O identificador do marketplace e do plugin permanece `channel-studio`. Se a instalação anterior estiver funcionando, confira a versão; se precisar atualizar a origem, remova apenas o catálogo antigo após confirmar que não serve outros plugins, e adicione o novo endereço no mesmo escopo.
+
+Nos clones locais existentes, atualize o remote:
+
+```sh
+git remote set-url origin https://github.com/DanielHABDias/Channel-Studio.git
+```
+
+O histórico da migração está documentado em [docs/auditoria.md](docs/auditoria.md).
 
 ## Produção
-Para iniciar, escolher canal e objetivo, pesquisar, aprovar promessa e roteiro, produzir, revisar e entregar. Para retomar conferir última versão e aprovações, para Short usar shorts, para peça avulsa ir direto à skill. Veja no guia do plugin como adicionar um canal por contexto.
 
-Lotes opcionais por canal e etapa. Durante o dia priorizar Roblox e deixar renders, transcrição e extração pesados para janela noturna autorizada. Separar saídas por ID e revisão, verificar espaço e energia, limitar concorrência, registrar falhas por item e retomar apenas incompletos. Nenhum agendamento instalado.
+- **Vídeo longo:** `/channel-studio:video-longo`
+- **Shorts:** `/channel-studio:shorts`
+- **Posts:** `/channel-studio:posts`
+- **Referências:** `/channel-studio:analise-de-referencias`
+- **Desempenho:** `/channel-studio:analise-de-desempenho`
+- **Conformidade e recursos:** `/channel-studio:conformidade-youtube` (sob demanda)
+- **Retomada:** `/channel-studio:retomar`
 
-Para comparar fluxos use o mesmo prompt, vídeo, ativos, modelo, cache, fps e resolução. Isole ferramentas em sessões separadas. Registre tokens por modelo, chamadas, revisões, tempo humano e render local, tamanho, reabertura, legibilidade, ritmo, sincronia, variedade e aderência em avaliação cega. Uma amostra é indicativa.
+O orquestrador seleciona o canal e os especialistas pertinentes. As pausas de aprovação distinguem decisões criativas das etapas automáticas: tema, embalagem, roteiro, gravação humana quando aplicável e vídeo final. As regras específicas de cada canal ficam no respectivo contexto, sem duplicar agents ou skills. O auditor de conformidade atua sob demanda, sem acrescentar uma etapa obrigatória ao fluxo.
 
-## Reuso
-Preservados scripts e licenças internos. Candidatos vistos no GitHub em dezembro de 2026 incluem [Watch](https://github.com/bradautomates/claude-video), [ÍRIS](https://github.com/HiveControlAgents/iris) e [Video Deconstructor](https://github.com/shivam098/video-deconstructor) com metadados MIT, [HyperFrames](https://github.com/heygen-com/hyperframes) Apache-2.0 e [skills Remotion](https://github.com/remotion-dev/skills) sem licença detectada na consulta. Preferir binários locais para amostragem simples. Nenhum pacote externo incorporado. Antes de adotar conferir versão, licença do artefato, manutenção, scripts de instalação, envio de mídia, integração Claude Code, custo e cobertura contra amostra conhecida.
+Consulte o [guia do plugin](plugins/channel-studio/README.md) para adicionar um canal e ver a lista de agentes e skills.
+
+## Processamento e reuso
+
+O editor constrói composições em JavaScript/TypeScript com técnicas de Remotion, HyperFrames e Three.js conforme a entrega. Prefira componentes reutilizáveis e composições responsivas em 16:9 e 9:16. Ferramentas locais de processamento, como o [Content Lab](https://github.com/DanielHABDias/ContentLab), podem ser usadas quando disponíveis, sem tornar o plugin dependente delas.
+
+Lotes são opcionais por canal e etapa. Reserve renders, transcrição e extrações pesadas para janelas autorizadas; separe saídas por ID e revisão, limite concorrência e retome somente itens incompletos. Nenhum agendamento é instalado pelo plugin.
+
+Para comparar fluxos, use o mesmo prompt, vídeo, ativos, modelo, cache, fps e resolução. Registre tokens, tempo humano, render local, revisões, legibilidade, ritmo, sincronia e aderência em avaliação cega. Uma amostra é indicativa.
+
+Preserve licenças e créditos. Consulte a [auditoria de dependências e migração](docs/auditoria.md) antes de incorporar novos recursos externos.
