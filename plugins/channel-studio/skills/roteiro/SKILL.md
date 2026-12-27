@@ -7,6 +7,10 @@ description: "Escrever roteiros de histórias, rankings e listas, vídeos inform
 
 Aplique o [escopo](../../ESCOPO.md) ao pedido. Use a promessa já aprovada, público, idioma, objetivo e formato do contexto. Comece pelo resultado prometido e desenhe o caminho inverso.
 
+## Voz do criador
+
+Se o canal tiver `referencias/voz.md` ou exemplos de fala, leia antes de escrever; a fala real prevalece sobre as regras genéricas de estrutura. Ao receber correção de voz do criador, proponha registrar no guia do canal.
+
 ## Seleção do tipo de roteiro
 
 Escolha pela experiência que o público deve ter, não pelo nome do canal. Abra apenas o guia predominante; em híbridos, consulte outro guia somente para os blocos que precisarem dele.
