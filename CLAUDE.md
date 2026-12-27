@@ -1,11 +1,19 @@
 # Channel Studio
+
+## Entrada do Orquestrador
+
+- Este repositório distribui o plugin `channel-studio` em `plugins/channel-studio/`. Confira o manifesto e o catálogo de agentes, skills e comandos realmente disponíveis na sessão. O Núcleo resolve descoberta, coordenação e contexto; não presuma instalação apenas por encontrar o repositório.
+- Use o [escopo](plugins/channel-studio/ESCOPO.md) para descobrir canais e selecionar somente o solicitado. Se houver vários e o pedido não definir um alvo, liste os disponíveis e pergunte qual usar; dispense essa escolha em tarefas técnicas independentes. Cada canal mantém seu `<id>_contexto.md`, referências, ativos e `HANDOFF.md` de produção; leia somente o pacote selecionado e o handoff pertinente ao projeto.
+- Consulte a [skill de setup](plugins/channel-studio/skills/setup/SKILL.md) para diagnosticar o ambiente necessário à tarefa quando houver lacunas, mudança de máquina/versão ou falha. Reutilize o que já foi verificado e não instale dependências desnecessárias.
+
+## Coordenação e retomada
 O Orquestrador do Núcleo segue plugins/channel-studio/ESCOPO.md. Identifique canal, projeto, versão e entrega. Consulte referências pontuais e <id>_grafo/graph.json apenas se existir e compensar. Gestor de Contexto atualiza incrementalmente. Selecione especialistas pelo [índice](plugins/channel-studio/README.md). Haiku pode auxiliar tarefas simples quando houver ganho. Um escritor por projeto. Só o Orquestrador consolida HANDOFF ao fim, a pedido ou por necessidade crítica, com estado, decisão e próximo passo. Mantenha registros técnicos no projeto.
 
 Em mudanças use branch, preserve ativos e avisos e execute python scripts/validar.py.
 
 
 ## Fluxos do estúdio
-Encaminhe pedidos naturais e comandos ao mesmo fluxo pelo índice abaixo. A [seleção do canal](plugins/channel-studio/ESCOPO.md) vem antes das decisões do fluxo. Para pedidos pontuais use só a skill da etapa. Os 22 especialistas são opções, nunca uma chamada em bloco. Se o plugin não estiver instalado, leia a skill vinculada.
+Encaminhe pedidos naturais e comandos ao mesmo fluxo pelo índice abaixo. A [seleção do canal](plugins/channel-studio/ESCOPO.md) vem antes das decisões do fluxo. Para pedidos pontuais use só a skill da etapa. Os especialistas do catálogo são opções, nunca uma chamada em bloco. Se o plugin não estiver instalado, leia a skill vinculada.
 
 | Comando e entrada | Entrega |
 | --- | --- |
