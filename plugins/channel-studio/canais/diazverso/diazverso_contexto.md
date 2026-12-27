@@ -31,6 +31,6 @@ Abrir o [handoff](HANDOFF.md) ao retomar. Preservar IDs existentes VD_ e SH_ sem
 
 Antes do render, executar [`node conferir.mjs`](conferir.mjs) na pasta do canal com JSON por stdin conforme [exemplo no teste](conferir.test.mjs). Corrigir bloqueios e resolver alertas com Daniel. Conferir visualmente e por escuta os campos declarados.
 
-Base do canal em `DiazVerso-Plugin` @ `afe9c3b`, pacote Channel Studio. Para voz, identidade e ativos, usar apenas o pacote `canais/diazverso`.
+Base do canal em `Channel-Studio` @ `afe9c3b`. Para voz, identidade e ativos, usar apenas o pacote `canais/diazverso`.
 
 Consulte [direção editorial](referencias/direcao.md) por etapa. Motion design contínuo é a direção central. Evitar cortes secos quando a passagem puder manter a leitura de HQ e o Nox canônico. Quando ajudar a revelar uma pista, desenhe o contorno de um painel, preencha a cor e transforme a borda em seta apontando para a prova.
