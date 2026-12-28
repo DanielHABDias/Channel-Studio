@@ -27,3 +27,5 @@ Escolha pela experiência que o público deve ter, não pelo nome do canal. Abra
 Monte uma pauta por bloco com objetivo, fala, ação ou direção visual, duração estimada e, quando factual, evidência e fonte. Defina o gancho, a expectativa aberta, a progressão e a entrega. Em longos, cada capítulo faz avançar o propósito e cria uma razão concreta para assistir ao próximo. Em curtos, concentre a promessa: corte subtramas ou conteúdo que exige outra tese. Em serialização, entregue algo significativo em cada parte, sem inventar promessa ou depender de uma parte inexistente.
 
 Separe fala, ação, tempo e fontes. Leia em voz alta e corte introduções vazias, antecipações redundantes e frases sem função. Teste se a primeira frase funciona sem contexto e se o encerramento cumpre a promessa ou, numa série, fecha o conflito local e abre o próximo. Não force a mesma fórmula, uma virada artificial ou uma chamada interativa em todos os roteiros. O guia especializado determina como a retenção funciona.
+
+Para narrativa ficcional com personagem/franquia conhecida, abra [fan art e fan videos](../fan-art-e-videos/SKILL.md) e aplique o guia de história sem recontar a obra original.

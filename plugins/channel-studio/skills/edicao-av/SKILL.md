@@ -24,3 +24,5 @@ Separe conteúdo e marcas de tempo da disposição espacial. Cada beat recebe wi
 - Dimensione tipografia e espaçamento pelo lado curto. Meça linhas com a fonte carregada e o texto real. Quebre por sentido, preserve palavras-chave e pagine ao atingir o limite de leitura. Em código, mantenha indentação e destaque somente o trecho necessário.
 - Para fotos e vídeos, transforme a caixa do assunto junto com a mídia. Use contain para conteúdo indivisível. Só use cover se a área importante continuar visível durante toda a ação. Recalcule âncoras e trajetórias após mudar o layout.
 - Confira prévias nos dois formatos em entrada, maior ocupação, transições e saída. Compare o mesmo tempo narrativo. Corrija o componente e repita as duas verificações. Exporte apenas as variantes solicitadas.
+
+Se a entrega for fan video com personagem conhecido, consulte [fan art e fan videos](../fan-art-e-videos/SKILL.md) antes de produzir ativos e siga a direção de arte do canal.

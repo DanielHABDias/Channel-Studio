@@ -40,3 +40,6 @@ Crie canais/<id>/<id>_contexto.md com um identificador curto em minúsculas. Reg
 
 ## Auditoria opcional
 Use `/channel-studio:conformidade-youtube <id> prevenção` ou `/channel-studio:conformidade-youtube <id> recurso YPP` com aviso sem dados pessoais. Para preservar evidências basta o [manifesto opcional](skills/conformidade-youtube/references/processo.md). Nenhuma etapa adicional na produção.
+
+## Criação de fã
+- [Fan art e fan videos](skills/fan-art-e-videos/SKILL.md) sob demanda para capas, imagens, What Ifs e histórias com personagens conhecidos.
