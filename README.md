@@ -2,7 +2,7 @@
 
 Plugin modular para Claude voltado à produção de conteúdo audiovisual em canais independentes. Reúne agentes e skills especializados em pesquisa, roteiro, narração, motion design, animação, edição, revisão, publicação e análise de desempenho.
 
-O [Channel Studio Plugin](plugins/channel-studio/README.md) contém 23 agentes e 38 skills na versão 3.6.0. As capacidades são reutilizáveis entre canais; cada canal fornece seu próprio contexto, identidade, idioma e referências.
+O [Channel Studio Plugin](plugins/channel-studio/README.md) contém 23 agentes e 39 skills na versão 3.6.4. As capacidades são reutilizáveis entre canais; cada canal fornece seu próprio contexto, identidade, idioma e referências.
 
 ## Instalação
 
@@ -45,7 +45,7 @@ Consulte o [guia do plugin](plugins/channel-studio/README.md) para adicionar um 
 
 ## Processamento e reuso
 
-O editor constrói composições em JavaScript/TypeScript com técnicas de Remotion, HyperFrames e Three.js conforme a entrega. Prefira componentes reutilizáveis e composições responsivas em 16:9 e 9:16. Ferramentas locais de processamento, como o [Content Lab](https://github.com/DanielHABDias/ContentLab), podem ser usadas quando disponíveis, sem tornar o plugin dependente delas.
+O editor constrói composições em JavaScript/TypeScript com técnicas de Remotion, HyperFrames e Three.js conforme a entrega. A [skill anime](plugins/channel-studio/skills/animacao-anime/SKILL.md) descreve animação por cels em código e cenários 2D/2.5D, independente da [skill PS2](plugins/channel-studio/skills/retro-ps2/SKILL.md). Prefira componentes reutilizáveis e composições responsivas em 16:9 e 9:16. Ferramentas locais de processamento, como o [Content Lab](https://github.com/DanielHABDias/ContentLab), podem ser usadas quando disponíveis, sem tornar o plugin dependente delas.
 
 Lotes são opcionais por canal e etapa. Reserve renders, transcrição e extrações pesadas para janelas autorizadas; separe saídas por ID e revisão, limite concorrência e retome somente itens incompletos. Nenhum agendamento é instalado pelo plugin.
 

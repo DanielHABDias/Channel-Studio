@@ -1,2 +1,2 @@
 # Planejamento 2027
-Nome provisório escolhido. Sem produção iniciada.
+Nome provisório escolhido. Sem produção de vídeo iniciada. Direção anime definida como principal; PS2/2.5D alternativo. Duas fichas de traje especial aprovadas, duas casuais preparadas para uso; consultar a [identidade](identidade/README.md) e o [guia de ativos](assets/personagens/nox/README.md). Próximo passo: escolher tema e roteiro pelo fluxo vigente, produzir apenas os cels/poses exigidos e provar o plano crítico antes do render.

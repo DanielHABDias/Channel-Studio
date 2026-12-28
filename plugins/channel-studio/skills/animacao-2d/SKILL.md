@@ -8,3 +8,5 @@ description: "Animar personagens e objetos 2D."
 Aplique o [escopo](../../ESCOPO.md) ao pedido.
 
 Faça animatic com poses de intenção, antecipação, contato e reação. Separe camadas com pivôs anatômicos, marque arcos e espaçamento, trave apoios e atrase acessórios. Sincronize bocas com fonemas e teste silhueta antes da limpeza.
+
+Para atuação em estética anime, consulte [animação anime](../animacao-anime/SKILL.md): exposição dos desenhos, poses-chave e composição 2.5D.

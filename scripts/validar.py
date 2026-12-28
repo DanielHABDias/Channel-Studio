@@ -94,7 +94,7 @@ for skill in skills:
 for ref in ("processo", "incidentes", "seguranca"):
     assert (audit.parent/"references"/(ref+".md")).is_file()
 editor = (ROOT/"agents/editor-audiovisual.md").read_text("utf-8")
-for name in ("remotion","hyperframes","three-js","retro-ps2","motion-design"):
+for name in ("remotion","hyperframes","three-js","retro-ps2","motion-design","animacao-anime"):
     assert f"skills/{name}/SKILL.md" in editor
 for name in ("shorts","remotion","hyperframes","three-js","revisao-audiovisual"):
     assert "../edicao-av/SKILL.md" in (ROOT/"skills"/name/"SKILL.md").read_text("utf-8")

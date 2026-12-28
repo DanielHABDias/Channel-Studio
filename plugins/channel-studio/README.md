@@ -27,7 +27,7 @@ Crie canais/<id>/<id>_contexto.md com um identificador curto em minúsculas. Reg
 - [especialista-em-midia](agents/especialista-em-midia.md) → [pesquisa-de-midia](skills/pesquisa-de-midia/SKILL.md)
 - [diretor-de-narracao](agents/diretor-de-narracao.md) → [narracao](skills/narracao/SKILL.md)
 - [designer-de-audio-e-musica](agents/designer-de-audio-e-musica.md) → [design-de-som](skills/design-de-som/SKILL.md)
-- [editor-audiovisual](agents/editor-audiovisual.md) → [edicao-av](skills/edicao-av/SKILL.md)
+- [editor-audiovisual](agents/editor-audiovisual.md) → [edicao-av](skills/edicao-av/SKILL.md), [animação anime](skills/animacao-anime/SKILL.md) ou [PS2](skills/retro-ps2/SKILL.md) sob demanda
 - [especialista-em-shorts](agents/especialista-em-shorts.md) → [shorts](skills/shorts/SKILL.md)
 - [especialista-em-posts](agents/especialista-em-posts.md) → [posts](skills/posts/SKILL.md)
 - [revisor-audiovisual](agents/revisor-audiovisual.md) → [revisao-audiovisual](skills/revisao-audiovisual/SKILL.md)

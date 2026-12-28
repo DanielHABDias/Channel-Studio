@@ -1,3 +1,13 @@
-# Direção inicial
-Personagem original com silhueta expressiva em 3D low-poly retrô. Usar a [técnica PS2](../../../skills/retro-ps2/SKILL.md) sem HUD por padrão. Deixar espaço para atuação, contato e pausa.
-Na introdução, quando servir à história, o mundo nasce em traços, ganha cor por planos e se transforma em cenário vivo. Alinhar a última curva desenhada à primeira silhueta 3D e iniciar a ação por uma escolha do protagonista. Sem ativos aprovados até aqui.
+# Identidade visual — Nox humanoide
+
+Direção principal: anime 2D cinematográfico, expressivo, autoral. Cenário 2D ou 3D para composições 2.5D; sem transformar o personagem em boneco 3D arredondado. Alternativa: low-poly poligonal, texturas e planos inspirados em PS2. Usar [anime](../../../skills/animacao-anime/SKILL.md) ou [PS2](../../../skills/retro-ps2/SKILL.md) conforme direção, sem HUD por padrão.
+
+## Referências do personagem
+- [Anime — traje especial](../assets/personagens/nox/anime/traje-especial.png): referência aprovada principal de identidade.
+- [Anime — roupa casual](../assets/personagens/nox/anime/roupa-casual.png): jaqueta com capuz e forro vermelho, calça e tênis; proposta para histórias cotidianas.
+- [PS2/2.5D — traje especial](../assets/personagens/nox/ps2/traje-especial.png): alternativa poligonal aprovada.
+- [PS2/2.5D — roupa casual](../assets/personagens/nox/ps2/roupa-casual.png): alternativa cotidiana, com os mesmos elementos.
+
+Capuz levantado: o interior escurece completamente o rosto, só olhos luminosos amarelos; não desenhar pele, boca ou nariz na sombra. Capuz abaixado: pele clara, cabelo castanho, olhos amarelo-dourados, rosto e proporções da ficha escolhida. Luvas pretas preservam a silhueta e não são pele escura. Acentos vermelho vivo e azul elétrico de glitch discreto. Traje especial guarda marca triangular/amarelo e botas; casual usa roupa simples, sem brasão de herói. Fixar camiseta, calçado, cabelo e demais detalhes por cena, sem alternar entre poses; resolver divergências menores da ficha antes da produção.
+
+Paleta orientadora, ajustável à luz do plano: preto/carvão #18191F, vermelho #EF2435, amarelo #FFD740, azul elétrico #258BFF. Contraste preto/vermelho prioritário; mundos coloridos e visualmente ricos, cores fortes nas ações e revelações, fundos subordinados ao foco, respiro visual. Não usar cintilação rápida nem saturação indiscriminada. Para preparação das fichas e sprites, consulte [guia de ativos](../assets/personagens/nox/README.md).

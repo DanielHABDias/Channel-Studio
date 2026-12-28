@@ -16,7 +16,7 @@ jobs:
           python-version: '3.11'
       - run: python scripts/validar.py
       - run: python -m compileall -q plugins scripts
-      - run: node --test scripts/motion.test.mjs scripts/layout.test.mjs scripts/etapa.test.mjs
+      - run: node --test scripts/motion.test.mjs scripts/layout.test.mjs scripts/etapa.test.mjs scripts/anime.test.mjs
       - run: python scripts/test_contexto.py
       - run: find plugins/channel-studio/canais -name '*.test.mjs' -exec node --test {} +
       - run: python -m unittest discover -s plugins/channel-studio/skills/revisao-audiovisual/scripts -p 'test_*.py'
