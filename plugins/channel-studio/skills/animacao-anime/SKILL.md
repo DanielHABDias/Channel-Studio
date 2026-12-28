@@ -7,6 +7,9 @@ description: "Construir atuação e animação 2D original em estética anime, c
 
 Aplique o [escopo](../../ESCOPO.md) e a [animação 2D](../animacao-2d/SKILL.md). Escolha a técnica pelo contexto do canal e pelo plano; não recrie personagens, cenas ou sequências identificáveis de terceiros. Esta skill não exige instalar outra engine nem substitui [PS2](../retro-ps2/SKILL.md).
 
+## Direção antes de animar
+Para planos cinematográficos, ação, comédia ou momentos emocionais, consulte [direção cinematográfica e estudos de anime](references/direcao-cinematografica.md). Planeje roteiro visual, geografia, atuação, câmera, iluminação, cor e efeitos como um sistema único. Escolha o grau de acabamento de cada plano pelo impacto narrativo, não por quantidade de movimento.
+
 ## Preparar atuação
 1. Leia ficha aprovada: proporções, silhueta, roupa, paleta, expressões e ângulos. Gere ou recorte cels PNG alpha/SVG originais por pose; não trate ficha com rótulos como sprite final. Mantenha escala, origem, pivôs e apoio comuns. Para rig, separe raiz, quadril, torso, cabeça, olhos, boca, braços, mãos, pernas, cabelo e roupa, só o necessário. Redesenhe ângulos e encurtamentos que uma deformação não resolve.
 2. Storyboard → animatic → planos com intenção, antecipação, ação, contato, reação e assentamento. Use genga (poses-chave), breakdowns e intervalos desenhados; não interpole cada contorno. Separe pose do corpo, câmera, FX e áudio. Trave pés e mãos nos contatos; arcos, direção do olhar, atraso de cabelo/roupa e respiração discreta dão vida. Use smear breve (1–2 quadros), linhas de velocidade e impacto apenas motivados, sem cintilação repetitiva.

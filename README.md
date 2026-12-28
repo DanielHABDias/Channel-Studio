@@ -2,7 +2,7 @@
 
 Plugin modular para Claude voltado à produção de conteúdo audiovisual em canais independentes. Reúne agentes e skills especializados em pesquisa, roteiro, narração, motion design, animação, edição, revisão, publicação e análise de desempenho.
 
-O [Channel Studio Plugin](plugins/channel-studio/README.md) contém 23 agentes e 40 skills na versão 3.6.7. As capacidades são reutilizáveis entre canais; cada canal fornece seu próprio contexto, identidade, idioma e referências.
+O [Channel Studio Plugin](plugins/channel-studio/README.md) contém 23 agentes e 40 skills na versão 3.6.8. As capacidades são reutilizáveis entre canais; cada canal fornece seu próprio contexto, identidade, idioma e referências.
 
 ## Instalação
 
