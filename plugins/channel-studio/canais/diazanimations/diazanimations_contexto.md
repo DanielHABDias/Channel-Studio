@@ -6,6 +6,8 @@ Anime original é a direção principal. Personagem 2D com atuação e cenários
 
 Cores vivas e saturadas com contraste legível, principalmente preto e vermelho na identidade, olhos amarelos e acentos azul elétrico. Cenários vivos, luz com propósito dramático, variedade de cor e composição; preservar hierarquia visual e evitar flashes, poluição e excesso de estímulos. Cortes, contracampos, ação e pausas acompanham a emoção.
 
+Poderes do Nox: azul elétrico e vermelho vivo para escudos, golpes de energia, socos/chutes energizados e corrida em alta velocidade; amarelo/dourado para os olhos e poderes oculares/mentais. Seguir a [identidade dos poderes](identidade/README.md#identidade-dos-poderes-cânone) em todo estilo e etapa de produção.
+
 ## Histórias
 Premissas fantásticas autorais com regras do mundo, protagonista com desejo e algo a perder, urgência, gancho, conflitos escalonados, reviravolta sem contradizer o que foi estabelecido e conclusão recompensadora. Exemplo de hipótese, não roteiro a repetir: num mundo em que todos têm poderes, um protagonista aparentemente sem poder é subestimado na academia; a descoberta de sua capacidade muda a percepção inicial. Variar universos, conflitos, desfechos e formatos; não reproduzir roteiros, cenas ou personagens de terceiros. What Ifs e fan videos são linha opcional identificada como conteúdo de fã, não oficial; use [fan art e fan videos](../../skills/fan-art-e-videos/SKILL.md) quando houver personagem conhecido; verificar permissões e direitos de ativos, personagens, músicas e vozes antes de usar ou monetizar. Avaliar público infantil pelo conteúdo real.
 
