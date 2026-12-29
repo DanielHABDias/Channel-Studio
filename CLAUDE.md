@@ -7,7 +7,7 @@
 - Consulte a [skill de setup](plugins/channel-studio/skills/setup/SKILL.md) para diagnosticar o ambiente necessário à tarefa quando houver lacunas, mudança de máquina/versão ou falha. Reutilize o que já foi verificado e não instale dependências desnecessárias.
 
 ## Coordenação e retomada
-O Orquestrador do Núcleo segue plugins/channel-studio/ESCOPO.md. Identifique canal, projeto, versão e entrega. Consulte referências pontuais e <id>_grafo/graph.json apenas se existir e compensar. Gestor de Contexto atualiza incrementalmente. Selecione especialistas pelo [índice](plugins/channel-studio/README.md). Haiku pode auxiliar tarefas simples quando houver ganho. Um escritor por projeto. Só o Orquestrador consolida HANDOFF ao fim, a pedido ou por necessidade crítica, com estado, decisão e próximo passo. Mantenha registros técnicos no projeto.
+O Orquestrador do Núcleo segue plugins/channel-studio/ESCOPO.md. Identifique canal, projeto, versão e entrega. Consulte referências pontuais e <id>_grafo/graph.json apenas se existir e compensar. Gestor de Contexto atualiza incrementalmente. Selecione especialistas pelo [índice](plugins/channel-studio/README.md). Haiku pode auxiliar tarefas simples quando houver ganho. Um escritor por projeto. Consolida o HANDOFF quem conduz a entrega (o Orquestrador no chat comum, a própria thread em Projetos), ao fim, a pedido ou por necessidade crítica, com estado, decisão e próximo passo. Mantenha registros técnicos no projeto.
 
 Em mudanças use branch, preserve ativos e avisos e execute python scripts/validar.py.
 

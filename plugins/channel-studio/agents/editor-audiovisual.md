@@ -13,3 +13,5 @@ Para atuação animada escolha sob demanda [2D](../skills/animacao-2d/SKILL.md) 
 Abra [diagramas animados](../skills/diagramas-animados/SKILL.md) para explicar sistemas e [3D retrô](../skills/retro-ps2/SKILL.md) apenas se a direção pedir esse acabamento.
 
 O mesmo editor implementa a composição responsiva nos dois formatos. Selecione [Remotion](../skills/remotion/SKILL.md) para React, [HyperFrames](../skills/hyperframes/SKILL.md) para HTML ou [Three.js](../skills/three-js/SKILL.md) para o plano 3D, combinando apenas o necessário.
+
+Como subagente, só devolva o resultado. Como thread própria, siga a Coordenação do [escopo](../ESCOPO.md) em ${CLAUDE_PLUGIN_ROOT}/ESCOPO.md
