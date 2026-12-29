@@ -3,7 +3,7 @@ import tempfile
 import unittest
 from pathlib import Path
 from PIL import Image, ImageDraw
-from thumbnail import parser, render, crop_character
+from thumbnail import parser, render, crop_character, gradient
 
 class ThumbnailTest(unittest.TestCase):
     def test_render(self):
@@ -21,6 +21,9 @@ class ThumbnailTest(unittest.TestCase):
             args=parser().parse_args(["--character",str(p/"character.png"),"--background",str(p/"background.png"),"--font",str(font),"--word","TESTE","--color","#EE9933","--output",str(p/"output.png")])
             result=render(args)
             self.assertLessEqual(max(result["letter_occlusion"]), .55)
+            self.assertEqual(result["character_scale"],args.character_scale)
+            self.assertGreaterEqual(result["character_top"],14)
+            self.assertLessEqual(result["character_top"],30)
             waist=crop_character(ch,"auto",.51)
             self.assertLess(waist.height,ch.height)
             self.assertNotIn((55,80,170,255),[color for _,color in waist.getcolors()])
@@ -30,6 +33,11 @@ class ThumbnailTest(unittest.TestCase):
                 self.assertEqual(img.size,(1280,720))
                 self.assertEqual(img.mode,"RGB")
                 self.assertTrue(any(color==(230,60,70) for _,color in img.getcolors(1000000)))
+            mask=Image.new("L",(20,100),255)
+            g=gradient(mask,"#AA1122",0,42,.62)
+            self.assertEqual(g.getpixel((0,50)),(170,17,34,255))
+            self.assertEqual(g.getpixel((0,99)),(255,255,255,255))
+            self.assertEqual(gradient(mask,"#AA1122",.2,42,.62).tobytes(),gradient(mask,"#AA1122",.2,42,.62).tobytes())
             args.word="duas palavras"
             with self.assertRaises(ValueError): render(args)
 
