@@ -1,5 +1,6 @@
 """Compositor editável de thumbnail 16:9. Requer Pillow."""
 import argparse
+import random
 from PIL import Image, ImageChops, ImageColor, ImageDraw, ImageFilter, ImageFont, ImageOps
 
 WIDTH, HEIGHT = 1280, 720
@@ -37,11 +38,22 @@ def word_masks(word,font,width,height,tracking):
     return (mask.crop(box).resize((width,height),Image.Resampling.LANCZOS),
             [g.crop(box).resize((width,height),Image.Resampling.LANCZOS) for g in glyphs])
 
-def gradient(mask,color):
+def gradient(mask,color,intensity,seed,white_start):
     rgb=ImageColor.getrgb(color)[:3]
+    warm_white=(255,249,239)
     im=Image.new("RGBA",(1,mask.height))
-    im.putdata([tuple(round(v+(255-v)*y/max(1,mask.height-1)) for v in rgb)+(255,) for y in range(mask.height)])
-    im=im.resize(mask.size); im.putalpha(mask)
+    im.putdata([tuple(round(v+(end-v)*max(0,(y/max(1,mask.height-1)-white_start)/(1-white_start))) for v,end in zip(rgb,warm_white))+(255,) for y in range(mask.height)])
+    im=im.resize(mask.size)
+    if intensity:
+        rng=random.Random(seed)
+        material=Image.new("L",(max(2,mask.width//5),max(2,mask.height//5)))
+        material.putdata([rng.randrange(256) for _ in range(material.width*material.height)])
+        material=material.resize(mask.size,Image.Resampling.BICUBIC)
+        fine=Image.new("L",mask.size)
+        fine.putdata([rng.randrange(256) for _ in range(mask.width*mask.height)])
+        noise=Image.blend(material,fine,.35).point(lambda v:round(255-intensity*(255-v)))
+        im=Image.merge("RGBA",tuple(ImageChops.multiply(channel,noise) for channel in im.split()[:3])+(Image.new("L",mask.size,255),))
+    im.putalpha(mask)
     return im
 
 def coverage(glyph,occlusion):
@@ -60,43 +72,64 @@ def overlay_object(a,bg):
     obj.putalpha(alpha)
     bg.alpha_composite(obj,opos)
 
+def fit_word(word,font,width,height,tracking,cover,center,max_occlusion):
+    full,glyphs=word_masks(word,font,width,height,tracking)
+    fractions=[coverage(g,cover) for g in glyphs]
+    if max(fractions)<=max_occlusion:
+        return full,fractions,0
+    # Reallocate width around the occupied central silhouette, never shrink the character.
+    # Search the smallest internal spacing that preserves every glyph.
+    if len(word)<2:
+        raise ValueError("A letra única está muito encoberta; mude a âncora do personagem")
+    splits=sorted(range(1,len(word)),key=lambda i:abs(i/len(word)-center/width))
+    for gap in range(0,round(width*.56),12):
+        for split in splits:
+            left=round(center-gap/2)
+            right_start=left+gap
+            right=width-right_start
+            widths=(left/split,right/(len(word)-split))
+            if min(widths)<22 or max(widths)/min(widths)>1.65: continue
+            left_mask,left_glyphs=word_masks(word[:split],font,left,height,tracking)
+            right_mask,right_glyphs=word_masks(word[split:],font,right,height,tracking)
+            hidden=[coverage(g,cover.crop((0,0,left,height))) for g in left_glyphs]
+            hidden.extend(coverage(g,cover.crop((right_start,0,width,height))) for g in right_glyphs)
+            if max(hidden)<=max_occlusion:
+                result=Image.new("L",(width,height))
+                result.paste(left_mask,(0,0)); result.paste(right_mask,(right_start,0))
+                return result,hidden,gap
+    raise ValueError("Não cabe uma palavra legível com esta silhueta; escolha palavra/posição mais adequada")
+
 def render(a):
     if not a.word.isalpha() or len(a.word)>12:
         raise ValueError("Use uma palavra curta, sem espaço, de até 12 letras")
     for key in ("character_x","character_y","object_x","object_y"):
         if not 0<=getattr(a,key)<=1: raise ValueError("posição relativa deve estar entre 0 e 1")
     if not 0<a.character_scale<=1.5 or not 0<a.object_scale<=1 or not .2<=a.crop_ratio<=1: raise ValueError("escala/crop inválido")
-    if not 0<=a.shadow_opacity<=1 or not 0<=a.max_occlusion<=.6: raise ValueError("opacidade/oclusão inválida")
-    if min(a.padding,a.shadow_blur,a.blur,a.object_censor_strength)<0 or a.padding>100 or not -8<=a.tracking<=24: raise ValueError("margens/efeitos inválidos")
+    if not 0<=a.shadow_opacity<=1 or not 0<=a.max_occlusion<=.6 or not 0<=a.texture_intensity<=.35 or not 0<=a.glow_opacity<=1 or not 0<=a.white_start<1: raise ValueError("opacidade/oclusão/textura inválida")
+    if min(a.padding,a.shadow_blur,a.glow_blur,a.blur,a.object_censor_strength)<0 or a.padding>100 or not -8<=a.tracking<=24: raise ValueError("margens/efeitos inválidos")
     bg=ImageOps.fit(image_rgba(a.background),(WIDTH,HEIGHT)).filter(ImageFilter.GaussianBlur(a.blur))
+    source=crop_character(image_rgba(a.character),a.crop,a.crop_ratio)
+    char,pos=placed(source,a.character_x,a.character_y,round(a.character_scale*HEIGHT),crop=False)
+    if pos[1]<0: pos=(pos[0],0)
+    canvas=Image.new("RGBA",(WIDTH,HEIGHT)); canvas.alpha_composite(char,pos); overlay_object(a,canvas)
     font=ImageFont.truetype(a.font,256)
-    mask,glyphs=word_masks(a.word.upper(),font,WIDTH-2*a.padding,HEIGHT-2*a.padding,a.tracking)
+    width,height=WIDTH-2*a.padding,HEIGHT-2*a.padding
+    cover=canvas.getchannel("A").crop((a.padding,a.padding,WIDTH-a.padding,HEIGHT-a.padding))
+    mask,fractions,gap=fit_word(a.word.upper(),font,width,height,a.tracking,cover,a.character_x*WIDTH-a.padding,a.max_occlusion)
     shadow_mask=Image.new("L",(WIDTH,HEIGHT))
     shadow_mask.paste(mask,(a.padding+a.shadow_x,a.padding+a.shadow_y))
     shadow=Image.new("RGBA",(WIDTH,HEIGHT),"black")
     shadow.putalpha(shadow_mask.filter(ImageFilter.GaussianBlur(a.shadow_blur)).point(lambda x:round(x*a.shadow_opacity)))
     bg.alpha_composite(shadow)
-    bg.alpha_composite(gradient(mask,a.color),(a.padding,a.padding))
-    source=crop_character(image_rgba(a.character),a.crop,a.crop_ratio)
-    # Reduz o personagem somente até que nenhuma letra fique majoritariamente escondida.
-    scale=a.character_scale
-    while scale>=.2:
-        char,pos=placed(source,a.character_x,a.character_y,round(scale*HEIGHT),crop=False)
-        if pos[1]<0:
-            pos=(pos[0],0)
-        if a.crop!="full" and pos[1]+char.height>HEIGHT:
-            pos=(pos[0],max(0,HEIGHT-char.height))
-        canvas=Image.new("RGBA",(WIDTH,HEIGHT))
-        canvas.alpha_composite(char,pos)
-        overlay_object(a,canvas)
-        cover=canvas.getchannel("A").crop((a.padding,a.padding,WIDTH-a.padding,HEIGHT-a.padding))
-        fractions=[coverage(g,cover) for g in glyphs]
-        if max(fractions)<=a.max_occlusion:
-            bg.alpha_composite(canvas)
-            bg.convert("RGB").save(a.output,format="PNG")
-            return {"character_scale":scale,"letter_occlusion":fractions}
-        scale-=.04
-    raise ValueError("Texto encoberto: ajuste personagem, objeto, âncora ou palavra")
+    glow_mask=Image.new("L",(WIDTH,HEIGHT))
+    glow_mask.paste(mask,(a.padding,a.padding))
+    glow=Image.new("RGBA",(WIDTH,HEIGHT),a.color)
+    glow.putalpha(glow_mask.filter(ImageFilter.GaussianBlur(a.glow_blur)).point(lambda x:round(x*a.glow_opacity)))
+    bg.alpha_composite(glow)
+    bg.alpha_composite(gradient(mask,a.color,a.texture_intensity,a.texture_seed,a.white_start),(a.padding,a.padding))
+    bg.alpha_composite(canvas)
+    bg.convert("RGB").save(a.output,format="PNG")
+    return {"character_scale":a.character_scale,"letter_occlusion":fractions,"internal_gap":gap,"character_top":pos[1]}
 
 def parser():
     p=argparse.ArgumentParser(description=__doc__)
@@ -107,9 +140,9 @@ def parser():
     p.add_argument("--crop-ratio",type=float,default=.56)
     p.add_argument("--object-censor",choices=("none","blur","mosaic"),default="none")
     p.add_argument("--object-censor-strength",type=int,default=12)
-    for key,default in (("character-x",.5),("character-y",.8),("character-scale",.9),("object-x",.5),("object-y",.77),("object-scale",.25),("shadow-opacity",.75),("max-occlusion",.55)):
+    for key,default in (("character-x",.5),("character-y",.51),("character-scale",.94),("object-x",.5),("object-y",.77),("object-scale",.25),("shadow-opacity",.5),("max-occlusion",.55),("texture-intensity",.10),("white-start",.55),("glow-opacity",.4)):
         p.add_argument("--"+key,type=float,default=default)
-    for key,default in (("padding",20),("tracking",0),("shadow-x",8),("shadow-y",12),("shadow-blur",12),("blur",15)):
+    for key,default in (("padding",20),("tracking",-6),("shadow-x",4),("shadow-y",8),("shadow-blur",10),("glow-blur",16),("blur",15),("texture-seed",42)):
         p.add_argument("--"+key,type=int,default=default)
     return p
 
