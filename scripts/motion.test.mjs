@@ -18,3 +18,17 @@ for (const time of [2,1,2]) target.dispatchEvent(Object.assign(new Event('hf-see
 off()
 target.dispatchEvent(new Event('hf-seek'))
 assert.deepEqual(frames,[4,1,4])
+
+const {revealGroup,cameraPoint}=await import('../plugins/channel-studio/skills/motion-design/scripts/motion.mjs')
+const makePath=()=>({getTotalLength:()=>80,setAttribute(k,v){this[k]=v}})
+const group=[makePath(),makePath()]
+revealGroup(group,0.5,{draw:1,fill:1})
+assert.equal(group[0]['stroke-dashoffset'],group[1]['stroke-dashoffset'])
+revealGroup(group,0.5,{draw:1,fill:1,stagger:0.5})
+assert.equal(+group[1]['stroke-dashoffset'],80)
+revealGroup(group,2.5,{draw:1,fill:1,stagger:0.5})
+assert.equal(+group[1]['fill-opacity'],1)
+revealGroup(group,0.5,{draw:1,fill:1,stagger:0.5})
+assert.equal(+group[1]['fill-opacity'],0)
+assert.deepEqual(cameraPoint({x:10,y:8},{x:2,y:1,zoom:2},0),{x:10,y:8})
+assert.deepEqual(cameraPoint({x:10,y:8},{x:2,y:1,zoom:2},1),{x:16,y:14})
