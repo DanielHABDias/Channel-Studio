@@ -13,7 +13,7 @@ Em mudanças use branch, preserve ativos e avisos e execute python scripts/valid
 
 
 ## Fluxos do estúdio
-Encaminhe pedidos naturais e comandos ao mesmo fluxo pelo índice abaixo. A [seleção do canal](plugins/channel-studio/ESCOPO.md) vem antes das decisões do fluxo. Para pedidos pontuais use só a skill da etapa. Os especialistas do catálogo são opções, nunca uma chamada em bloco. Se o plugin não estiver instalado, leia a skill vinculada.
+Encaminhe pedidos naturais e comandos ao mesmo fluxo pelo índice abaixo. A [seleção do canal](plugins/channel-studio/ESCOPO.md) vem antes das decisões do fluxo. Toda tarefa de verdade, mesmo pontual, é feita pelo agente especializado com a skill dele, nunca o catálogo em bloco. Só ficam diretas pergunta simples, operação mecânica de arquivo e o que nenhum agente cobre. Se o plugin não estiver instalado, leia a skill vinculada.
 
 | Comando e entrada | Entrega |
 | --- | --- |

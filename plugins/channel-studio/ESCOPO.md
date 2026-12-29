@@ -13,7 +13,7 @@ Sem mídia privada em terceiros, publicação, agendamento ou criação de conta
 
 
 ## Coordenação
-Com o Núcleo, nucleo:orquestracao decide quem atua, onde e em qual modelo (o do agente). Aqui ficam domínio, aprovações e salvaguardas. Sem o Núcleo, delegar é opcional.
+Com o Núcleo, nucleo:orquestracao decide quem atua, onde e em qual modelo (o do agente). Aqui ficam domínio, aprovações e salvaguardas. Com ou sem o Núcleo, toda tarefa de verdade, mesmo pontual, é feita pelo agente especializado com a skill dele. Só ficam diretas pergunta simples, operação mecânica de arquivo e o que nenhum agente cobre.
 
 - **Chat comum:** o Orquestrador delega ao especialista, que usa a skill dele, e consolida o handoff. Subagente só devolve o resultado.
 - **Projetos:** a thread já é o especialista e não delega, salvo busca ampla ou testes (haiku). Onde um fluxo citar outro especialista, inclusive revisor ou consultor-audiovisual, peça ao coordenador uma thread para ele. Uma thread por vez no mesmo projeto.

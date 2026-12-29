@@ -8,7 +8,7 @@ argument-hint: "[canal e tema ou objetivo]"
 
 Aplique o [escopo](../../ESCOPO.md) ao pedido recebido em $ARGUMENTS. Se faltar algum dado, use o contexto confirmado e esclareça apenas lacunas que impeçam avançar.
 
-Use o [índice de especialistas](../../README.md) para abrir apenas as técnicas necessárias. Os nomes indicam responsabilidades. Ajuste a sequência ao material aprovado, sem exigir delegação.
+Use o [índice de especialistas](../../README.md) para abrir apenas as técnicas necessárias. Os nomes indicam responsabilidades. Ajuste a sequência ao material aprovado. Cada etapa é feita pelo agente dela (Coordenação do escopo).
 
 ## Pontos de intervenção
 Execute só o escopo pedido. Antes de cada pausa confira a escolha, a versão e a evidência no projeto. Pule decisões já resolvidas. Apresente a entrega e peça apenas a decisão indicada. Pare até receber resposta. Não trate silêncio como aprovação. As etapas automáticas avançam sem confirmação por agente.
