@@ -1,18 +1,18 @@
 # DiazVerso (Diazverso)
-Cultura pop e super-heróis em PT-BR para fãs brasileiros. Daniel grava a própria voz. Dublagem inglesa opcional em faixa adicional revisada, preservando o áudio original. Estética de HQ, conversa bem-humorada e prova da obra na tela.
+Cultura pop e super-heróis em PT-BR para fãs brasileiros. Narração em voz sintética natural autorizada, com identidade vocal do Daniel como referência. Dublagem inglesa opcional em faixa adicional revisada, preservando a faixa PT-BR. Estética de HQ, conversa bem-humorada e prova da obra na tela.
 
 ## Produção
 
 Abrir o [handoff](HANDOFF.md) ao retomar. Preservar IDs existentes VD_ e SH_ sem inventar numeração. CTA com DIAZVERSO. Posts quadrados 1080×1080 para YouTube, Instagram e Facebook, carrossel de 2 a 10 cards ou quiz/enquete de 2 a 4 opções.
 
-- **Voz:** antes de roteirizar, ler [referencias/voz.md](referencias/voz.md) e um exemplo real.
+- **Voz:** antes de roteirizar, ler [referencias/voz.md](referencias/voz.md) e um exemplo real. Direção natural, sem teatralizar; use perfil autorizado e compatível com o destino. Confira timbre, pronúncia, entonação e pausas em amostra breve.
 - **Entrega:** kit manual para o criador. O plugin nunca publica, agenda nem envia neste canal.
 - **Formato:** longo tem título e thumbnail A e B. Short, só A, em 9:16, normalmente cortado do longo e com chamada para ele.
 - **Roteiro:** gancho no primeiro segundo, fala conversada, prova que avança a tese, humor seco. Fonte e direção fora da fala. Longo: pelo menos duas chamadas naturais no desenvolvimento, inscrição e like no fim, só indicando vídeos reais do canal. Short: uma chamada curta. Última palavra: **falou**.
 
 ## Edição e som
 
-- **Edição:** Nox canônico disponível antes do plano. Sincronia pela transcrição Whisper `large-v3` da narração final. Cada cena mostra a prova da fala ou tem função clara, conferida em prévia.
+- **Edição:** Nox canônico disponível antes do plano. Sincronia pela transcrição Whisper `large-v3` da narração final; planeje por âncoras de frases/palavras quando a ferramenta suportar e confira os tempos reais no render. Cada cena mostra a prova da fala ou tem função clara, conferida em prévia ou render.
 - **Cena com som original:** 2 a 3 no longo, em vídeo autorizado real da obra, com o áudio dela e a narração pausada. Dublagem PT-BR primeiro; em inglês, traduzir com caixinhas sincronizadas. Identificar a adaptação. Painel, foto e slideshow ficam sob narração. Sem trecho conferido, manter a narração ou registrar a pendência.
 - **Obra na tela:** filme, desenho e série sempre espelhados e com filtro de TV; jogo e HQ, não. Obra crua em tela cheia leva moldura.
 - **Som:** trilha licenciada audível abaixo da voz; efeitos no evento, abaixo da fala. Legenda por palavra no Short inteiro; no longo, no gancho e nos apartes, além da tradução.
@@ -32,6 +32,6 @@ Abrir o [handoff](HANDOFF.md) ao retomar. Preservar IDs existentes VD_ e SH_ sem
 
 Antes do render, executar [`node conferir.mjs`](conferir.mjs) na pasta do canal com JSON por stdin conforme [exemplo no teste](conferir.test.mjs). Corrigir bloqueios e resolver alertas com Daniel. Conferir visualmente e por escuta os campos declarados.
 
-Base do canal em `Channel-Studio` @ `afe9c3b`. Para voz, identidade e ativos, usar apenas o pacote `canais/diazverso`.
+Para voz, identidade e ativos, usar apenas o pacote deste canal.
 
 Consulte [direção editorial](referencias/direcao.md) por etapa. Motion design contínuo é a direção central. Evitar cortes secos quando a passagem puder manter a leitura de HQ e o Nox canônico. Quando ajudar a revelar uma pista, desenhe o contorno de um painel, preencha a cor e transforme a borda em seta apontando para a prova.

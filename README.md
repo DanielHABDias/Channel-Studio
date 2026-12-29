@@ -2,7 +2,7 @@
 
 Plugin modular para Claude voltado à produção de conteúdo audiovisual em canais independentes. Reúne agentes e skills especializados em pesquisa, roteiro, narração, motion design, animação, edição, revisão, publicação e análise de desempenho.
 
-O [Channel Studio Plugin](plugins/channel-studio/README.md) contém 23 agentes e 40 skills na versão 3.6.10. As capacidades são reutilizáveis entre canais; cada canal fornece seu próprio contexto, identidade, idioma e referências.
+O [Channel Studio Plugin](plugins/channel-studio/README.md) contém 23 agentes e 40 skills na versão 3.7.2. As capacidades são reutilizáveis entre canais; cada canal fornece seu próprio contexto, identidade, idioma e referências.
 
 ## Instalação
 
@@ -39,13 +39,13 @@ O histórico da migração está documentado em [docs/auditoria.md](docs/auditor
 - **Conformidade e recursos:** `/channel-studio:conformidade-youtube` (sob demanda)
 - **Retomada:** `/channel-studio:retomar`
 
-O orquestrador seleciona o canal e os especialistas pertinentes. As pausas de aprovação distinguem decisões criativas das etapas automáticas: tema, embalagem, roteiro, gravação humana quando aplicável e vídeo final. As regras específicas de cada canal ficam no respectivo contexto, sem duplicar agents ou skills. O auditor de conformidade atua sob demanda, sem acrescentar uma etapa obrigatória ao fluxo.
+O orquestrador seleciona o canal e os especialistas pertinentes. As pausas de aprovação distinguem decisões criativas das etapas automáticas: tema, embalagem, roteiro, voz conforme o contexto e vídeo final. As regras específicas de cada canal ficam no respectivo contexto, sem duplicar agents ou skills. O auditor de conformidade atua sob demanda, sem acrescentar uma etapa obrigatória ao fluxo.
 
 Consulte o [guia do plugin](plugins/channel-studio/README.md) para adicionar um canal e ver a lista de agentes e skills.
 
 ## Processamento e reuso
 
-O editor constrói composições em JavaScript/TypeScript com técnicas de Remotion, HyperFrames e Three.js conforme a entrega. A [skill anime](plugins/channel-studio/skills/animacao-anime/SKILL.md) descreve animação por cels em código e cenários 2D/2.5D, independente da [skill PS2](plugins/channel-studio/skills/retro-ps2/SKILL.md). Prefira componentes reutilizáveis e composições responsivas em 16:9 e 9:16. Ferramentas locais de processamento, como o [Content Lab](https://github.com/DanielHABDias/ContentLab), podem ser usadas quando disponíveis, sem tornar o plugin dependente delas.
+O editor constrói composições em JavaScript/TypeScript com técnicas de Remotion, HyperFrames e Three.js conforme a entrega. A [skill anime](plugins/channel-studio/skills/animacao-anime/SKILL.md) descreve animação por cels em código e cenários 2D/2.5D, independente da [skill PS2](plugins/channel-studio/skills/retro-ps2/SKILL.md). Prefira componentes reutilizáveis e composições responsivas em 16:9 e 9:16. O [Content Lab](https://github.com/DanielHABDias/ContentLab) é uma opção de produção escolhida pelo usuário, com MCP e plugin próprios. Consulte o [fluxo integrado](plugins/channel-studio/skills/edicao-av/references/content-lab.md) para preparar roteiros, cenas livres e áudio com sincronia por palavras/frases, enviar vários projetos à fila serial e revisar conforme as aprovações do canal. Sem o Lab, o editor usa as ferramentas de composição escolhidas.
 
 Lotes são opcionais por canal e etapa. Reserve renders, transcrição e extrações pesadas para janelas autorizadas; separe saídas por ID e revisão, limite concorrência e retome somente itens incompletos. Nenhum agendamento é instalado pelo plugin.
 

@@ -5,7 +5,7 @@ description: "Criar efeitos sonoros originais por síntese, preparar WAV para ed
 
 # Design de som
 
-Aplique o [escopo](../../ESCOPO.md) ao pedido. Marque no corte o evento, o instante de contato, a duração, a emoção e o espaço ocupado pela fala. Decida onde o silêncio comunica melhor. Para selecionar faixas ou efeitos existentes, consulte [pesquisa de áudio](../pesquisa-de-audio/SKILL.md).
+Aplique o [escopo](../../ESCOPO.md) ao pedido. Marque no corte o evento, o instante de contato, a duração, a emoção e o espaço ocupado pela fala. Se o editor planejar por âncoras, associe entrada/saída de música e efeitos a frases ou palavras do roteiro; o tempo é resolvido depois do áudio, conforme a [integração](../edicao-av/references/content-lab.md). Decida onde o silêncio comunica melhor. Para selecionar faixas ou efeitos existentes, consulte [pesquisa de áudio](../pesquisa-de-audio/SKILL.md).
 
 ## Efeitos originais sob demanda
 

@@ -13,6 +13,9 @@ Crie canais/<id>/<id>_contexto.md com um identificador curto em minúsculas. Reg
 - [`/channel-studio:publicacao-multiplataforma`](skills/publicacao-multiplataforma/SKILL.md) versão, destino e ação
 - [`/channel-studio:retomar`](skills/retomar/SKILL.md) canal e projeto
 
+## Produção com Content Lab
+O usuário escolhe a ferramenta de produção uma vez por projeto ou lote. Consulte [integração](skills/edicao-av/references/content-lab.md) quando escolher Content Lab: MCP ativo, narração sintética em blocos, edição ancorada por fala, fila serial e retomada por ID. Os agentes do estúdio definem a criação e a revisão; o Lab executa o processamento.
+
 ## Especialistas e entradas
 - [estrategista-de-temas](agents/estrategista-de-temas.md) → [estrategia-de-temas](skills/estrategia-de-temas/SKILL.md)
 - [pesquisador](agents/pesquisador.md) → [pesquisa](skills/pesquisa/SKILL.md)
