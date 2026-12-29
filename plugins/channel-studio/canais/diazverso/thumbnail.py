@@ -40,20 +40,19 @@ def word_masks(word,font,width,height,tracking):
 
 def gradient(mask,color,intensity,seed,white_start):
     rgb=ImageColor.getrgb(color)[:3]
+    warm_white=(255,249,239)
     im=Image.new("RGBA",(1,mask.height))
-    im.putdata([tuple(round(v+(255-v)*max(0,(y/max(1,mask.height-1)-white_start)/(1-white_start))) for v in rgb)+(255,) for y in range(mask.height)])
+    im.putdata([tuple(round(v+(end-v)*max(0,(y/max(1,mask.height-1)-white_start)/(1-white_start))) for v,end in zip(rgb,warm_white))+(255,) for y in range(mask.height)])
     im=im.resize(mask.size)
     if intensity:
         rng=random.Random(seed)
-        # Camadas de grão fino e manchas irregulares, estáveis por seed.
-        coarse=Image.new("L",(max(1,mask.width//7),max(1,mask.height//7)))
-        coarse.putdata([rng.randrange(256) for _ in range(coarse.width*coarse.height)])
-        grain=coarse.resize(mask.size,Image.Resampling.BICUBIC)
-        tone=grain.point(lambda value:round(255-intensity*(255-value)*.65))
-        rgb_channels=im.split()[:3]
-        im=Image.merge("RGBA",tuple(ImageChops.multiply(channel,tone) for channel in rgb_channels)+(Image.new("L",mask.size,255),))
-        dust=grain.point(lambda value:round(255-intensity*200) if value<30 else 255)
-        mask=ImageChops.multiply(mask,dust)
+        material=Image.new("L",(max(2,mask.width//5),max(2,mask.height//5)))
+        material.putdata([rng.randrange(256) for _ in range(material.width*material.height)])
+        material=material.resize(mask.size,Image.Resampling.BICUBIC)
+        fine=Image.new("L",mask.size)
+        fine.putdata([rng.randrange(256) for _ in range(mask.width*mask.height)])
+        noise=Image.blend(material,fine,.35).point(lambda v:round(255-intensity*(255-v)))
+        im=Image.merge("RGBA",tuple(ImageChops.multiply(channel,noise) for channel in im.split()[:3])+(Image.new("L",mask.size,255),))
     im.putalpha(mask)
     return im
 
@@ -88,7 +87,8 @@ def fit_word(word,font,width,height,tracking,cover,center,max_occlusion):
             left=round(center-gap/2)
             right_start=left+gap
             right=width-right_start
-            if min(left/split,right/(len(word)-split))<22: continue
+            widths=(left/split,right/(len(word)-split))
+            if min(widths)<22 or max(widths)/min(widths)>1.65: continue
             left_mask,left_glyphs=word_masks(word[:split],font,left,height,tracking)
             right_mask,right_glyphs=word_masks(word[split:],font,right,height,tracking)
             hidden=[coverage(g,cover.crop((0,0,left,height))) for g in left_glyphs]
@@ -105,8 +105,8 @@ def render(a):
     for key in ("character_x","character_y","object_x","object_y"):
         if not 0<=getattr(a,key)<=1: raise ValueError("posição relativa deve estar entre 0 e 1")
     if not 0<a.character_scale<=1.5 or not 0<a.object_scale<=1 or not .2<=a.crop_ratio<=1: raise ValueError("escala/crop inválido")
-    if not 0<=a.shadow_opacity<=1 or not 0<=a.max_occlusion<=.6 or not 0<=a.texture_intensity<=.6 or not 0<=a.white_start<1: raise ValueError("opacidade/oclusão/textura inválida")
-    if min(a.padding,a.shadow_blur,a.blur,a.object_censor_strength)<0 or a.padding>100 or not -8<=a.tracking<=24: raise ValueError("margens/efeitos inválidos")
+    if not 0<=a.shadow_opacity<=1 or not 0<=a.max_occlusion<=.6 or not 0<=a.texture_intensity<=.35 or not 0<=a.glow_opacity<=1 or not 0<=a.white_start<1: raise ValueError("opacidade/oclusão/textura inválida")
+    if min(a.padding,a.shadow_blur,a.glow_blur,a.blur,a.object_censor_strength)<0 or a.padding>100 or not -8<=a.tracking<=24: raise ValueError("margens/efeitos inválidos")
     bg=ImageOps.fit(image_rgba(a.background),(WIDTH,HEIGHT)).filter(ImageFilter.GaussianBlur(a.blur))
     source=crop_character(image_rgba(a.character),a.crop,a.crop_ratio)
     char,pos=placed(source,a.character_x,a.character_y,round(a.character_scale*HEIGHT),crop=False)
@@ -121,6 +121,11 @@ def render(a):
     shadow=Image.new("RGBA",(WIDTH,HEIGHT),"black")
     shadow.putalpha(shadow_mask.filter(ImageFilter.GaussianBlur(a.shadow_blur)).point(lambda x:round(x*a.shadow_opacity)))
     bg.alpha_composite(shadow)
+    glow_mask=Image.new("L",(WIDTH,HEIGHT))
+    glow_mask.paste(mask,(a.padding,a.padding))
+    glow=Image.new("RGBA",(WIDTH,HEIGHT),a.color)
+    glow.putalpha(glow_mask.filter(ImageFilter.GaussianBlur(a.glow_blur)).point(lambda x:round(x*a.glow_opacity)))
+    bg.alpha_composite(glow)
     bg.alpha_composite(gradient(mask,a.color,a.texture_intensity,a.texture_seed,a.white_start),(a.padding,a.padding))
     bg.alpha_composite(canvas)
     bg.convert("RGB").save(a.output,format="PNG")
@@ -135,9 +140,9 @@ def parser():
     p.add_argument("--crop-ratio",type=float,default=.56)
     p.add_argument("--object-censor",choices=("none","blur","mosaic"),default="none")
     p.add_argument("--object-censor-strength",type=int,default=12)
-    for key,default in (("character-x",.5),("character-y",.51),("character-scale",.94),("object-x",.5),("object-y",.77),("object-scale",.25),("shadow-opacity",.75),("max-occlusion",.55),("texture-intensity",.32),("white-start",.62)):
+    for key,default in (("character-x",.5),("character-y",.51),("character-scale",.94),("object-x",.5),("object-y",.77),("object-scale",.25),("shadow-opacity",.5),("max-occlusion",.55),("texture-intensity",.10),("white-start",.55),("glow-opacity",.4)):
         p.add_argument("--"+key,type=float,default=default)
-    for key,default in (("padding",20),("tracking",0),("shadow-x",8),("shadow-y",12),("shadow-blur",12),("blur",15),("texture-seed",42)):
+    for key,default in (("padding",20),("tracking",-6),("shadow-x",4),("shadow-y",8),("shadow-blur",10),("glow-blur",16),("blur",15),("texture-seed",42)):
         p.add_argument("--"+key,type=int,default=default)
     return p
 

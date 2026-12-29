@@ -36,8 +36,10 @@ class ThumbnailTest(unittest.TestCase):
             mask=Image.new("L",(20,100),255)
             g=gradient(mask,"#AA1122",0,42,.62)
             self.assertEqual(g.getpixel((0,50)),(170,17,34,255))
-            self.assertEqual(g.getpixel((0,99)),(255,255,255,255))
+            self.assertEqual(g.getpixel((0,99)),(255,249,239,255))
             self.assertEqual(gradient(mask,"#AA1122",.2,42,.62).tobytes(),gradient(mask,"#AA1122",.2,42,.62).tobytes())
+            self.assertNotEqual(gradient(mask,"#AA1122",.02,42,.62).tobytes(),gradient(mask,"#AA1122",.08,42,.62).tobytes())
+            self.assertNotEqual(gradient(mask,"#AA1122",.02,42,.62).tobytes(),gradient(mask,"#AA1122",.02,43,.62).tobytes())
             args.word="duas palavras"
             with self.assertRaises(ValueError): render(args)
 
