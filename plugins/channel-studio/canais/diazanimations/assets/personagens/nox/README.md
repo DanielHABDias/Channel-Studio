@@ -11,4 +11,4 @@ Para cada cena, selecione a ficha correspondente antes de produzir ativos. Recor
 
 A [skill anime](../../../../../skills/animacao-anime/SKILL.md) fornece roteiro técnico, exposição por frames e módulo JS reutilizável independente de canal. O [manifesto](../../manifest.json) fixa origem e integridade das fichas. Guardar ativos de produção derivados por projeto/cena, não sobrescrever as fichas.
 
-Os efeitos de poder devem respeitar a [identidade cromática do Nox](../../../identidade/README.md#identidade-dos-poderes-cânone): vermelho/azul para energia física, escudos e velocidade; amarelo para olhos e poderes mentais/oculares.
+Os efeitos de poder devem respeitar a [identidade cromática do Nox](../../../identidade/README.md#identidade-dos-poderes-cânone): vermelho/azul para energia física, escudos e velocidade; roxo para a fusão mais potente de vermelho e azul, e amarelo para olhos e poderes mentais/oculares.

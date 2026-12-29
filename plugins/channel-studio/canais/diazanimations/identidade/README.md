@@ -15,5 +15,6 @@ Paleta orientadora, ajustável à luz do plano: preto/carvão #18191F, vermelho 
 ## Identidade dos poderes (cânone)
 
 - **Azul elétrico (#258BFF) e vermelho vivo (#EF2435):** energia física do Nox; escudos e barreiras, projéteis/ondas de energia, socos e chutes energizados, e rastros de corrida em alta velocidade. As duas cores podem coexistir ou alternar conforme o golpe e o enquadramento; não atribuir efeitos distintos a cada cor sem definição narrativa.
+- **Roxo/violeta:** quando Nox combina as energias vermelha e azul, a fusão produz um golpe de energia mais forte. Visualmente, mostrar os dois fluxos convergindo para roxo na intensificação do golpe; não é uma terceira fonte de poder nem simples decoração. Guardar a fusão para momentos de maior potência, de acordo com a história.
 - **Amarelo/dourado (#FFD740):** olhos luminosos e manifestações de poderes oculares e mentais. Não usar amarelo como cor principal de escudos, golpes físicos ou rastros de velocidade do Nox.
 - A cor comunica a natureza da habilidade, não apenas a iluminação da cena. Preservar essa regra em anime, PS2, thumbnails, sprites, VFX, storyboards e animações. Outros personagens podem usar suas próprias cores. A origem, os limites e o repertório exato de poderes serão definidos conforme cada história, sem inventar uma lista canônica adicional.
