@@ -13,7 +13,7 @@ Em mudanças use branch, preserve ativos e avisos e execute python scripts/valid
 
 
 ## Fluxos do estúdio
-Encaminhe pedidos naturais e comandos ao mesmo fluxo pelo índice abaixo. A [seleção do canal](plugins/channel-studio/ESCOPO.md) vem antes das decisões do fluxo. Toda tarefa de verdade, mesmo pontual, é feita pelo agente especializado com a skill dele, nunca o catálogo em bloco. Só ficam diretas pergunta simples, operação mecânica de arquivo e o que nenhum agente cobre. Se o plugin não estiver instalado, leia a skill vinculada.
+Encaminhe pedidos naturais e comandos ao mesmo fluxo pelo índice abaixo. A [seleção do canal](plugins/channel-studio/ESCOPO.md) vem antes das decisões do fluxo. Toda tarefa de verdade, mesmo pontual, é feita pelo agente especializado com a skill dele, nunca o catálogo em bloco. Perguntas simples e operações mecânicas podem ser diretas ou encaminhadas ao Haiku. Se o plugin não estiver instalado, leia a skill vinculada. Para produção ou edição de vídeo, confirme a ferramenta uma vez conforme o [escopo](plugins/channel-studio/ESCOPO.md#aplicação); se o usuário escolher Content Lab, os especialistas seguem também [contentlab:operar e a integração](plugins/channel-studio/skills/edicao-av/references/content-lab.md).
 
 | Comando e entrada | Entrega |
 | --- | --- |

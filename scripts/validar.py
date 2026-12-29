@@ -110,10 +110,24 @@ market = json.loads((ROOT.parents[1]/".claude-plugin/marketplace.json").read_tex
 assert len(market["plugins"]) == 1 and market["plugins"][0]["name"] == plugin
 assert (ROOT.parents[1]/market["plugins"][0]["source"]).resolve() == ROOT
 assert not (ROOT/"hooks").exists()
+assert not (ROOT/".mcp.json").exists(), "Content Lab é integração opcional, não servidor obrigatório"
+integration = ROOT/"skills/edicao-av/references/content-lab.md"
+assert integration.is_file()
+guide = integration.read_text("utf-8")
+for key in ("contentlab:operar", "contentlab_status", "contentlab_tools", "pipeline_start", "job_status", "queue_shutdown", "âncoras", "blocos", "fila global"):
+    assert key in guide, key
+scope = (ROOT/"ESCOPO.md").read_text("utf-8")
+assert "pergunte uma vez" in scope and "Pule a pergunta" in scope
+assert "Projetos 2.0" in scope and "agente especialista" in scope
+for name in ("edicao-av", "video-longo", "narracao", "setup", "shorts", "retomar"):
+    assert "content-lab.md" in (ROOT/"skills"/name/"SKILL.md").read_text("utf-8"), name
+root_readme = ROOT.parents[1]/"README.md"
+if root_readme.exists():
+    version = json.loads((ROOT/".claude-plugin/plugin.json").read_text("utf-8"))["version"]
+    assert f"versão {version}" in root_readme.read_text("utf-8")
 for file in ROOT.rglob("*"):
     if file.suffix in {".md",".json",".py",".mjs"}:
         data = file.read_text("utf-8")
-        assert not re.search("content[ _-]?lab",data,re.I), file
         if file.suffix == ".json":
             json.loads(data)
 assert not (ROOT.parents[1]/"historico").exists()

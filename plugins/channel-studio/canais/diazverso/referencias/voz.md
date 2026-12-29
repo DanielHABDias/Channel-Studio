@@ -1,5 +1,5 @@
 # Voz do DiazVerso
-Daniel fala como quem conversa com um amigo que também gosta do assunto. Antes de escrever, ler este guia e os exemplos reais.
+A narração sintética preserva a linguagem do Daniel: conversa com um amigo que também gosta do assunto. Antes de escrever, ler este guia e os exemplos reais. Não confundir referência editorial com obrigação de gravação nem com autorização para clonar uma voz.
 
 ## Exemplos reais (ler antes de escrever)
 - Longo publicado "Quem PAGOU?": https://youtu.be/kSHDM_gmB6E ([transcrição](exemplos/transcricao-kSHDM_gmB6E.md))
@@ -20,4 +20,4 @@ Daniel fala como quem conversa com um amigo que também gosta do assunto. Antes 
 - Inventar experiência pessoal. Frases pessoais de um vídeo antigo não se repetem sem o Daniel pedir.
 
 ## Teste antes de entregar
-Ler em voz alta. Trecho que ninguém diria para um amigo é reescrito.
+Ler em voz alta e, na produção, ouvir amostra sintética no perfil selecionado. Trecho que ninguém diria para um amigo é reescrito. Prefira emoção natural por ritmo, pontuação e ênfase, sem gritos ou alterações artificiais de timbre.
