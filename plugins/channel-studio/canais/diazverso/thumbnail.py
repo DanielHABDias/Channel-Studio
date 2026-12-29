@@ -135,7 +135,7 @@ def parser():
     p.add_argument("--crop-ratio",type=float,default=.56)
     p.add_argument("--object-censor",choices=("none","blur","mosaic"),default="none")
     p.add_argument("--object-censor-strength",type=int,default=12)
-    for key,default in (("character-x",.5),("character-y",.51),("character-scale",.94),("object-x",.5),("object-y",.77),("object-scale",.25),("shadow-opacity",.75),("max-occlusion",.55),("texture-intensity",.12),("white-start",.62)):
+    for key,default in (("character-x",.5),("character-y",.51),("character-scale",.94),("object-x",.5),("object-y",.77),("object-scale",.25),("shadow-opacity",.75),("max-occlusion",.55),("texture-intensity",.32),("white-start",.62)):
         p.add_argument("--"+key,type=float,default=default)
     for key,default in (("padding",20),("tracking",0),("shadow-x",8),("shadow-y",12),("shadow-blur",12),("blur",15),("texture-seed",42)):
         p.add_argument("--"+key,type=int,default=default)
