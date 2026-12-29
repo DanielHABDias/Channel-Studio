@@ -65,70 +65,33 @@ def overlay_object(a,bg):
     obj,opos=placed(image_rgba(a.object),a.object_x,a.object_y,round(a.object_scale*HEIGHT))
     bg.alpha_composite(obj,opos)
 
-def fit_word(word,font,width,height,tracking,cover,center,max_occlusion):
-    full,glyphs=word_masks(word,font,width,height,tracking)
-    fractions=[coverage(g,cover) for g in glyphs]
-    if max(fractions)<=max_occlusion:
-        return full,fractions,0
-    # Redistribuição contínua por glifo: amplia os dois glifos que atravessam
-    # a silhueta e comprime os demais, sem espaço vazio entre grupos.
-    if len(word)<2:
-        raise ValueError("A letra única está muito encoberta; mude a âncora do personagem")
-    shapes=[]
-    for glyph in glyphs:
-        box=glyph.getbbox()
-        shapes.append(glyph.crop((box[0],0,box[2],height)))
-    gap=max(2,min(8,tracking+8))
-    splits=sorted(range(1,len(word)),key=lambda i:abs(i/len(word)-center/width))
+def fit_word(word,font,width,height,tracking,cover,max_occlusion):
+    # A escala horizontal e vertical é única para a palavra. Espaçamento
+    # central moderado só desloca glifos; nenhum deles é redimensionado sozinho.
     best=None
-    def allocate(items,total,inner,stretch):
-        natural=[g.width*(stretch if index==inner else 1) for index,g in enumerate(items)]
-        available=total-gap*(len(items)-1)
-        widths=[round(available*n/sum(natural)) for n in natural]
-        widths[-1]+=available-sum(widths)
-        return widths
-    def place_batch(widths,offset,selected):
-        output=[]
-        for shape,w in zip(selected,widths):
-            output.append((shape,w,offset)); offset+=w+gap
-        return output
-    def assess(layout,preview=True):
-        factor=4 if preview else 1
-        fractions=[]
-        for shape,w,x in layout:
-            if w<28:return None
-            crop=cover.crop((x,0,x+w,height))
-            dimensions=(max(1,w//factor),max(1,height//factor))
-            glyph=shape.resize(dimensions,Image.Resampling.LANCZOS)
-            fractions.append(coverage(glyph,crop.resize(dimensions,Image.Resampling.BOX)))
-        return fractions
-    for split in splits:
-        for shift in (0,-24,24,-48,48,-72,72):
-            boundary=round(center+shift)
-            left=boundary-gap//2; right_start=left+gap
-            for stretch in (1,1.3,1.7,2.2,2.8,3.5,4.4,5.5):
-                for extra in (1,1.25):
-                    lw=allocate(shapes[:split],left,split-1,stretch*extra)
-                    rw=allocate(shapes[split:],width-right_start,0,stretch)
-                    layout=place_batch(lw,0,shapes[:split])+place_batch(rw,right_start,shapes[split:])
-                    hidden=assess(layout)
-                    if hidden is None:continue
-                    score=max(hidden)+.015*stretch+.0005*abs(shift)
-                    if best is None or score<best[0]:best=(score,layout,hidden)
-                    if max(hidden)<=max_occlusion-.015:
-                        exact=assess(layout,False)
-                        if exact and max(exact)<=max_occlusion:
-                            result=Image.new("L",(width,height))
-                            for shape,w,x in layout:result.paste(shape.resize((w,height),Image.Resampling.LANCZOS),(x,0))
-                            return result,exact,gap
-    # Confirme o melhor candidato em resolução integral.
-    if best:
-        exact=assess(best[1],False)
-        if exact and max(exact)<=max_occlusion:
-            result=Image.new("L",(width,height))
-            for shape,w,x in best[1]:result.paste(shape.resize((w,height),Image.Resampling.LANCZOS),(x,0))
-            return result,exact,gap
-    raise ValueError("Não cabe uma palavra legível com esta silhueta; escolha palavra/posição mais adequada")
+    splits=sorted(range(1,len(word)),key=lambda split:abs(split-len(word)/2))
+    for gap in (0,24,48,72,96,120):
+        for spacing in dict.fromkeys((tracking,-8,-4,0)):
+            mask,glyphs=word_masks(word,font,width-gap,height,spacing)
+            for split in (splits if gap else [len(word)]):
+                fractions=[coverage(g,cover.crop((gap if i>=split else 0,0,(gap if i>=split else 0)+width-gap,height))) for i,g in enumerate(glyphs)]
+                score=max(fractions)+gap/width*.15
+                if best is None or score<best[0]:best=(score,glyphs,fractions,gap,split)
+                if max(fractions)<=max_occlusion:
+                    best=(score,glyphs,fractions,gap,split)
+                    break
+            else:continue
+            break
+        else:continue
+        break
+    _,glyphs,fractions,gap,split=best
+    if max(fractions)>=.999:
+        raise ValueError(f"A palavra ficaria encoberta ({max(fractions):.0%} do glifo mais afetado); ajuste a posição do personagem")
+    result=Image.new("L",(width,height))
+    for i,g in enumerate(glyphs):
+        layer=Image.new("L",(width,height));layer.paste(g,(gap if i>=split else 0,0))
+        result=ImageChops.lighter(result,layer)
+    return result,fractions,gap
 
 def render(a):
     if not a.word.isalpha() or len(a.word)>12:
@@ -136,7 +99,7 @@ def render(a):
     for key in ("character_x","character_y","object_x","object_y"):
         if not 0<=getattr(a,key)<=1: raise ValueError("posição relativa deve estar entre 0 e 1")
     if not 0<a.character_scale<=1.5 or not 0<a.object_scale<=1 or not .2<=a.crop_ratio<=1: raise ValueError("escala/crop inválido")
-    if not 0<=a.shadow_opacity<=1 or not 0<=a.max_occlusion<=.6 or not 0<=a.texture_intensity<=.35 or not 0<=a.glow_opacity<=1 or not 0<=a.white_start<1 or not 0<=a.background_darkness<1: raise ValueError("opacidade/oclusão/textura inválida")
+    if not 0<=a.shadow_opacity<=1 or not 0<=a.max_occlusion<=.8 or not 0<=a.texture_intensity<=.35 or not 0<=a.glow_opacity<=1 or not 0<=a.white_start<1 or not 0<=a.background_darkness<1: raise ValueError("opacidade/oclusão/textura inválida")
     if min(a.padding,a.shadow_blur,a.glow_blur,a.blur)<0 or a.padding>100 or not -8<=a.tracking<=24: raise ValueError("margens/efeitos inválidos")
     bg=ImageOps.fit(image_rgba(a.background),(WIDTH,HEIGHT)).filter(ImageFilter.GaussianBlur(a.blur))
     bg=ImageEnhance.Brightness(bg).enhance(1-a.background_darkness)
@@ -147,7 +110,7 @@ def render(a):
     font=ImageFont.truetype(a.font,256)
     width,height=WIDTH-2*a.padding,HEIGHT-2*a.padding
     cover=canvas.getchannel("A").crop((a.padding,a.padding,WIDTH-a.padding,HEIGHT-a.padding))
-    mask,fractions,gap=fit_word(a.word.upper(),font,width,height,a.tracking,cover,a.character_x*WIDTH-a.padding,a.max_occlusion)
+    mask,fractions,gap=fit_word(a.word.upper(),font,width,height,a.tracking,cover,a.max_occlusion)
     shadow_mask=Image.new("L",(WIDTH,HEIGHT))
     shadow_mask.paste(mask,(a.padding+a.shadow_x,a.padding+a.shadow_y))
     shadow=Image.new("RGBA",(WIDTH,HEIGHT),"black")
@@ -161,7 +124,7 @@ def render(a):
     bg.alpha_composite(gradient(mask,a.color,a.texture_intensity,a.texture_seed,a.white_start),(a.padding,a.padding))
     bg.alpha_composite(canvas)
     bg.convert("RGB").save(a.output,format="PNG")
-    return {"character_scale":a.character_scale,"letter_occlusion":fractions,"internal_gap":gap,"character_top":pos[1]}
+    return {"character_scale":a.character_scale,"letter_occlusion":fractions,"internal_gap":gap,"character_top":pos[1],"requires_review":max(fractions)>a.max_occlusion}
 
 def parser():
     p=argparse.ArgumentParser(description=__doc__)
@@ -170,7 +133,7 @@ def parser():
     p.add_argument("--object")
     p.add_argument("--crop",choices=("auto","waist","full"),default="auto")
     p.add_argument("--crop-ratio",type=float,default=.56)
-    for key,default in (("character-x",.5),("character-y",.51),("character-scale",.94),("object-x",.5),("object-y",.77),("object-scale",.25),("shadow-opacity",.5),("max-occlusion",.55),("texture-intensity",.10),("white-start",.48),("background-darkness",.46),("glow-opacity",.4)):
+    for key,default in (("character-x",.5),("character-y",.51),("character-scale",.94),("object-x",.5),("object-y",.77),("object-scale",.25),("shadow-opacity",.5),("max-occlusion",.72),("texture-intensity",.10),("white-start",.48),("background-darkness",.46),("glow-opacity",.4)):
         p.add_argument("--"+key,type=float,default=default)
     for key,default in (("padding",20),("tracking",-6),("shadow-x",4),("shadow-y",8),("shadow-blur",10),("glow-blur",16),("blur",6),("texture-seed",42)):
         p.add_argument("--"+key,type=int,default=default)

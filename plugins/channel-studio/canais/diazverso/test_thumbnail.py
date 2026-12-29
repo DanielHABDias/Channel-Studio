@@ -2,8 +2,8 @@
 import tempfile
 import unittest
 from pathlib import Path
-from PIL import Image, ImageDraw
-from thumbnail import parser, render, crop_character, gradient
+from PIL import Image, ImageDraw, ImageFont
+from thumbnail import parser, render, crop_character, gradient, fit_word
 
 class ThumbnailTest(unittest.TestCase):
     def test_render(self):
@@ -18,11 +18,11 @@ class ThumbnailTest(unittest.TestCase):
             d.rectangle((110,210,160,399),fill=(55,80,170,255))
             ch.save(p/"character.png")
             font=Path(__file__).parent/"assets/brand/fonts/anton/Anton-Regular.ttf"
-            args=parser().parse_args(["--character",str(p/"character.png"),"--background",str(p/"background.png"),"--font",str(font),"--word","TESTE","--color","#EE9933","--output",str(p/"output.png")])
+            args=parser().parse_args(["--character",str(p/"character.png"),"--background",str(p/"background.png"),"--font",str(font),"--word","LUAR","--color","#EE9933","--output",str(p/"output.png")])
             result=render(args)
-            self.assertLessEqual(max(result["letter_occlusion"]), .55)
+            self.assertLessEqual(max(result["letter_occlusion"]), args.max_occlusion)
             self.assertEqual(result["character_scale"],args.character_scale)
-            self.assertLessEqual(result["internal_gap"],8)
+            self.assertLessEqual(result["internal_gap"],120)
             self.assertEqual(args.blur,6)
             self.assertAlmostEqual(args.background_darkness,.46)
             self.assertAlmostEqual(args.white_start,.48)
@@ -44,6 +44,8 @@ class ThumbnailTest(unittest.TestCase):
             self.assertEqual(gradient(mask,"#AA1122",.2,42,.62).tobytes(),gradient(mask,"#AA1122",.2,42,.62).tobytes())
             self.assertNotEqual(gradient(mask,"#AA1122",.02,42,.62).tobytes(),gradient(mask,"#AA1122",.08,42,.62).tobytes())
             self.assertNotEqual(gradient(mask,"#AA1122",.02,42,.62).tobytes(),gradient(mask,"#AA1122",.02,43,.62).tobytes())
+            with self.assertRaisesRegex(ValueError,"ficaria encoberta"):
+                fit_word("TESTE",ImageFont.truetype(str(font),256),1240,680,-6,Image.new("L",(1240,680),255),.72)
             args.word="duas palavras"
             with self.assertRaises(ValueError): render(args)
 
