@@ -59,42 +59,5 @@ Ritmo da abertura: as ilhas de motion duram de 3 a 10 s e os cortes dos clipes, 
 13. **PNGs reais em comparação, com troca de fundo**: os recortes ficam e o degradê dissolve na foto do lugar.
 14. **Outras técnicas vistas depois de 1:30** (amostra): texto em arco/onda ("DITO TUDO ISSO"), letras quicando, avatar do criador sobre um círculo vermelho, tela dividida na diagonal com cores por personagem, grade neon (estilo Tron) com título brilhante, personagens em sprite 8-bit, raios de luz (god rays) e polaroide colada na parede.
 
-## Mapeamento para o kit
 
-| Técnica | Situação | Onde e o que fazer |
-|---|---|---|
-| Apresentação com título atrás e aproximação | **Melhorar** | `apresentacaoPersonagem` já tem título atrás, flash e vinheta. Falta o modo do vídeo: título chapado em letras caindo (não neon), um ato com vários PNGs juntos e a aproximação final até o rosto com letterbox |
-| Zoom do rosto ao quadro inteiro (e o inverso) | **Melhorar e eliminar** | Já existem `detalheContexto` (imagem, com círculo), `evidencia.zoom/foco` (zoom lento) e `lupaEvidencia`. Proposta: dar a `evidencia` uma prop `camera` com pontos-chave (serve para imagem e vídeo) e reduzir `detalheContexto` a um preset dela |
-| Palavra ao lado da cabeça | **Criar** | Só existem a `legenda` (rodapé) e os textos fixos das cenas. Criar o extra `falaFlutuante` |
-| Capa ou painel de quadrinho com moldura | **Melhorar** | `evidencia` (painel HQ), `pagina` e `montagemEncaixe` cobrem parte. Falta a moldura com capa (logotipo, faixa de preço) e a mesa de polaroides: criar `capaQuadrinho` e `mesaPolaroid` |
-| Cartão com fundo desfocado ou inserto | **Criar** | O `aparte` desfoca o fundo, mas só para o Nox. Criar o extra `inserto` |
-| Letterbox e faixa ornamental | **Criar** | Novo campo do beat: `faixas: "cinema" \| "ornamento"` |
-| Letras em queda, arco e mergulho no texto | **Melhorar** | `titulo` ganha `entrada: "queda" \| "arco"` e `saida: "mergulho"`. `tunelQuadros` já mergulha, mas só em quadros |
-| Transição de pixels e HUD de game | **Criar** | `transicao: "pixel"` no beat e a cena `hudGame`; os sons `moeda-8bit` e `game-over-8bit` já existem |
-| Troca de fundo sob os recortes | **Já temos (parcial)** | Recortes via `extras.recorte`; falta `fundoTroca` em `elencoCinema` |
-| Adesivo de meme | **Já temos** | `extras.recorte` com `giro`; acrescentar `saida: "voar"` |
-| Fundo em degradê e grade neon | **Criar** | Novos fundos `gradiente` (com `tom`) e `grade-neon` |
-| Possíveis redundâncias | **Eliminar ou fundir** | `titulo`/`tituloMutante` viram uma cena com `modo`; `palavraRecortada` é `palavraProfunda` sem câmera (fundir); `elencoProfundo` está contido em `elencoCinema`; `detalheContexto` vira preset da `camera` de `evidencia` |
-
-### Especificação das props
-
-- **`falaFlutuante`** (extra; também pode entrar em qualquer beat de `evidencia`): `{ tipo: "falaFlutuante", ancora: {x, y} (0–1, ponto da cabeça ou boca), lado: "esquerda"|"direita"|"auto", afastamento: 0.08, palavras: [{texto, at, ate?}] (tempos vindos de narration_transcript; o padrão é uma palavra por token), tamanho: 0.07 (fração da altura), destaque: [índices a 1.6×], entrada: "desfoque"|"corte"|"pop", linha2?: string, cor: "#FFFFFF", sombra: true, ancoraFim?: {x, y} (interpola a âncora se a cabeça se mover) }`. Fonte: grotesca pesada não condensada (Archivo Black ou Inter Black; conferir a licença), diferente da Anton dos títulos. Só a primeira palavra do beat entra animada; as outras trocam por corte. Som: nenhum, ou `tick` baixo.
-- **`camera` em `evidencia` (zoomRosto)**: `camera: { de: {x, y, escala}, para: {x, y, escala}, easing: "inOut"|"in"|"out", at?: 0, ate?: dur }` com x e y normalizados no ponto focal. Preset `zoomRosto`: de `{x:rosto.x, y:rosto.y, escala:2.4}` para `{x:.5, y:.5, escala:1}`, ease-out em 1,2–2 s; o inverso usa ease-in. Deve funcionar com vídeo (`inicio`) e com imagem. Opcional: `faixas: "cinema"` entrando quando a escala passa de 1,6.
-- **`apresentacaoPersonagem` (modo "cartaz")**: `estiloTitulo: "neon"|"chapado"`, `entradaTitulo: "acender"|"queda"`, `atrasoLetra: 0.08`, `grupo: [{personagem, x, escala, z}]` (vários PNGs no mesmo ato, com o central à frente), `aproximacaoFinal: {foco:{x, y}, escala:2.3, faixas:"cinema"}`, `fundo: "gradiente"`, `flash: {cor, dur:0.4}`.
-- **`capaQuadrinho`** (cena): `midia` (foto ou PNG), `moldura: "capa"|"painel"|"polaroide"`, `logo` (texto no topo, Anton), `numero`/`selo` (canto), `cor` da capa, `inclinacao` (−8…8°), `camera` (o mesmo objeto de cima, para começar no rosto e abrir), `textoLateral`. Som: `camera`.
-- **`mesaPolaroid`** (cena): `fotos: [{midia, rotulo?, giro?}]` (3–6), `cor: "amarelo"`, `superficie: "branca"`, `luzJanela: true`, `destaque` (índice), `mergulho: true` (aproxima o destaque e entrega ao próximo beat). Som: `camera` na entrada e `whoosh-lento` no mergulho.
-- **`inserto`** (extra): `midia`, `video: bool`, `inicio`, `posicao: {x, y}`, `escala: {de:.3, para:.6}`, `formato: "16:9"|"9:16"|"1:1"`, `desfocarFundo: 20`, `escurecer: .3`, `entrada: "glitch"|"subir"|"pop"`, `tom` (filtro quente para flashback). Som: `glitch` ou `pop`.
-- **`hudGame`** (cena): `vidas: 5`, `cheias: 1`, `palavra`, `estilo: "coracao"|"barra"`; com `transicao: "pixel"`. Som: `game-over-8bit` ou `moeda-8bit`.
-
-## Implementação priorizada
-
-1. **`falaFlutuante`** (extra com âncora, palavras com tempos do transcript, entrada desfocada e sem caixa). É o recurso de maior frequência no vídeo.
-2. **`camera` com pontos-chave em `evidencia`** e preset `zoomRosto` para imagem e vídeo; transformar `detalheContexto` em preset.
-3. **`apresentacaoPersonagem` em modo "cartaz"**: título chapado em queda, grupo de PNGs, aproximação final ao rosto com letterbox e clarão inicial.
-4. **Fundo `gradiente`** (vermelho→preto como padrão de abertura, com `tom`).
-5. **Campo de beat `faixas`** com os valores `cinema` (letterbox animado) e `ornamento` (faixas decoradas para trechos de filme).
-6. **Extra `inserto`**: cartão sobre fundo desfocado, flashback e vídeo vertical.
-7. **`capaQuadrinho`** (moldura de capa ou painel, com `camera`).
-8. **`mesaPolaroid`** (mural de cima com mergulho no destaque).
-9. **`titulo`**: entradas `queda` e `arco` e saída `mergulho`, com a fusão `titulo`/`tituloMutante` por `modo`.
-10. **`transicao: "pixel"` e cena `hudGame`**, depois os fundos `grade-neon` e a fusão `palavraRecortada`→`palavraProfunda`.
+Observações de referência, não regras de edição, presets nem atribuição de direitos.

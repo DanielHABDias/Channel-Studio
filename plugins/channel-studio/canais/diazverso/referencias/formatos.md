@@ -42,8 +42,7 @@ Registrar abordagem, tema, tese/pergunta, promessa, exemplos com fontes, contrap
 - Construir uma tese, pergunta, contradição ou história que justifique acompanhar o vídeo. Argumentar com profundidade e exemplos, distinguindo fato, interpretação e opinião.
 - Voz conversada, opinativa, irônica e bem-humorada. Humor nasce do contexto; não impor bordões, gritos, locução épica ou formalidade artificial.
 - Referências por função: FALL para espontaneidade/humor, Um Nerd para tese/argumento e RunnyIA para explicação visual/fluidez/motion. Para dirigir um beat, consultar a linguagem das referências; não copiar suas identidades.
-- HQ contemporânea e madura: painéis, halftone, textura, câmera, profundidade e tipografia de impacto a serviço da informação. Evitar aparência infantil e efeitos sem propósito.
-- Anton é a fonte do canal e acompanha o plugin em `assets/brand/fonts/anton/` (SIL OFL). Títulos, ênfases e legendas usam Anton.
+- Motion design contínuo com linguagem HQ discreta: halftone, contornos, sombras e cel shading integrados à informação.
 - Nox é recorrente quando ajuda a narrativa. Preservar `assets/brand/nox/Nox.png`; novas poses exigem comparação visual. Não precisa aparecer em todo quadro.
-- Thumbnails seguem o modelo do canal: composição limpa, sem moldura ou colagem decorativa de quadrinhos por padrão, foco em ação/expressão/evidência, texto legível e complementar ao título; Nox canônico quando útil. Não prometer CTR ou retenção sem dados.
-- Shorts: por padrão, cortes do vídeo longo que funcionam sozinhos, fechando na chamada para o vídeo completo; Short do zero quando o criador pedir. 9:16, gancho imediato, progressão, payoff, legendas sincronizadas e CTA contextual. Preferência editorial por pelo menos 60 s quando o conteúdo sustentar, sem alongar artificialmente ou apresentar isso como limite da plataforma.
+- Thumbnails seguem o [template do canal](thumbnail.md), com texto legível e complementar ao título. Não prometer CTR ou retenção sem dados.
+- Shorts: por padrão, cortes do vídeo longo que funcionam sozinhos, fechando na chamada para o vídeo completo; Short do zero quando o criador pedir. 9:16, gancho imediato, progressão, payoff e CTA contextual; duração conforme conteúdo, com breve respiro final.
