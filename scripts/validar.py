@@ -140,7 +140,7 @@ for role, skill in (("editor-audiovisual","edicao-av"),("revisor-audiovisual","r
     assert "../motion-design/SKILL.md" in (ROOT/"skills"/skill/"SKILL.md").read_text("utf-8")
 for a in agentes:
     fields, _ = cabecalho(a)
-    assert fields["model"] == ("opus" if a.stem in {"consultor-audiovisual","estrategista-de-temas"} else "sonnet")
+    assert fields["model"] == ("opus" if a.stem in {"consultor-audiovisual","estrategista-de-temas","editor-audiovisual"} else "sonnet")
     assert re.search(r"skills/[a-z-]+/SKILL.md", a.read_text("utf-8"))
 market = json.loads((ROOT.parents[1]/".claude-plugin/marketplace.json").read_text("utf-8"))
 assert len(market["plugins"]) == 1 and market["plugins"][0]["name"] == plugin
