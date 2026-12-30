@@ -1,4 +1,22 @@
 {
   "format_version": "1.0",
-  "assets": []
+  "assets": [
+    {
+      "id": "nox.roblox.prancha-visual",
+      "name": "prancha-visual.png",
+      "kind": "character-turnaround-reference",
+      "path": "assets/personagens/nox/roblox/prancha-visual.png",
+      "mime_type": "image/png",
+      "size_bytes": 1698825,
+      "dimensions": {
+        "width": 1536,
+        "height": 1024
+      },
+      "git_blob_sha1": "69786d8dd8a4c6e06ff18f71cd22867ea6a1a2e4",
+      "source": "Arte original gerada e revisada para Daniel Dias em 30/12/2026, autorizada pelo criador como referência visual de Nox",
+      "rights": "creator-authorized-for-DiazAnimations",
+      "status": "APPROVED_CANONICAL_VISUAL_REFERENCE",
+      "scope": "six-view visual turnaround only; not a mesh, rig or animation"
+    }
+  ]
 }
