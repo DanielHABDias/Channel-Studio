@@ -117,7 +117,12 @@ for papel, skill, tipos in (
         assert f"references/{tipo}.md" in body
         assert (ROOT/"skills"/skill/"references"/(tipo+".md")).is_file()
     assert "leia" in (ROOT/"agents"/(papel+".md")).read_text("utf-8").lower()
-assert "references/rig-e-cena.md" in (ROOT/"skills/animacao-roblox/SKILL.md").read_text("utf-8")
+roblox_skill=(ROOT/"skills/animacao-roblox/SKILL.md").read_text("utf-8")
+for ref in ("avatar-autentico", "rig-e-cena", "direcao-de-cena", "vfx-e-atuacao", "studio"):
+    assert f"references/{ref}.md" in roblox_skill
+    assert (ROOT/"skills/animacao-roblox/references"/(ref+".md")).is_file()
+assert "LEGO" in roblox_skill and "seis vistas" in roblox_skill and "cinema externo" in roblox_skill
+assert "R6" in roblox_skill and "R15" in roblox_skill
 assert (ROOT/"skills/animacao-roblox/LICENSE").is_file()
 # Packaging é compartilhado entre especialistas e não substitui contexto/fluxo.
 packaging = ROOT/"skills/packaging/SKILL.md"
