@@ -23,6 +23,7 @@ A direção principal é motion design contínuo: [skill geral](../../skills/mot
 - **Acabamento:** explosões e efeitos usam cena real da obra ou acabamento alto (como Three.js) ou um desenho rico; nunca animação simplória desenhada por código.
 - **Recursos de cinema:** em momento importante, fechar com barras pretas em cima e embaixo; zoom no rosto do personagem.
 - **Sons:** efeitos e música de gravações reais, nada sintetizado, mesmo que a skill geral permita. Efeitos poucos, pontuais e claramente abaixo da voz, principalmente explosões.
+- **Música:** sempre há trilha cinematográfica de fundo, gravada, instrumental (sem vozes) e livre de reivindicação (domínio público, CC0 ou licença que permita o uso; registre origem e licença). Muda por capítulo conforme o clima, como mais tensa nos momentos tensos, com fade. Acompanha sem ser o foco, discreta sob a voz.
 
 Planeje por âncoras verificáveis e use o [fluxo integrado](../../skills/edicao-av/references/content-lab.md), seguindo o [modo e a prancha do fluxo geral](../../skills/video-longo/SKILL.md). Longo encerra com tela final 15–20 s, salvo orientação contrária; visual livre com espaço para dois vídeos relacionados e o ícone do canal. Short encerra com respiro breve suficiente para leitura da tela final.
 
