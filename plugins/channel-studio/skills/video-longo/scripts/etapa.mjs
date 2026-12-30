@@ -32,6 +32,8 @@ export function etapa(e) {
         if (!automatico && e.pipelineEtapa === 'edit' && ok('pipelineTemPrancha')) {
           const prancha = etapaPrancha(e, false)
           if (prancha) return prancha
+          if (e.pipelineCheckpoint === 'authored-board' && e.pranchaKind === 'authored') return 'retomar-pipeline-assembled'
+          if (e.pranchaKind !== 'composition') return 'revisar-pipeline'
           if (e.renderJobEstado === 'queued' || e.renderJobEstado === 'running') return 'aguardar-render'
           if (['failed','cancelled','interrupted'].includes(e.renderJobEstado)) return 'resolver-bloqueio'
           if (!ok('render')) return e.renderJobEstado === 'completed' ? 'verificar-entrega-pipeline' : 'renderizar-edicao-aprovada'
