@@ -106,3 +106,8 @@ Apenas a abordagem PS2 de Artem Novitckii foi adaptada. O gerador original impor
 | skills/shorts/scripts/review_short.py | Contrato antigo retirado, consultar base |
 | templates/roteiro-longo-v1.json | Contrato antigo retirado, consultar base |
 | templates/roteiro-short-v1.json | Contrato antigo retirado, consultar base |
+
+
+**Atualização 3.14.0:** as antigas integrações específicas anime/PS2 foram retiradas da produção ativa. Fichas de arte anteriores foram preservadas historicamente, e as técnicas gerais 2D/3D permanecem. A nova adaptação Roblox-like consta no [levantamento editorial e de animação](fontes-roteiro-narracao.md).
+
+**Atualização 3.14.1:** após nova autorização do criador, o acervo histórico de quatro PNGs anime/PS2 do DiazAnimations foi retirado do pacote ativo. A identidade e o contrato de modelo 3D reutilizável foram atualizados; ativos de demais canais permanecem fora desse escopo. Nova prancha visual do Nox aprovada e incluída no pacote; não há rig funcional aprovado.

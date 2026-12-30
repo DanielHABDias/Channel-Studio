@@ -96,7 +96,7 @@ for skill in skills:
 for ref in ("processo", "incidentes", "seguranca"):
     assert (audit.parent/"references"/(ref+".md")).is_file()
 editor = (ROOT/"agents/editor-audiovisual.md").read_text("utf-8")
-for name in ("remotion","hyperframes","three-js","retro-ps2","motion-design","animacao-anime"):
+for name in ("remotion","hyperframes","three-js","animacao-roblox","motion-design","animacao-2d","animacao-3d"):
     assert f"skills/{name}/SKILL.md" in editor
 motion = ROOT/"skills/motion-design/SKILL.md"
 modules = ("motion-coreografia","motion-transicoes","motion-tipografia","motion-composicao","motion-espacial")
@@ -107,6 +107,23 @@ for nome in modules:
     assert f"../{nome}/SKILL.md" in (ROOT/"skills/revisao-audiovisual/SKILL.md").read_text("utf-8")
 assert "Motion design gráfico/editorial" in editor and "Animação narrativa/atuação" in editor
 assert "A tecnologia é escolha separada" in editor
+assert "animacao-anime" not in nomes and "retro-ps2" not in nomes
+for papel, skill, tipos in (
+    ("roteirista", "roteiro", ("historias", "informativos", "tecnicos", "listas-e-rankings")),
+    ("diretor-de-narracao", "narracao", ("historias", "analise", "tecnicos")),
+):
+    body=(ROOT/"skills"/skill/"SKILL.md").read_text("utf-8")
+    for tipo in tipos:
+        assert f"references/{tipo}.md" in body
+        assert (ROOT/"skills"/skill/"references"/(tipo+".md")).is_file()
+    assert "leia" in (ROOT/"agents"/(papel+".md")).read_text("utf-8").lower()
+roblox_skill=(ROOT/"skills/animacao-roblox/SKILL.md").read_text("utf-8")
+for ref in ("avatar-autentico", "rig-e-cena", "direcao-de-cena", "vfx-e-atuacao", "studio"):
+    assert f"references/{ref}.md" in roblox_skill
+    assert (ROOT/"skills/animacao-roblox/references"/(ref+".md")).is_file()
+assert "LEGO" in roblox_skill and "seis vistas" in roblox_skill and "cinema externo" in roblox_skill
+assert "R6" in roblox_skill and "R15" in roblox_skill
+assert (ROOT/"skills/animacao-roblox/LICENSE").is_file()
 # Packaging é compartilhado entre especialistas e não substitui contexto/fluxo.
 packaging = ROOT/"skills/packaging/SKILL.md"
 assert "packaging" in nomes
@@ -130,6 +147,9 @@ video = (ROOT/"skills/video-longo/SKILL.md").read_text("utf-8")
 assert "PAUSA DO USUÁRIO — aprovar embalagem conjunta" in video
 for gate in ("Normal (padrão)", "Automático", "uma vez por lote", "prancha, só no normal", "aprovação final, só no normal"):
     assert gate in video, gate
+for nome in ("motion-composicao","motion-coreografia","motion-transicoes","motion-tipografia","motion-espacial"):
+    assert f"skills/{nome}/SKILL.md" in editor, nome
+assert "Antes do vídeo inteiro" in (ROOT/"skills/edicao-av/SKILL.md").read_text("utf-8")
 assert "modo do fluxo" in (ROOT/"skills/edicao-av/SKILL.md").read_text("utf-8")
 assert "template e um gerador" in (ROOT/"skills/thumbnails/SKILL.md").read_text("utf-8")
 for name in ("shorts","remotion","hyperframes","three-js","revisao-audiovisual"):
@@ -140,7 +160,8 @@ for role, skill in (("editor-audiovisual","edicao-av"),("revisor-audiovisual","r
     assert "../motion-design/SKILL.md" in (ROOT/"skills"/skill/"SKILL.md").read_text("utf-8")
 for a in agentes:
     fields, _ = cabecalho(a)
-    assert fields["model"] == ("opus" if a.stem in {"consultor-audiovisual","estrategista-de-temas"} else "sonnet")
+    assert "Leitura obrigatória" in a.read_text("utf-8") and "`Lido:`" in a.read_text("utf-8"), a.name
+    assert fields["model"] == ("opus" if a.stem in {"consultor-audiovisual","estrategista-de-temas","editor-audiovisual"} else "sonnet")
     assert re.search(r"skills/[a-z-]+/SKILL.md", a.read_text("utf-8"))
 market = json.loads((ROOT.parents[1]/".claude-plugin/marketplace.json").read_text("utf-8"))
 assert len(market["plugins"]) == 1 and market["plugins"][0]["name"] == plugin

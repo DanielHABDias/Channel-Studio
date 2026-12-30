@@ -2,72 +2,21 @@
   "format_version": "1.0",
   "assets": [
     {
-      "id": "nox.anime.traje-especial",
-      "name": "traje-especial.png",
+      "id": "nox.roblox.prancha-visual",
+      "name": "prancha-visual.png",
       "kind": "character-turnaround-reference",
-      "path": "assets/personagens/nox/anime/traje-especial.png",
+      "path": "assets/personagens/nox/roblox/prancha-visual.png",
       "mime_type": "image/png",
-      "size_bytes": 1818822,
+      "size_bytes": 1698825,
       "dimensions": {
         "width": 1536,
         "height": 1024
       },
-      "alpha_supported": false,
-      "git_blob_sha1": "cbabd2bc439b8fc9c8d1b092fdc1797ee4a15953",
-      "source": "Arte original gerada para Daniel Dias em 28/12/2026 a partir do Nox fornecido pelo criador",
+      "git_blob_sha1": "69786d8dd8a4c6e06ff18f71cd22867ea6a1a2e4",
+      "source": "Arte original gerada e revisada para Daniel Dias em 30/12/2026, autorizada pelo criador como referência visual de Nox",
       "rights": "creator-authorized-for-DiazAnimations",
-      "status": "APPROVED_CANONICAL_REFERENCE"
-    },
-    {
-      "id": "nox.ps2.traje-especial",
-      "name": "traje-especial.png",
-      "kind": "character-turnaround-reference",
-      "path": "assets/personagens/nox/ps2/traje-especial.png",
-      "mime_type": "image/png",
-      "size_bytes": 2760247,
-      "dimensions": {
-        "width": 1536,
-        "height": 1024
-      },
-      "alpha_supported": false,
-      "git_blob_sha1": "380ec483a8caaf7f9aac1ffa8c266117119d023a",
-      "source": "Arte original gerada para Daniel Dias em 28/12/2026 a partir do Nox fornecido pelo criador",
-      "rights": "creator-authorized-for-DiazAnimations",
-      "status": "APPROVED_ALTERNATE_REFERENCE"
-    },
-    {
-      "id": "nox.anime.roupa-casual",
-      "name": "roupa-casual.png",
-      "kind": "character-turnaround-reference",
-      "path": "assets/personagens/nox/anime/roupa-casual.png",
-      "mime_type": "image/png",
-      "size_bytes": 1750404,
-      "dimensions": {
-        "width": 1536,
-        "height": 1024
-      },
-      "alpha_supported": true,
-      "git_blob_sha1": "01af21e3b55963fbc9e56b6883dc3720e779883c",
-      "source": "Arte original gerada para Daniel Dias em 28/12/2026 a partir do Nox fornecido pelo criador",
-      "rights": "creator-authorized-for-DiazAnimations",
-      "status": "AVAILABLE_FOR_EDITORIAL_SELECTION"
-    },
-    {
-      "id": "nox.ps2.roupa-casual",
-      "name": "roupa-casual.png",
-      "kind": "character-turnaround-reference",
-      "path": "assets/personagens/nox/ps2/roupa-casual.png",
-      "mime_type": "image/png",
-      "size_bytes": 2047075,
-      "dimensions": {
-        "width": 1536,
-        "height": 1024
-      },
-      "alpha_supported": true,
-      "git_blob_sha1": "dea692d88ccfb414d5acf5485366bc2ed2eab281",
-      "source": "Arte original gerada para Daniel Dias em 28/12/2026 a partir do Nox fornecido pelo criador",
-      "rights": "creator-authorized-for-DiazAnimations",
-      "status": "AVAILABLE_FOR_EDITORIAL_SELECTION"
+      "status": "APPROVED_CANONICAL_VISUAL_REFERENCE",
+      "scope": "six-view visual turnaround only; not a mesh, rig or animation"
     }
   ]
 }

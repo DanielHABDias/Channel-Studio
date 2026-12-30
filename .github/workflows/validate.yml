@@ -16,7 +16,7 @@ jobs:
           python-version: '3.11'
       - run: python scripts/validar.py
       - run: python -m compileall -q plugins scripts
-      - run: node --test scripts/motion.test.mjs scripts/layout.test.mjs scripts/etapa.test.mjs scripts/anime.test.mjs
+      - run: node --test scripts/motion.test.mjs scripts/layout.test.mjs scripts/etapa.test.mjs scripts/roblox-animation.test.mjs
       - run: python scripts/test_contexto.py
       - run: python -m pip install 'Pillow==11.3.0'
       - run: find plugins/channel-studio/canais -name 'test_thumbnail.py' -exec python {} +

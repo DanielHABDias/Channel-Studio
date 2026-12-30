@@ -1,0 +1,7 @@
+# Caso restrito: produção dentro de Roblox Studio
+
+Use somente se o usuário pedir criação/captura da cena no Studio ou entrega de rig/asset compatível com Studio. Para cinema externo, estas etapas não são requisito. Não assuma que qualquer ferramenta, Studio integrado ou Moon Animator está disponível.
+
+Trabalhe em cópia autorizada. Descubra realmente hierarquia, tipo do Humanoid/rig, partes, joints Motor6D/bones, rest transforms, attachments e animações existentes. Preserve metadados de importação e controles/deformação. Use capacidade constatada para criar/editar a ação, escolher o método de exportação do formato/rig verificado e testar cena local. Pose de juntas em espaço local, não CFrame mundial. Rig de partes com metadados Motor6D e rig skinned com bones têm caminhos de export diferentes; verifique o fluxo do adaptador real, não use FBX genérico como promessa de compatibilidade nativa.
+
+Animation Editor ou outro editor verificado é opção, não instalação obrigatória. Distinga movimento em runtime de dados de animação editáveis, arquivo exportado e asset publicado. Não invente ID, operadores, captura ou teste; reporte qual parte foi de fato verificada. Em vídeo, a entrega é fonte de cena/rig e arquivo de vídeo conforme pedido. Não publicar Place, enviar assets, criar conta, comprar ou instalar plugin por inferência. Construção de gameplay, rede, monetização, segurança e publicação de jogo pertencem ao domínio específico, fora desta skill de cinema.
