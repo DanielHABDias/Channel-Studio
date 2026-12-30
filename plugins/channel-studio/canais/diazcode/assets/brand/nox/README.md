@@ -1,0 +1,9 @@
+# Nox — mascote 2D do DiazCode
+
+A pose neutra [parado.png](poses/parado.png) é a referência canônica original aprovada em 30/12/2026. Desenvolvida como apresentador compacto, blocado, ilustrado em 2D; capuz sempre vestido, face escura, olhos luminosos amarelos, roupa preta e roxa, detalhe vermelho no lado direito anatômico, azul no esquerdo e triângulo dourado original no peito. Não misturar com o Nox do DiazVerso ou do DiazAnimations, não copiar personagens de terceiros nem transformar este acervo em modelo 3D.
+
+- [Catálogo](poses/catalogo.json): PNGs transparentes nomeados por gesto. As indicações de direção são relativas à tela de quem assiste, não ao braço anatômico. Verifique a direção real e posição do elemento, sem espelhar a assimetria vermelha/azul. Use de forma recorrente quando a pose acrescenta significado e permita cenas sem personagem quando a demonstração exigir foco. As dimensões podem variar para acomodar braços ou adereços: consulte a caixa visível do catálogo (x0, y0, x1, y1 em pixels; alpha ≥8), mantenha a escala relativa da cabeça e corpo e alinhe os pés quando alternar poses; não estique nem corte.
+- [Prancha completa](prancha-poses.png): composição feita a partir dos PNGs individuais, para selecionar pose pelo gesto. Arquivos individuais, não recortes da prancha, são a fonte de edição.
+- [Manifesto](../../manifest.json): origem, direitos, dimensões, bytes, hash e status de cada imagem.
+
+Preserve silhueta, proporções, desenho, roupa, olhos, contorno e assimetria. Ao criar nova pose, compare-a visualmente com a referência neutra e use a verificação [character_lock.py](../../../../../skills/identidade-visual/scripts/character_lock.py). O teste automatizado garante integridade, catálogo e transparência; não prova identidade visual ou qualidade artística.

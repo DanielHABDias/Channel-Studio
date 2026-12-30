@@ -1,0 +1,20 @@
+{
+  "status": "pass",
+  "mesh": 115,
+  "skinned": 115,
+  "vertices": 24876,
+  "triangles": 40182,
+  "bones": 30,
+  "expressions": 16,
+  "hairStrands": 33,
+  "rootFixedMorphTargets": 198,
+  "handMotion": 1.4122695566278043,
+  "footContact": [
+    0.49999984371031947,
+    3.8937133106653476e-7,
+    9.556924139644542e-8
+  ],
+  "deterministicSeek": true,
+  "faceControls": true,
+  "articulation": true
+}

@@ -923,6 +923,42 @@
           "drawing_style": true
         }
       }
+    },
+    {
+      "id": "brand.youtube.profile-2026-12-30",
+      "name": "diazverso-perfil.jpg",
+      "kind": "channel-profile-image",
+      "path": "assets/brand/youtube/diazverso-perfil.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 136901,
+      "dimensions": {
+        "width": 900,
+        "height": 900
+      },
+      "alpha_supported": false,
+      "git_blob_sha1": "ff6454ecbd8e76497bcf6aa56a2e3e541ae6d0ab",
+      "source": "Canal ativo correto de Daniel: https://www.youtube.com/@DiazVersoYT (UCK8dDTS8Qkm2nHmNOE53qVA), arquivo público original baixado e conferido em 30/12/2026.",
+      "rights": "creator-authorized-for-DiazVerso-brand-archive",
+      "status": "APPROVED",
+      "notes": "Foto de perfil vigente do canal ativo correto, preservada byte a byte, sem recorte ou reexportação. Acervo de identidade; não autoriza publicação nem altera regras visuais."
+    },
+    {
+      "id": "brand.youtube.banner-2026-12-30",
+      "name": "diazverso-banner.png",
+      "kind": "channel-banner-image",
+      "path": "assets/brand/youtube/diazverso-banner.png",
+      "mime_type": "image/png",
+      "size_bytes": 695246,
+      "dimensions": {
+        "width": 3840,
+        "height": 2160
+      },
+      "alpha_supported": false,
+      "git_blob_sha1": "2ff6bf33cb5d21071dbca844728d41ef4272f950",
+      "source": "Canal ativo correto de Daniel: https://www.youtube.com/@DiazVersoYT (UCK8dDTS8Qkm2nHmNOE53qVA), arquivo público original baixado e conferido em 30/12/2026.",
+      "rights": "creator-authorized-for-DiazVerso-brand-archive",
+      "status": "APPROVED",
+      "notes": "Banner vigente do canal ativo correto, versão completa sem recorte, preservado byte a byte. Acervo de identidade; não autoriza publicação nem altera regras visuais."
     }
   ]
 }

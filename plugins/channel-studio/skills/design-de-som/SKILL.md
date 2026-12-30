@@ -24,6 +24,8 @@ Use [LMMS](https://lmms.io/) como estação complementar quando precisar editar 
 
 ## Integração e mix
 
+A preferência do canal sobre a origem do som prevalece: se ele pedir gravações reais, selecione pela [pesquisa de áudio](../pesquisa-de-audio/SKILL.md) e não sintetize. Por padrão, todo efeito fica abaixo da fala. Antes de entregar qualquer amostra ou render, meça cada efeito contra a voz no trecho em que ele soa (volume e pico), informe a diferença e baixe o que competir com a narração. A medida total em LUFS não substitui essa comparação.
+
 A prévia no navegador ou na estação não comprova um arquivo renderizado. Antes do render de vídeo, reabra o WAV, confira duração, canais, taxa, picos e ruídos. Entregue caminho local, versão, parâmetros, crédito, licença e timecode do transiente. Preserve atribuições de instrumentos, amostras e demais componentes. A licença do software não cobre automaticamente esses materiais.
 
 O Editor importa o arquivo pelo mecanismo disponível no projeto. Não presuma integração direta com Remotion ou HyperFrames nem dependa de reprodução ao vivo durante a captura. Alinhe o contato sonoro ao quadro de ação, compensando silêncio inicial. Troque a trilha quando a emoção mudar, aplique fades, crossfade e ducking sob voz. Escute em mono e fones, meça loudness e compare o nível de cada efeito e da trilha com o da voz no mesmo trecho, mantendo-os abaixo dela salvo pedido contrário; a preferência de som do canal prevalece sobre a síntese. Corrija mascaramento e registre o mapa de mix. Se não houver exportação ou escuta, informe exatamente o que foi verificado.
