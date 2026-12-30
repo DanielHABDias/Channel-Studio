@@ -87,33 +87,26 @@ def review(data: dict) -> dict:
         issues.append({"scene": None, "code": "PAYOFF_MISSING", "severity": "BLOCKER",
                        "evidence": {"roles": roles},
                        "suggestion": "Responder à promessa do gancho antes de finalizar"})
-    if not cta_indices:
+    min_ctas = data.get("min_ctas", 0)
+    if type(min_ctas) is not int or min_ctas < 0:
+        raise ValueError("min_ctas must be a non-negative integer from the delivery context")
+    if len(cta_indices) < min_ctas:
         issues.append({"scene": None, "code": "CTA_MISSING", "severity": "EDITORIAL",
                        "evidence": {"roles": roles},
                        "suggestion": "Avaliar CTA curto e contextual ao canal"})
-    else:
-        cta_start = scenes[cta_indices[0]]["start_frame"]
-        cta_ratio = cta_start / previous_end
-        if cta_ratio < 0.65:
-            issues.append({"scene": scenes[cta_indices[0]]["id"],
-                           "code": "EARLY_CTA", "severity": "EDITORIAL",
-                           "evidence": {"cta_starts_at_fraction": round(cta_ratio, 3)},
-                           "suggestion": "Conferir se o CTA interrompe a entrega da tese"})
-        if payoff_indices and cta_indices[0] < payoff_indices[0]:
-            issues.append({"scene": scenes[cta_indices[0]]["id"],
-                           "code": "CTA_BEFORE_PAYOFF", "severity": "EDITORIAL",
-                           "evidence": {"cta_index": cta_indices[0], "first_payoff_index": payoff_indices[0]},
-                           "suggestion": "Considerar CTA após concluir a ideia principal"})
-    if kind == "SHORT" and previous_end / fps < 60:
+    preferred = data.get("preferred_short_seconds")
+    if preferred is not None and (type(preferred) not in (int, float) or not 0 < preferred <= 600):
+        raise ValueError("preferred_short_seconds must be a positive numeric preference")
+    if kind == "SHORT" and preferred is not None and previous_end / fps < preferred:
         issues.append({"scene": None, "code": "SHORT_BELOW_PREFERENCE", "severity": "EDITORIAL",
                        "evidence": {"seconds": round(previous_end / fps, 2)},
-                       "suggestion": "Preferência atual do criador: 60 s, sem preencher com enrolação"})
+                       "suggestion": "Considere a duração preferida da entrega apenas se a tese sustentar, sem preencher com enrolação"})
 
     return {"status": "REQUIRES_EDITORIAL_REVIEW" if issues else "NO_RULE_BASED_FINDINGS",
             "issues": issues, "total_seconds": round(previous_end / fps, 3),
             "scenes_checked": len(scenes), "retention_prediction": None,
             "semantic_redundancy_verified": False, "render_verified": False,
-            "creator_approval_required": True, "writes_performed": False,
+            "creator_approval_required": data.get("mode", "normal") != "automatico", "writes_performed": False,
             "publishing_performed": False}
 
 

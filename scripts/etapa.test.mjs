@@ -1,5 +1,10 @@
 import assert from 'node:assert/strict'
 import {etapa} from '../plugins/channel-studio/skills/video-longo/scripts/etapa.mjs'
+const master = {artifactId:'audio-pt',audioFingerprint:'audio1',escutaValidada:true,janelas:[{id:'fala1',inicioMs:0,fimMs:1500}]}
+const renderEvidence = (composition,artifact='vid1') => ({render:true,renderCompositionFingerprint:composition,renderArtifactId:artifact,idiomasExigidos:['pt-BR'],idiomaMaster:'pt-BR',audioFingerprint:'audio1',faixas:{'pt-BR':master}})
+const packageEvidence = {metadados:true,packageFingerprint:'pack1',metadadosPackageFingerprint:'pack1'}
+const reviewEvidence = {revisaoAV:true,revisaoPublicacao:true,revisaoAVArtifactId:'vid1',revisaoAVAudioFingerprint:'audio1',revisaoPublicacaoPackageFingerprint:'pack1'}
+const approved = {final:true,finalPackageFingerprint:'pack1'}
 const e = {}
 function next(patch, expected) {
   Object.assign(e,patch)
@@ -23,11 +28,11 @@ next({pranchaAprovadaId:'b'},'editar-renderizar')
 next({voz:'sintetica',audioValido:false},'resolver-bloqueio')
 next({configAutorizada:true},'gerar-audio')
 next({audioValido:true},'editar-renderizar')
-next({render:true},'preparar-metadados')
-next({metadados:true},'revisar-corrigir')
+next(renderEvidence('v2'),'preparar-metadados')
+next(packageEvidence,'revisar-corrigir')
 next({revisaoAV:true},'revisar-corrigir')
-next({revisaoPublicacao:true},'aprovar-final')
-next({final:true},'entregar')
+next(reviewEvidence,'aprovar-final')
+next(approved,'entregar')
 next({embalagem:false},'aprovar-embalagem')
 next({embalagem:true,final:false},'aprovar-final')
 next({voz:'sem',audioValido:false,render:false},'editar-renderizar')
@@ -60,13 +65,13 @@ pipeline({renderJobEstado:'queued'},'aguardar-render')
 pipeline({renderJobEstado:'running'},'aguardar-render')
 pipeline({renderJobEstado:'failed'},'resolver-bloqueio')
 pipeline({renderJobEstado:'completed'},'verificar-entrega-pipeline')
-pipeline({render:true,audioValido:true},'preparar-metadados')
+pipeline({...renderEvidence('v4'),audioValido:true},'preparar-metadados')
 pipeline({pipelineEstado:'failed',render:false,audioValido:false},'resolver-bloqueio')
 pipeline({pipelineEstado:'completed',pipelineProximaAcao:'inspect_delivery'},'verificar-entrega-pipeline')
-pipeline({audioValido:true,render:true},'preparar-metadados')
-pipeline({metadados:true},'revisar-corrigir')
-pipeline({revisaoAV:true,revisaoPublicacao:true},'aprovar-final')
-pipeline({final:true},'entregar')
+pipeline({...renderEvidence('v4'),audioValido:true},'preparar-metadados')
+pipeline(packageEvidence,'revisar-corrigir')
+pipeline(reviewEvidence,'aprovar-final')
+pipeline(approved,'entregar')
 pipeline({pipelineCompativel:false,pipelineEstado:null,render:false,audioValido:false},'gerar-audio')
 pipeline({audioValido:true},'editar-renderizar')
 
@@ -90,8 +95,8 @@ auto({pranchaRevisadaId:'auto1'},'editar-renderizar')
 auto({composicaoFingerprint:'B'},'gerar-prancha')
 auto({pranchaId:'auto2',pranchaVisualFingerprint:'B'},'revisar-prancha')
 auto({pranchaRevisadaId:'auto2'},'editar-renderizar')
-auto({render:true,metadados:true},'revisar-corrigir')
-auto({revisaoAV:true,revisaoPublicacao:true},'entregar')
+auto({...renderEvidence('B'),...packageEvidence},'revisar-corrigir')
+auto(reviewEvidence,'entregar')
 assert.equal(a.tema,undefined)
 assert.equal(a.embalagem,undefined)
 assert.equal(a.roteiro,undefined)
@@ -108,3 +113,22 @@ assert.equal(etapa({...batch,pipelineCompativel:false,desligamentoPerguntado:tru
 assert.equal(etapa({...batch,pipelineEstado:'completed',pipelineProximaAcao:'review',pipelineEtapa:'edit'}),'revisar-pipeline')
 assert.equal(etapa({...batch,pipelineEstado:'failed'}),'resolver-bloqueio')
 assert.equal(etapa({...batch,bloqueio:true}),'resolver-bloqueio')
+
+const finalVersion={...e,tema:true,embalagem:true,roteiro:true,voz:'sintetica',audioValido:true,
+  ...renderEvidence('v2'),...packageEvidence,...reviewEvidence,...approved,bloqueio:false}
+assert.equal(etapa(finalVersion),'entregar')
+assert.equal(etapa({...finalVersion,composicaoFingerprint:'v3'}),'gerar-prancha')
+assert.equal(etapa({...finalVersion,renderArtifactId:'vid2'}),'revisar-corrigir')
+assert.equal(etapa({...finalVersion,packageFingerprint:'pack2'}),'preparar-metadados')
+assert.equal(etapa({...finalVersion,...{packageFingerprint:'pack2',metadadosPackageFingerprint:'pack2',
+  revisaoPublicacaoPackageFingerprint:'pack2'}}),'aprovar-final')
+assert.equal(etapa({...finalVersion,idiomasExigidos:['pt-BR','en']}),'validar-faixas')
+const en={artifactId:'audio-en',audioFingerprint:'audio1',escutaValidada:true,
+  janelas:[{id:'fala1',inicioMs:100,fimMs:1450,sentidoNaturalValidado:true}]}
+const bilingual={...finalVersion,idiomasExigidos:['pt-BR','en'],faixas:{'pt-BR':master,en}}
+assert.equal(etapa(bilingual),'entregar')
+assert.equal(etapa({...bilingual,faixas:{'pt-BR':master,en:{...en,janelas:[{...en.janelas[0],fimMs:1550}]}}}),'validar-faixas')
+assert.equal(etapa({...bilingual,faixas:{'pt-BR':master,en:{...en,escutaValidada:false}}}),'validar-faixas')
+assert.equal(etapa({...finalVersion,idiomasExigidos:['en'],idiomaMaster:'en',faixas:{en}}),'entregar')
+assert.equal(etapa({...finalVersion,idiomasExigidos:undefined}),'validar-faixas')
+assert.equal(etapa({...finalVersion,voz:'sem',idiomasExigidos:[]}),'entregar')

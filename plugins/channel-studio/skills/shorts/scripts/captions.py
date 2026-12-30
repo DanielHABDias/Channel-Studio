@@ -74,10 +74,10 @@ def build_captions(words: list[dict], *, fps: int = 30,
     prev_end_frame = -1
     for i, group in enumerate(groups, 1):
         start, end = group[0][0], group[-1][1]
-        start_frame = start * fps // 1000
-        end_frame = (end * fps + 999) // 1000
+        start_frame = (start * fps + 500) // 1000
+        end_frame = (end * fps + 500) // 1000
         if start_frame < prev_end_frame:
-            raise ValueError("Frames de legenda sobrepostos: aumentar precisão ou reduzir FPS")
+            raise ValueError("Dois grupos disputam um frame: use FPS maior ou altere agrupamento, sem mudar timestamps SRT")
         if end_frame <= start_frame:
             end_frame = start_frame + 1
         text = " ".join(w[2] for w in group)
