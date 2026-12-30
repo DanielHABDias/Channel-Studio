@@ -1,0 +1,1075 @@
+{
+  "format_version": "1.0",
+  "assets": [
+    {
+      "id": "brand.nox.pose.acenando",
+      "name": "acenando.png",
+      "kind": "mascot-pose",
+      "path": "assets/brand/nox/poses/acenando.png",
+      "mime_type": "image/png",
+      "size_bytes": 933309,
+      "sha256": "e6246d19f29ef9218adb1d7bcbbd27e4c1fb9a3319329d16df87142b6c587c95",
+      "git_blob_sha1": "e32ba98f705792781c2ebceb4ea98ac6156c5d68",
+      "dimensions": {
+        "width": 1218,
+        "height": 1292
+      },
+      "alpha_supported": true,
+      "source": "Variação original gerada sobre a referência 2D aprovada; conferida visualmente na prancha do acervo, incluindo gesto e identidade.",
+      "rights": "creator-authorized-for-DiazCode",
+      "status": "CHARACTER_LOCK_VISUALLY_REVIEWED",
+      "character_lock": {
+        "canonical_git_blob_sha1": "a95853c706a2216062289629984cdbd9422a6353",
+        "reviewer": "Inspeção visual das poses individuais na prancha e comparação com referência neutra",
+        "identity_verified_visually": true
+      }
+    },
+    {
+      "id": "brand.nox.pose.analisando-provas",
+      "name": "analisando-provas.png",
+      "kind": "mascot-pose",
+      "path": "assets/brand/nox/poses/analisando-provas.png",
+      "mime_type": "image/png",
+      "size_bytes": 920439,
+      "sha256": "5d1e5445a1e33b73e8e7a80b3aff6eebf7d49995b3aac124e3369b7fbaaea9e8",
+      "git_blob_sha1": "3838b652a44b78aab33406f825089c905ac5edfa",
+      "dimensions": {
+        "width": 1218,
+        "height": 1292
+      },
+      "alpha_supported": true,
+      "source": "Variação original gerada sobre a referência 2D aprovada; conferida visualmente na prancha do acervo, incluindo gesto e identidade.",
+      "rights": "creator-authorized-for-DiazCode",
+      "status": "CHARACTER_LOCK_VISUALLY_REVIEWED",
+      "character_lock": {
+        "canonical_git_blob_sha1": "a95853c706a2216062289629984cdbd9422a6353",
+        "reviewer": "Inspeção visual das poses individuais na prancha e comparação com referência neutra",
+        "identity_verified_visually": true
+      }
+    },
+    {
+      "id": "brand.nox.pose.apontando",
+      "name": "apontando.png",
+      "kind": "mascot-pose",
+      "path": "assets/brand/nox/poses/apontando.png",
+      "mime_type": "image/png",
+      "size_bytes": 908061,
+      "sha256": "73ec88717ab1e8c315135ee988fca15b1e82d590c0b56c65b0a5466ec17b1584",
+      "git_blob_sha1": "a85dfc81098697dbba1e3e2fa4f850d6c73924ce",
+      "dimensions": {
+        "width": 1218,
+        "height": 1292
+      },
+      "alpha_supported": true,
+      "source": "Variação original gerada sobre a referência 2D aprovada; conferida visualmente na prancha do acervo, incluindo gesto e identidade.",
+      "rights": "creator-authorized-for-DiazCode",
+      "status": "CHARACTER_LOCK_VISUALLY_REVIEWED",
+      "character_lock": {
+        "canonical_git_blob_sha1": "a95853c706a2216062289629984cdbd9422a6353",
+        "reviewer": "Inspeção visual das poses individuais na prancha e comparação com referência neutra",
+        "identity_verified_visually": true
+      }
+    },
+    {
+      "id": "brand.nox.pose.apontando-b",
+      "name": "apontando-b.png",
+      "kind": "mascot-pose",
+      "path": "assets/brand/nox/poses/apontando-b.png",
+      "mime_type": "image/png",
+      "size_bytes": 920393,
+      "sha256": "382f13a4fd954a6fce17d48dbfaa59b62969f8633f2941e12d558661750fd511",
+      "git_blob_sha1": "7b03236b3a170dee61095e6c89028887dd2cf35d",
+      "dimensions": {
+        "width": 1218,
+        "height": 1292
+      },
+      "alpha_supported": true,
+      "source": "Variação original gerada sobre a referência 2D aprovada; conferida visualmente na prancha do acervo, incluindo gesto e identidade.",
+      "rights": "creator-authorized-for-DiazCode",
+      "status": "CHARACTER_LOCK_VISUALLY_REVIEWED",
+      "character_lock": {
+        "canonical_git_blob_sha1": "a95853c706a2216062289629984cdbd9422a6353",
+        "reviewer": "Inspeção visual das poses individuais na prancha e comparação com referência neutra",
+        "identity_verified_visually": true
+      }
+    },
+    {
+      "id": "brand.nox.pose.apontando-cima",
+      "name": "apontando-cima.png",
+      "kind": "mascot-pose",
+      "path": "assets/brand/nox/poses/apontando-cima.png",
+      "mime_type": "image/png",
+      "size_bytes": 914331,
+      "sha256": "50238117b093b0e97a2f3ac68aa392723ff2af9a2af51d2eebbc9a7e0ffa3f84",
+      "git_blob_sha1": "625735877584b255eedc7ff8b81c2610d8242c11",
+      "dimensions": {
+        "width": 1218,
+        "height": 1292
+      },
+      "alpha_supported": true,
+      "source": "Variação original gerada sobre a referência 2D aprovada; conferida visualmente na prancha do acervo, incluindo gesto e identidade.",
+      "rights": "creator-authorized-for-DiazCode",
+      "status": "CHARACTER_LOCK_VISUALLY_REVIEWED",
+      "character_lock": {
+        "canonical_git_blob_sha1": "a95853c706a2216062289629984cdbd9422a6353",
+        "reviewer": "Inspeção visual das poses individuais na prancha e comparação com referência neutra",
+        "identity_verified_visually": true
+      }
+    },
+    {
+      "id": "brand.nox.pose.apontando-diagonal-baixo-direita",
+      "name": "apontando-diagonal-baixo-direita.png",
+      "kind": "mascot-pose",
+      "path": "assets/brand/nox/poses/apontando-diagonal-baixo-direita.png",
+      "mime_type": "image/png",
+      "size_bytes": 916772,
+      "sha256": "ae4746c83526969b37e0836fa0518246e4cca870f0c8cc995d45b6ac5c6e8ee1",
+      "git_blob_sha1": "823f8ce8c842cc440f6df6897c1e8b8bd818ac09",
+      "dimensions": {
+        "width": 1218,
+        "height": 1292
+      },
+      "alpha_supported": true,
+      "source": "Variação original gerada sobre a referência 2D aprovada; conferida visualmente na prancha do acervo, incluindo gesto e identidade.",
+      "rights": "creator-authorized-for-DiazCode",
+      "status": "CHARACTER_LOCK_VISUALLY_REVIEWED",
+      "character_lock": {
+        "canonical_git_blob_sha1": "a95853c706a2216062289629984cdbd9422a6353",
+        "reviewer": "Inspeção visual das poses individuais na prancha e comparação com referência neutra",
+        "identity_verified_visually": true
+      }
+    },
+    {
+      "id": "brand.nox.pose.apontando-diagonal-baixo-esquerda",
+      "name": "apontando-diagonal-baixo-esquerda.png",
+      "kind": "mascot-pose",
+      "path": "assets/brand/nox/poses/apontando-diagonal-baixo-esquerda.png",
+      "mime_type": "image/png",
+      "size_bytes": 934387,
+      "sha256": "568b7865a2cbf44aa2c1fcf8336e58055863a21bf887a7bbd2f2f11106f7d831",
+      "git_blob_sha1": "006dd145a2afa7923cfea7949aa561b0acc3e0d6",
+      "dimensions": {
+        "width": 1218,
+        "height": 1292
+      },
+      "alpha_supported": true,
+      "source": "Variação original gerada sobre a referência 2D aprovada; conferida visualmente na prancha do acervo, incluindo gesto e identidade.",
+      "rights": "creator-authorized-for-DiazCode",
+      "status": "CHARACTER_LOCK_VISUALLY_REVIEWED",
+      "character_lock": {
+        "canonical_git_blob_sha1": "a95853c706a2216062289629984cdbd9422a6353",
+        "reviewer": "Inspeção visual das poses individuais na prancha e comparação com referência neutra",
+        "identity_verified_visually": true
+      }
+    },
+    {
+      "id": "brand.nox.pose.apontando-diagonal-cima-direita",
+      "name": "apontando-diagonal-cima-direita.png",
+      "kind": "mascot-pose",
+      "path": "assets/brand/nox/poses/apontando-diagonal-cima-direita.png",
+      "mime_type": "image/png",
+      "size_bytes": 933161,
+      "sha256": "8ec722bdfbf804513840a65b47912cc3ad62d746b457e1ecd463c79be6c3f049",
+      "git_blob_sha1": "6227923ed25cc52d00e1250977f53bceee9f349c",
+      "dimensions": {
+        "width": 1218,
+        "height": 1292
+      },
+      "alpha_supported": true,
+      "source": "Variação original gerada sobre a referência 2D aprovada; conferida visualmente na prancha do acervo, incluindo gesto e identidade.",
+      "rights": "creator-authorized-for-DiazCode",
+      "status": "CHARACTER_LOCK_VISUALLY_REVIEWED",
+      "character_lock": {
+        "canonical_git_blob_sha1": "a95853c706a2216062289629984cdbd9422a6353",
+        "reviewer": "Inspeção visual das poses individuais na prancha e comparação com referência neutra",
+        "identity_verified_visually": true
+      }
+    },
+    {
+      "id": "brand.nox.pose.apontando-diagonal-cima-esquerda",
+      "name": "apontando-diagonal-cima-esquerda.png",
+      "kind": "mascot-pose",
+      "path": "assets/brand/nox/poses/apontando-diagonal-cima-esquerda.png",
+      "mime_type": "image/png",
+      "size_bytes": 915274,
+      "sha256": "c13069389c62ec65e8d593716fb4fefe3c28ee7b805d1d99173e6e86fd8583f5",
+      "git_blob_sha1": "c781c078e26304996a7c92857cb59b9db4fd3ad8",
+      "dimensions": {
+        "width": 1218,
+        "height": 1292
+      },
+      "alpha_supported": true,
+      "source": "Variação original gerada sobre a referência 2D aprovada; conferida visualmente na prancha do acervo, incluindo gesto e identidade.",
+      "rights": "creator-authorized-for-DiazCode",
+      "status": "CHARACTER_LOCK_VISUALLY_REVIEWED",
+      "character_lock": {
+        "canonical_git_blob_sha1": "a95853c706a2216062289629984cdbd9422a6353",
+        "reviewer": "Inspeção visual das poses individuais na prancha e comparação com referência neutra",
+        "identity_verified_visually": true
+      }
+    },
+    {
+      "id": "brand.nox.pose.apontando-esquerda",
+      "name": "apontando-esquerda.png",
+      "kind": "mascot-pose",
+      "path": "assets/brand/nox/poses/apontando-esquerda.png",
+      "mime_type": "image/png",
+      "size_bytes": 910741,
+      "sha256": "2b1dd8d71685f54e04c6291f6f143aceb8302093ae92a4bd0e3751d5801bfb65",
+      "git_blob_sha1": "e77b61df4e00fb314b8e18607c9709ab7ac47751",
+      "dimensions": {
+        "width": 1218,
+        "height": 1292
+      },
+      "alpha_supported": true,
+      "source": "Variação original gerada sobre a referência 2D aprovada; conferida visualmente na prancha do acervo, incluindo gesto e identidade.",
+      "rights": "creator-authorized-for-DiazCode",
+      "status": "CHARACTER_LOCK_VISUALLY_REVIEWED",
+      "character_lock": {
+        "canonical_git_blob_sha1": "a95853c706a2216062289629984cdbd9422a6353",
+        "reviewer": "Inspeção visual das poses individuais na prancha e comparação com referência neutra",
+        "identity_verified_visually": true
+      }
+    },
+    {
+      "id": "brand.nox.pose.arminha",
+      "name": "arminha.png",
+      "kind": "mascot-pose",
+      "path": "assets/brand/nox/poses/arminha.png",
+      "mime_type": "image/png",
+      "size_bytes": 898690,
+      "sha256": "44eeeb4727584285febeff34a12dd0a4cc784155edeff96f73b396ee664d1854",
+      "git_blob_sha1": "0b30a9430a799b55a52b75ba5b553041ba18f1c5",
+      "dimensions": {
+        "width": 1218,
+        "height": 1292
+      },
+      "alpha_supported": true,
+      "source": "Variação original gerada sobre a referência 2D aprovada; conferida visualmente na prancha do acervo, incluindo gesto e identidade.",
+      "rights": "creator-authorized-for-DiazCode",
+      "status": "CHARACTER_LOCK_VISUALLY_REVIEWED",
+      "character_lock": {
+        "canonical_git_blob_sha1": "a95853c706a2216062289629984cdbd9422a6353",
+        "reviewer": "Inspeção visual das poses individuais na prancha e comparação com referência neutra",
+        "identity_verified_visually": true
+      }
+    },
+    {
+      "id": "brand.nox.pose.assustado",
+      "name": "assustado.png",
+      "kind": "mascot-pose",
+      "path": "assets/brand/nox/poses/assustado.png",
+      "mime_type": "image/png",
+      "size_bytes": 893412,
+      "sha256": "fff84b341e96db47a3a2a64924b1e86078fbd733585a01323bb87efe27421583",
+      "git_blob_sha1": "4105cc5d21318f0cc89ec2e54e7344d960147096",
+      "dimensions": {
+        "width": 1218,
+        "height": 1292
+      },
+      "alpha_supported": true,
+      "source": "Variação original gerada sobre a referência 2D aprovada; conferida visualmente na prancha do acervo, incluindo gesto e identidade.",
+      "rights": "creator-authorized-for-DiazCode",
+      "status": "CHARACTER_LOCK_VISUALLY_REVIEWED",
+      "character_lock": {
+        "canonical_git_blob_sha1": "a95853c706a2216062289629984cdbd9422a6353",
+        "reviewer": "Inspeção visual das poses individuais na prancha e comparação com referência neutra",
+        "identity_verified_visually": true
+      }
+    },
+    {
+      "id": "brand.nox.pose.bracos-abertos",
+      "name": "bracos-abertos.png",
+      "kind": "mascot-pose",
+      "path": "assets/brand/nox/poses/bracos-abertos.png",
+      "mime_type": "image/png",
+      "size_bytes": 918169,
+      "sha256": "dc172f0f864ef5276aa70127a2b022a6ef4459ef3795cb4c9ef49e3364dde9f6",
+      "git_blob_sha1": "c2acbdb8361255c4ffdbb16cc907fbf46ea9bd9f",
+      "dimensions": {
+        "width": 1355,
+        "height": 1160
+      },
+      "alpha_supported": true,
+      "source": "Variação original gerada sobre a referência 2D aprovada; conferida visualmente na prancha do acervo, incluindo gesto e identidade.",
+      "rights": "creator-authorized-for-DiazCode",
+      "status": "CHARACTER_LOCK_VISUALLY_REVIEWED",
+      "character_lock": {
+        "canonical_git_blob_sha1": "a95853c706a2216062289629984cdbd9422a6353",
+        "reviewer": "Inspeção visual das poses individuais na prancha e comparação com referência neutra",
+        "identity_verified_visually": true
+      }
+    },
+    {
+      "id": "brand.nox.pose.bracos-cruzados",
+      "name": "bracos-cruzados.png",
+      "kind": "mascot-pose",
+      "path": "assets/brand/nox/poses/bracos-cruzados.png",
+      "mime_type": "image/png",
+      "size_bytes": 846035,
+      "sha256": "89d65c414856b118b574d2ecd0ede54027ad5ec65566e88d8de1676ab15fb5c0",
+      "git_blob_sha1": "deb88e9272ddedbf020344d0f3d74d0d88a6c774",
+      "dimensions": {
+        "width": 1218,
+        "height": 1292
+      },
+      "alpha_supported": true,
+      "source": "Variação original gerada sobre a referência 2D aprovada; conferida visualmente na prancha do acervo, incluindo gesto e identidade.",
+      "rights": "creator-authorized-for-DiazCode",
+      "status": "CHARACTER_LOCK_VISUALLY_REVIEWED",
+      "character_lock": {
+        "canonical_git_blob_sha1": "a95853c706a2216062289629984cdbd9422a6353",
+        "reviewer": "Inspeção visual das poses individuais na prancha e comparação com referência neutra",
+        "identity_verified_visually": true
+      }
+    },
+    {
+      "id": "brand.nox.pose.cabeca-quente",
+      "name": "cabeca-quente.png",
+      "kind": "mascot-pose",
+      "path": "assets/brand/nox/poses/cabeca-quente.png",
+      "mime_type": "image/png",
+      "size_bytes": 913094,
+      "sha256": "1e82a0bfd86a53bec4279f9215fb9c03a0435d85a08c36b94e535cf3c6c59bcb",
+      "git_blob_sha1": "5578f690ab01204d1c9e81da0f9e1ca4ad8d0b42",
+      "dimensions": {
+        "width": 1218,
+        "height": 1292
+      },
+      "alpha_supported": true,
+      "source": "Variação original gerada sobre a referência 2D aprovada; conferida visualmente na prancha do acervo, incluindo gesto e identidade.",
+      "rights": "creator-authorized-for-DiazCode",
+      "status": "CHARACTER_LOCK_VISUALLY_REVIEWED",
+      "character_lock": {
+        "canonical_git_blob_sha1": "a95853c706a2216062289629984cdbd9422a6353",
+        "reviewer": "Inspeção visual das poses individuais na prancha e comparação com referência neutra",
+        "identity_verified_visually": true
+      }
+    },
+    {
+      "id": "brand.nox.pose.calma",
+      "name": "calma.png",
+      "kind": "mascot-pose",
+      "path": "assets/brand/nox/poses/calma.png",
+      "mime_type": "image/png",
+      "size_bytes": 877457,
+      "sha256": "80e977f24d82c3e2208e1c768a713a4b6d5870b49fbab935a56612b3ff0af516",
+      "git_blob_sha1": "958a9d020a4465caeaff183e8fd6e1bd4968532f",
+      "dimensions": {
+        "width": 1218,
+        "height": 1292
+      },
+      "alpha_supported": true,
+      "source": "Variação original gerada sobre a referência 2D aprovada; conferida visualmente na prancha do acervo, incluindo gesto e identidade.",
+      "rights": "creator-authorized-for-DiazCode",
+      "status": "CHARACTER_LOCK_VISUALLY_REVIEWED",
+      "character_lock": {
+        "canonical_git_blob_sha1": "a95853c706a2216062289629984cdbd9422a6353",
+        "reviewer": "Inspeção visual das poses individuais na prancha e comparação com referência neutra",
+        "identity_verified_visually": true
+      }
+    },
+    {
+      "id": "brand.nox.pose.chocado-silencio",
+      "name": "chocado-silencio.png",
+      "kind": "mascot-pose",
+      "path": "assets/brand/nox/poses/chocado-silencio.png",
+      "mime_type": "image/png",
+      "size_bytes": 861236,
+      "sha256": "a6792d369df73e88d51f7a0a54c10342403e7763ebf2273ecdff063f57bacf0c",
+      "git_blob_sha1": "d09efe15f7b4e0f8247fc1cc744955ecb521685a",
+      "dimensions": {
+        "width": 1218,
+        "height": 1292
+      },
+      "alpha_supported": true,
+      "source": "Variação original gerada sobre a referência 2D aprovada; conferida visualmente na prancha do acervo, incluindo gesto e identidade.",
+      "rights": "creator-authorized-for-DiazCode",
+      "status": "CHARACTER_LOCK_VISUALLY_REVIEWED",
+      "character_lock": {
+        "canonical_git_blob_sha1": "a95853c706a2216062289629984cdbd9422a6353",
+        "reviewer": "Inspeção visual das poses individuais na prancha e comparação com referência neutra",
+        "identity_verified_visually": true
+      }
+    },
+    {
+      "id": "brand.nox.pose.cochichando",
+      "name": "cochichando.png",
+      "kind": "mascot-pose",
+      "path": "assets/brand/nox/poses/cochichando.png",
+      "mime_type": "image/png",
+      "size_bytes": 890631,
+      "sha256": "eae52e05f753dd0807648a936d74e473e7824e340beed52d22b81ffdcc300639",
+      "git_blob_sha1": "6f2aedb785d513b6cdb9aba30302fefbb0af3e04",
+      "dimensions": {
+        "width": 1218,
+        "height": 1292
+      },
+      "alpha_supported": true,
+      "source": "Variação original gerada sobre a referência 2D aprovada; conferida visualmente na prancha do acervo, incluindo gesto e identidade.",
+      "rights": "creator-authorized-for-DiazCode",
+      "status": "CHARACTER_LOCK_VISUALLY_REVIEWED",
+      "character_lock": {
+        "canonical_git_blob_sha1": "a95853c706a2216062289629984cdbd9422a6353",
+        "reviewer": "Inspeção visual das poses individuais na prancha e comparação com referência neutra",
+        "identity_verified_visually": true
+      }
+    },
+    {
+      "id": "brand.nox.pose.comemorando",
+      "name": "comemorando.png",
+      "kind": "mascot-pose",
+      "path": "assets/brand/nox/poses/comemorando.png",
+      "mime_type": "image/png",
+      "size_bytes": 966720,
+      "sha256": "c206ce0de9d118f7673f2f046dbf072600615ca997ec13574220928af830ad8d",
+      "git_blob_sha1": "0d7d7cba34c4700369d04ba2c8d7176ef3dfeab1",
+      "dimensions": {
+        "width": 1218,
+        "height": 1292
+      },
+      "alpha_supported": true,
+      "source": "Variação original gerada sobre a referência 2D aprovada; conferida visualmente na prancha do acervo, incluindo gesto e identidade.",
+      "rights": "creator-authorized-for-DiazCode",
+      "status": "CHARACTER_LOCK_VISUALLY_REVIEWED",
+      "character_lock": {
+        "canonical_git_blob_sha1": "a95853c706a2216062289629984cdbd9422a6353",
+        "reviewer": "Inspeção visual das poses individuais na prancha e comparação com referência neutra",
+        "identity_verified_visually": true
+      }
+    },
+    {
+      "id": "brand.nox.pose.contando-historia",
+      "name": "contando-historia.png",
+      "kind": "mascot-pose",
+      "path": "assets/brand/nox/poses/contando-historia.png",
+      "mime_type": "image/png",
+      "size_bytes": 970664,
+      "sha256": "6ac918c14b41b90934d819f7906d88d70aeef0103a9e0b6e0c066f14664d199d",
+      "git_blob_sha1": "8e7e9a174a752c9a2b6fb3be925835027deaa191",
+      "dimensions": {
+        "width": 1218,
+        "height": 1292
+      },
+      "alpha_supported": true,
+      "source": "Variação original gerada sobre a referência 2D aprovada; conferida visualmente na prancha do acervo, incluindo gesto e identidade.",
+      "rights": "creator-authorized-for-DiazCode",
+      "status": "CHARACTER_LOCK_VISUALLY_REVIEWED",
+      "character_lock": {
+        "canonical_git_blob_sha1": "a95853c706a2216062289629984cdbd9422a6353",
+        "reviewer": "Inspeção visual das poses individuais na prancha e comparação com referência neutra",
+        "identity_verified_visually": true
+      }
+    },
+    {
+      "id": "brand.nox.pose.desconfiado",
+      "name": "desconfiado.png",
+      "kind": "mascot-pose",
+      "path": "assets/brand/nox/poses/desconfiado.png",
+      "mime_type": "image/png",
+      "size_bytes": 812339,
+      "sha256": "fca864ff4e140a4edd5a4699d1f6c08eae1e7bc296f66581d851026e2d48ca4f",
+      "git_blob_sha1": "f090c70610f71a4d4f2dcd2e75ee4ffe4bcd7677",
+      "dimensions": {
+        "width": 1218,
+        "height": 1292
+      },
+      "alpha_supported": true,
+      "source": "Variação original gerada sobre a referência 2D aprovada; conferida visualmente na prancha do acervo, incluindo gesto e identidade.",
+      "rights": "creator-authorized-for-DiazCode",
+      "status": "CHARACTER_LOCK_VISUALLY_REVIEWED",
+      "character_lock": {
+        "canonical_git_blob_sha1": "a95853c706a2216062289629984cdbd9422a6353",
+        "reviewer": "Inspeção visual das poses individuais na prancha e comparação com referência neutra",
+        "identity_verified_visually": true
+      }
+    },
+    {
+      "id": "brand.nox.pose.detetive-chapeu",
+      "name": "detetive-chapeu.png",
+      "kind": "mascot-pose",
+      "path": "assets/brand/nox/poses/detetive-chapeu.png",
+      "mime_type": "image/png",
+      "size_bytes": 906623,
+      "sha256": "7a37d590467106c31fec743c0958ebbd90b32301364f13bc5ae02c04ccabfdc1",
+      "git_blob_sha1": "3b405d027b11c5aa2bcc34d352b85dd504f2e7cc",
+      "dimensions": {
+        "width": 1218,
+        "height": 1292
+      },
+      "alpha_supported": true,
+      "source": "Variação original gerada sobre a referência 2D aprovada; conferida visualmente na prancha do acervo, incluindo gesto e identidade.",
+      "rights": "creator-authorized-for-DiazCode",
+      "status": "CHARACTER_LOCK_VISUALLY_REVIEWED",
+      "character_lock": {
+        "canonical_git_blob_sha1": "a95853c706a2216062289629984cdbd9422a6353",
+        "reviewer": "Inspeção visual das poses individuais na prancha e comparação com referência neutra",
+        "identity_verified_visually": true
+      }
+    },
+    {
+      "id": "brand.nox.pose.detetive-pista",
+      "name": "detetive-pista.png",
+      "kind": "mascot-pose",
+      "path": "assets/brand/nox/poses/detetive-pista.png",
+      "mime_type": "image/png",
+      "size_bytes": 874899,
+      "sha256": "d1f767893af5ab7c52e239e14575446232bdd34a6e58b20aaf14f9f4567cb674",
+      "git_blob_sha1": "26d47a1bf7a71463f725a19113e528e3328efe5a",
+      "dimensions": {
+        "width": 1218,
+        "height": 1292
+      },
+      "alpha_supported": true,
+      "source": "Variação original gerada sobre a referência 2D aprovada; conferida visualmente na prancha do acervo, incluindo gesto e identidade.",
+      "rights": "creator-authorized-for-DiazCode",
+      "status": "CHARACTER_LOCK_VISUALLY_REVIEWED",
+      "character_lock": {
+        "canonical_git_blob_sha1": "a95853c706a2216062289629984cdbd9422a6353",
+        "reviewer": "Inspeção visual das poses individuais na prancha e comparação com referência neutra",
+        "identity_verified_visually": true
+      }
+    },
+    {
+      "id": "brand.nox.pose.digitando",
+      "name": "digitando.png",
+      "kind": "mascot-pose",
+      "path": "assets/brand/nox/poses/digitando.png",
+      "mime_type": "image/png",
+      "size_bytes": 873826,
+      "sha256": "85777579b0a07850d96e962f442bf56f5625c340b3788c83bf42d51f493dd570",
+      "git_blob_sha1": "a24fb46a891f50aead3d55e790241099c11f48c1",
+      "dimensions": {
+        "width": 1218,
+        "height": 1292
+      },
+      "alpha_supported": true,
+      "source": "Variação original gerada sobre a referência 2D aprovada; conferida visualmente na prancha do acervo, incluindo gesto e identidade.",
+      "rights": "creator-authorized-for-DiazCode",
+      "status": "CHARACTER_LOCK_VISUALLY_REVIEWED",
+      "character_lock": {
+        "canonical_git_blob_sha1": "a95853c706a2216062289629984cdbd9422a6353",
+        "reviewer": "Inspeção visual das poses individuais na prancha e comparação com referência neutra",
+        "identity_verified_visually": true
+      }
+    },
+    {
+      "id": "brand.nox.pose.emocionado",
+      "name": "emocionado.png",
+      "kind": "mascot-pose",
+      "path": "assets/brand/nox/poses/emocionado.png",
+      "mime_type": "image/png",
+      "size_bytes": 866179,
+      "sha256": "ae6e9b4b6ab2db844703421a5fba3da8fadb151edf9a0b2af428a4feb46667f7",
+      "git_blob_sha1": "8f6c12f62162167ed27e94093c1cfbb57fd58a36",
+      "dimensions": {
+        "width": 1218,
+        "height": 1292
+      },
+      "alpha_supported": true,
+      "source": "Variação original gerada sobre a referência 2D aprovada; conferida visualmente na prancha do acervo, incluindo gesto e identidade.",
+      "rights": "creator-authorized-for-DiazCode",
+      "status": "CHARACTER_LOCK_VISUALLY_REVIEWED",
+      "character_lock": {
+        "canonical_git_blob_sha1": "a95853c706a2216062289629984cdbd9422a6353",
+        "reviewer": "Inspeção visual das poses individuais na prancha e comparação com referência neutra",
+        "identity_verified_visually": true
+      }
+    },
+    {
+      "id": "brand.nox.pose.esgotado",
+      "name": "esgotado.png",
+      "kind": "mascot-pose",
+      "path": "assets/brand/nox/poses/esgotado.png",
+      "mime_type": "image/png",
+      "size_bytes": 845634,
+      "sha256": "25cfbcb76fa5e107e65106a1041e652a2de550287b5ae248f7b3b19ab1bc5958",
+      "git_blob_sha1": "2fd9484d5eeadad2473fea5790fea36c3b2bb98d",
+      "dimensions": {
+        "width": 1218,
+        "height": 1292
+      },
+      "alpha_supported": true,
+      "source": "Variação original gerada sobre a referência 2D aprovada; conferida visualmente na prancha do acervo, incluindo gesto e identidade.",
+      "rights": "creator-authorized-for-DiazCode",
+      "status": "CHARACTER_LOCK_VISUALLY_REVIEWED",
+      "character_lock": {
+        "canonical_git_blob_sha1": "a95853c706a2216062289629984cdbd9422a6353",
+        "reviewer": "Inspeção visual das poses individuais na prancha e comparação com referência neutra",
+        "identity_verified_visually": true
+      }
+    },
+    {
+      "id": "brand.nox.pose.explicando",
+      "name": "explicando.png",
+      "kind": "mascot-pose",
+      "path": "assets/brand/nox/poses/explicando.png",
+      "mime_type": "image/png",
+      "size_bytes": 949202,
+      "sha256": "b4381a93c869de6c4f0287f0e66e9560216a845982867a8b05721278c5641e83",
+      "git_blob_sha1": "b11ab7c9fb844b3412fb47e0f348293fe66973ff",
+      "dimensions": {
+        "width": 1218,
+        "height": 1292
+      },
+      "alpha_supported": true,
+      "source": "Variação original gerada sobre a referência 2D aprovada; conferida visualmente na prancha do acervo, incluindo gesto e identidade.",
+      "rights": "creator-authorized-for-DiazCode",
+      "status": "CHARACTER_LOCK_VISUALLY_REVIEWED",
+      "character_lock": {
+        "canonical_git_blob_sha1": "a95853c706a2216062289629984cdbd9422a6353",
+        "reviewer": "Inspeção visual das poses individuais na prancha e comparação com referência neutra",
+        "identity_verified_visually": true
+      }
+    },
+    {
+      "id": "brand.nox.pose.explicando-b",
+      "name": "explicando-b.png",
+      "kind": "mascot-pose",
+      "path": "assets/brand/nox/poses/explicando-b.png",
+      "mime_type": "image/png",
+      "size_bytes": 908581,
+      "sha256": "82f54a77a4eb690646d30f3bb5e6c5e0c82d56ee5c475a0e92fa2bb643e8cd1f",
+      "git_blob_sha1": "92665c4c395e0a1d738eded633f4ffef9240d344",
+      "dimensions": {
+        "width": 1218,
+        "height": 1292
+      },
+      "alpha_supported": true,
+      "source": "Variação original gerada sobre a referência 2D aprovada; conferida visualmente na prancha do acervo, incluindo gesto e identidade.",
+      "rights": "creator-authorized-for-DiazCode",
+      "status": "CHARACTER_LOCK_VISUALLY_REVIEWED",
+      "character_lock": {
+        "canonical_git_blob_sha1": "a95853c706a2216062289629984cdbd9422a6353",
+        "reviewer": "Inspeção visual das poses individuais na prancha e comparação com referência neutra",
+        "identity_verified_visually": true
+      }
+    },
+    {
+      "id": "brand.nox.pose.explicando-centro",
+      "name": "explicando-centro.png",
+      "kind": "mascot-pose",
+      "path": "assets/brand/nox/poses/explicando-centro.png",
+      "mime_type": "image/png",
+      "size_bytes": 909677,
+      "sha256": "c7b679f28d59d554b806721cc4d6f912561acefdb53815753a8bda4d0feb6036",
+      "git_blob_sha1": "2c17c1ca3758ceb05610878d7ba624127311f7ed",
+      "dimensions": {
+        "width": 1218,
+        "height": 1292
+      },
+      "alpha_supported": true,
+      "source": "Variação original gerada sobre a referência 2D aprovada; conferida visualmente na prancha do acervo, incluindo gesto e identidade.",
+      "rights": "creator-authorized-for-DiazCode",
+      "status": "CHARACTER_LOCK_VISUALLY_REVIEWED",
+      "character_lock": {
+        "canonical_git_blob_sha1": "a95853c706a2216062289629984cdbd9422a6353",
+        "reviewer": "Inspeção visual das poses individuais na prancha e comparação com referência neutra",
+        "identity_verified_visually": true
+      }
+    },
+    {
+      "id": "brand.nox.pose.facepalm",
+      "name": "facepalm.png",
+      "kind": "mascot-pose",
+      "path": "assets/brand/nox/poses/facepalm.png",
+      "mime_type": "image/png",
+      "size_bytes": 870300,
+      "sha256": "d5a6b2247169cefe6cb6076a69aafd987a54d63edcd8b1d9a0a88194d71ba38b",
+      "git_blob_sha1": "6b3ebb15fea76277f47bdd435cbfe27d40c50920",
+      "dimensions": {
+        "width": 1218,
+        "height": 1292
+      },
+      "alpha_supported": true,
+      "source": "Variação original gerada sobre a referência 2D aprovada; conferida visualmente na prancha do acervo, incluindo gesto e identidade.",
+      "rights": "creator-authorized-for-DiazCode",
+      "status": "CHARACTER_LOCK_VISUALLY_REVIEWED",
+      "character_lock": {
+        "canonical_git_blob_sha1": "a95853c706a2216062289629984cdbd9422a6353",
+        "reviewer": "Inspeção visual das poses individuais na prancha e comparação com referência neutra",
+        "identity_verified_visually": true
+      }
+    },
+    {
+      "id": "brand.nox.pose.high-five",
+      "name": "high-five.png",
+      "kind": "mascot-pose",
+      "path": "assets/brand/nox/poses/high-five.png",
+      "mime_type": "image/png",
+      "size_bytes": 968020,
+      "sha256": "8ccc2315ada260e9dcdbc8f763787fdb255c304b5f3aef52ab779e2a44492dc7",
+      "git_blob_sha1": "0f30a5d7d94da83b8d8100328efd84a4fabec3ed",
+      "dimensions": {
+        "width": 1218,
+        "height": 1292
+      },
+      "alpha_supported": true,
+      "source": "Variação original gerada sobre a referência 2D aprovada; conferida visualmente na prancha do acervo, incluindo gesto e identidade.",
+      "rights": "creator-authorized-for-DiazCode",
+      "status": "CHARACTER_LOCK_VISUALLY_REVIEWED",
+      "character_lock": {
+        "canonical_git_blob_sha1": "a95853c706a2216062289629984cdbd9422a6353",
+        "reviewer": "Inspeção visual das poses individuais na prancha e comparação com referência neutra",
+        "identity_verified_visually": true
+      }
+    },
+    {
+      "id": "brand.nox.pose.ideia",
+      "name": "ideia.png",
+      "kind": "mascot-pose",
+      "path": "assets/brand/nox/poses/ideia.png",
+      "mime_type": "image/png",
+      "size_bytes": 922800,
+      "sha256": "c91a2614f03165f77ca3b07be5542ae836bfe73631a723490cbe9ad959161f06",
+      "git_blob_sha1": "25c36e021a1274b3cd24a9d9456cadb4863e173d",
+      "dimensions": {
+        "width": 1218,
+        "height": 1292
+      },
+      "alpha_supported": true,
+      "source": "Variação original gerada sobre a referência 2D aprovada; conferida visualmente na prancha do acervo, incluindo gesto e identidade.",
+      "rights": "creator-authorized-for-DiazCode",
+      "status": "CHARACTER_LOCK_VISUALLY_REVIEWED",
+      "character_lock": {
+        "canonical_git_blob_sha1": "a95853c706a2216062289629984cdbd9422a6353",
+        "reviewer": "Inspeção visual das poses individuais na prancha e comparação com referência neutra",
+        "identity_verified_visually": true
+      }
+    },
+    {
+      "id": "brand.nox.pose.investigativo",
+      "name": "investigativo.png",
+      "kind": "mascot-pose",
+      "path": "assets/brand/nox/poses/investigativo.png",
+      "mime_type": "image/png",
+      "size_bytes": 899087,
+      "sha256": "7b459e870b8cc891ee6b8523536b300333ca48341c420ff9c550f27de6cefc0d",
+      "git_blob_sha1": "c6fbefc7eede8eed987a61bbf146c90cf9e23284",
+      "dimensions": {
+        "width": 1218,
+        "height": 1292
+      },
+      "alpha_supported": true,
+      "source": "Variação original gerada sobre a referência 2D aprovada; conferida visualmente na prancha do acervo, incluindo gesto e identidade.",
+      "rights": "creator-authorized-for-DiazCode",
+      "status": "CHARACTER_LOCK_VISUALLY_REVIEWED",
+      "character_lock": {
+        "canonical_git_blob_sha1": "a95853c706a2216062289629984cdbd9422a6353",
+        "reviewer": "Inspeção visual das poses individuais na prancha e comparação com referência neutra",
+        "identity_verified_visually": true
+      }
+    },
+    {
+      "id": "brand.nox.pose.joinha",
+      "name": "joinha.png",
+      "kind": "mascot-pose",
+      "path": "assets/brand/nox/poses/joinha.png",
+      "mime_type": "image/png",
+      "size_bytes": 920281,
+      "sha256": "f31ab597eedf4615617d1b8ca2b8a76e6c5b5ef50ae4e1db5f40edf0cc07d81f",
+      "git_blob_sha1": "7db725e617fad3abb965b35533d5008cea29f627",
+      "dimensions": {
+        "width": 1218,
+        "height": 1292
+      },
+      "alpha_supported": true,
+      "source": "Variação original gerada sobre a referência 2D aprovada; conferida visualmente na prancha do acervo, incluindo gesto e identidade.",
+      "rights": "creator-authorized-for-DiazCode",
+      "status": "CHARACTER_LOCK_VISUALLY_REVIEWED",
+      "character_lock": {
+        "canonical_git_blob_sha1": "a95853c706a2216062289629984cdbd9422a6353",
+        "reviewer": "Inspeção visual das poses individuais na prancha e comparação com referência neutra",
+        "identity_verified_visually": true
+      }
+    },
+    {
+      "id": "brand.nox.pose.julgando",
+      "name": "julgando.png",
+      "kind": "mascot-pose",
+      "path": "assets/brand/nox/poses/julgando.png",
+      "mime_type": "image/png",
+      "size_bytes": 866152,
+      "sha256": "d70b73372d853969a4b61bbbe2a0fe3eae82090f8e4f335496f17670ccaf8a7f",
+      "git_blob_sha1": "9fd3225fffd71ba3976045de6417107ae07973fc",
+      "dimensions": {
+        "width": 1218,
+        "height": 1292
+      },
+      "alpha_supported": true,
+      "source": "Variação original gerada sobre a referência 2D aprovada; conferida visualmente na prancha do acervo, incluindo gesto e identidade.",
+      "rights": "creator-authorized-for-DiazCode",
+      "status": "CHARACTER_LOCK_VISUALLY_REVIEWED",
+      "character_lock": {
+        "canonical_git_blob_sha1": "a95853c706a2216062289629984cdbd9422a6353",
+        "reviewer": "Inspeção visual das poses individuais na prancha e comparação com referência neutra",
+        "identity_verified_visually": true
+      }
+    },
+    {
+      "id": "brand.nox.pose.mao-na-cabeca",
+      "name": "mao-na-cabeca.png",
+      "kind": "mascot-pose",
+      "path": "assets/brand/nox/poses/mao-na-cabeca.png",
+      "mime_type": "image/png",
+      "size_bytes": 883421,
+      "sha256": "fa4a2db1a379835d68657a2aaf32c79c6549c858a6b58119f7d783c15876d6ce",
+      "git_blob_sha1": "28c34d6c551c4f81dd8ac6e030b1cf30645dc197",
+      "dimensions": {
+        "width": 1218,
+        "height": 1292
+      },
+      "alpha_supported": true,
+      "source": "Variação original gerada sobre a referência 2D aprovada; conferida visualmente na prancha do acervo, incluindo gesto e identidade.",
+      "rights": "creator-authorized-for-DiazCode",
+      "status": "CHARACTER_LOCK_VISUALLY_REVIEWED",
+      "character_lock": {
+        "canonical_git_blob_sha1": "a95853c706a2216062289629984cdbd9422a6353",
+        "reviewer": "Inspeção visual das poses individuais na prancha e comparação com referência neutra",
+        "identity_verified_visually": true
+      }
+    },
+    {
+      "id": "brand.nox.pose.maos-na-cintura",
+      "name": "maos-na-cintura.png",
+      "kind": "mascot-pose",
+      "path": "assets/brand/nox/poses/maos-na-cintura.png",
+      "mime_type": "image/png",
+      "size_bytes": 898332,
+      "sha256": "8855b5422f32f494404c27c70046c8abc1616b01ced1c06433ca3c4d47cba00f",
+      "git_blob_sha1": "9c7b250a451e0e559e6e1eab1e04f27da9aa6bc0",
+      "dimensions": {
+        "width": 1218,
+        "height": 1292
+      },
+      "alpha_supported": true,
+      "source": "Variação original gerada sobre a referência 2D aprovada; conferida visualmente na prancha do acervo, incluindo gesto e identidade.",
+      "rights": "creator-authorized-for-DiazCode",
+      "status": "CHARACTER_LOCK_VISUALLY_REVIEWED",
+      "character_lock": {
+        "canonical_git_blob_sha1": "a95853c706a2216062289629984cdbd9422a6353",
+        "reviewer": "Inspeção visual das poses individuais na prancha e comparação com referência neutra",
+        "identity_verified_visually": true
+      }
+    },
+    {
+      "id": "brand.nox.pose.ombros",
+      "name": "ombros.png",
+      "kind": "mascot-pose",
+      "path": "assets/brand/nox/poses/ombros.png",
+      "mime_type": "image/png",
+      "size_bytes": 922679,
+      "sha256": "989a56f5e7390608d472240cd223a6acff062b39f830f62b9e4b368fac94c324",
+      "git_blob_sha1": "219e5c83694d9fc4bb6097acea88ec75c75da649",
+      "dimensions": {
+        "width": 1218,
+        "height": 1292
+      },
+      "alpha_supported": true,
+      "source": "Variação original gerada sobre a referência 2D aprovada; conferida visualmente na prancha do acervo, incluindo gesto e identidade.",
+      "rights": "creator-authorized-for-DiazCode",
+      "status": "CHARACTER_LOCK_VISUALLY_REVIEWED",
+      "character_lock": {
+        "canonical_git_blob_sha1": "a95853c706a2216062289629984cdbd9422a6353",
+        "reviewer": "Inspeção visual das poses individuais na prancha e comparação com referência neutra",
+        "identity_verified_visually": true
+      }
+    },
+    {
+      "id": "brand.nox.canonical",
+      "name": "parado.png",
+      "kind": "mascot-reference",
+      "path": "assets/brand/nox/poses/parado.png",
+      "mime_type": "image/png",
+      "size_bytes": 896487,
+      "sha256": "a8bbbf2ae700aec30bc71d03e788b47ab4478f4af53495bf95b1bbf6deb93ce5",
+      "git_blob_sha1": "a95853c706a2216062289629984cdbd9422a6353",
+      "dimensions": {
+        "width": 1218,
+        "height": 1292
+      },
+      "alpha_supported": true,
+      "source": "Desenho 2D original aprovado por Daniel Dias em 30/12/2026; arquivo neutro preservado exatamente.",
+      "rights": "creator-authorized-for-DiazCode",
+      "status": "APPROVED_CANONICAL_VISUAL_REFERENCE"
+    },
+    {
+      "id": "brand.nox.pose.pensando",
+      "name": "pensando.png",
+      "kind": "mascot-pose",
+      "path": "assets/brand/nox/poses/pensando.png",
+      "mime_type": "image/png",
+      "size_bytes": 844146,
+      "sha256": "6fa1afa44244efed93c89b91eeff8b03a00012e7611c2cee44d0f45735b1e3f1",
+      "git_blob_sha1": "100036eb51baa226aef816dd50aab39653ca2e7a",
+      "dimensions": {
+        "width": 1218,
+        "height": 1292
+      },
+      "alpha_supported": true,
+      "source": "Variação original gerada sobre a referência 2D aprovada; conferida visualmente na prancha do acervo, incluindo gesto e identidade.",
+      "rights": "creator-authorized-for-DiazCode",
+      "status": "CHARACTER_LOCK_VISUALLY_REVIEWED",
+      "character_lock": {
+        "canonical_git_blob_sha1": "a95853c706a2216062289629984cdbd9422a6353",
+        "reviewer": "Inspeção visual das poses individuais na prancha e comparação com referência neutra",
+        "identity_verified_visually": true
+      }
+    },
+    {
+      "id": "brand.nox.pose.pensando-b",
+      "name": "pensando-b.png",
+      "kind": "mascot-pose",
+      "path": "assets/brand/nox/poses/pensando-b.png",
+      "mime_type": "image/png",
+      "size_bytes": 846805,
+      "sha256": "0133d6337041deb61091d5acfc44c435ddc948a95b670eec240c64cc09b99831",
+      "git_blob_sha1": "7f0f7e4c4bacbeec88c610a388388e3194c2ee67",
+      "dimensions": {
+        "width": 1218,
+        "height": 1292
+      },
+      "alpha_supported": true,
+      "source": "Variação original gerada sobre a referência 2D aprovada; conferida visualmente na prancha do acervo, incluindo gesto e identidade.",
+      "rights": "creator-authorized-for-DiazCode",
+      "status": "CHARACTER_LOCK_VISUALLY_REVIEWED",
+      "character_lock": {
+        "canonical_git_blob_sha1": "a95853c706a2216062289629984cdbd9422a6353",
+        "reviewer": "Inspeção visual das poses individuais na prancha e comparação com referência neutra",
+        "identity_verified_visually": true
+      }
+    },
+    {
+      "id": "brand.nox.pose.rindo",
+      "name": "rindo.png",
+      "kind": "mascot-pose",
+      "path": "assets/brand/nox/poses/rindo.png",
+      "mime_type": "image/png",
+      "size_bytes": 846983,
+      "sha256": "469ad58907786b9062e4ba060646514dea27da774c7e463e9650a40488ab219d",
+      "git_blob_sha1": "428a0f5a47c6c03cda46e124f0ab3690d106f4b1",
+      "dimensions": {
+        "width": 1218,
+        "height": 1292
+      },
+      "alpha_supported": true,
+      "source": "Variação original gerada sobre a referência 2D aprovada; conferida visualmente na prancha do acervo, incluindo gesto e identidade.",
+      "rights": "creator-authorized-for-DiazCode",
+      "status": "CHARACTER_LOCK_VISUALLY_REVIEWED",
+      "character_lock": {
+        "canonical_git_blob_sha1": "a95853c706a2216062289629984cdbd9422a6353",
+        "reviewer": "Inspeção visual das poses individuais na prancha e comparação com referência neutra",
+        "identity_verified_visually": true
+      }
+    },
+    {
+      "id": "brand.nox.pose.segurando-emocao",
+      "name": "segurando-emocao.png",
+      "kind": "mascot-pose",
+      "path": "assets/brand/nox/poses/segurando-emocao.png",
+      "mime_type": "image/png",
+      "size_bytes": 926104,
+      "sha256": "dfd09bda20a892768e79e3daa742ac56d89805386599da845cfc898d813c85e7",
+      "git_blob_sha1": "90495aa4e18d5b197fda2a5b40b26215954e13f7",
+      "dimensions": {
+        "width": 1218,
+        "height": 1292
+      },
+      "alpha_supported": true,
+      "source": "Variação original gerada sobre a referência 2D aprovada; conferida visualmente na prancha do acervo, incluindo gesto e identidade.",
+      "rights": "creator-authorized-for-DiazCode",
+      "status": "CHARACTER_LOCK_VISUALLY_REVIEWED",
+      "character_lock": {
+        "canonical_git_blob_sha1": "a95853c706a2216062289629984cdbd9422a6353",
+        "reviewer": "Inspeção visual das poses individuais na prancha e comparação com referência neutra",
+        "identity_verified_visually": true
+      }
+    },
+    {
+      "id": "brand.nox.pose.triste",
+      "name": "triste.png",
+      "kind": "mascot-pose",
+      "path": "assets/brand/nox/poses/triste.png",
+      "mime_type": "image/png",
+      "size_bytes": 815082,
+      "sha256": "9c6b5f695d26786f44ffa59f8849ec04cd8b370ec0a971ee5c78980588a0a0bd",
+      "git_blob_sha1": "f5d7126a78dbf08b5e7befa16533f6ff71ce4b2e",
+      "dimensions": {
+        "width": 1218,
+        "height": 1292
+      },
+      "alpha_supported": true,
+      "source": "Variação original gerada sobre a referência 2D aprovada; conferida visualmente na prancha do acervo, incluindo gesto e identidade.",
+      "rights": "creator-authorized-for-DiazCode",
+      "status": "CHARACTER_LOCK_VISUALLY_REVIEWED",
+      "character_lock": {
+        "canonical_git_blob_sha1": "a95853c706a2216062289629984cdbd9422a6353",
+        "reviewer": "Inspeção visual das poses individuais na prancha e comparação com referência neutra",
+        "identity_verified_visually": true
+      }
+    },
+    {
+      "id": "brand.nox.pose-sheet",
+      "name": "prancha-poses.png",
+      "kind": "mascot-pose-sheet",
+      "path": "assets/brand/nox/prancha-poses.png",
+      "mime_type": "image/png",
+      "size_bytes": 4349445,
+      "sha256": "73e750bc1f720c1a70a82db0e523d80a298d5d1b61bc2c820c054d4cfbdc6f9b",
+      "git_blob_sha1": "89769c5c23f88208f60395048756724f89419337",
+      "dimensions": {
+        "width": 3076,
+        "height": 4056
+      },
+      "source": "Prancha composta exclusivamente dos 44 PNGs individuais em ordem alfabética; sem redesenho.",
+      "rights": "creator-authorized-for-DiazCode",
+      "status": "VISUAL_INDEX",
+      "poses": [
+        "acenando",
+        "analisando-provas",
+        "apontando",
+        "apontando-b",
+        "apontando-cima",
+        "apontando-diagonal-baixo-direita",
+        "apontando-diagonal-baixo-esquerda",
+        "apontando-diagonal-cima-direita",
+        "apontando-diagonal-cima-esquerda",
+        "apontando-esquerda",
+        "arminha",
+        "assustado",
+        "bracos-abertos",
+        "bracos-cruzados",
+        "cabeca-quente",
+        "calma",
+        "chocado-silencio",
+        "cochichando",
+        "comemorando",
+        "contando-historia",
+        "desconfiado",
+        "detetive-chapeu",
+        "detetive-pista",
+        "digitando",
+        "emocionado",
+        "esgotado",
+        "explicando",
+        "explicando-b",
+        "explicando-centro",
+        "facepalm",
+        "high-five",
+        "ideia",
+        "investigativo",
+        "joinha",
+        "julgando",
+        "mao-na-cabeca",
+        "maos-na-cintura",
+        "ombros",
+        "parado",
+        "pensando",
+        "pensando-b",
+        "rindo",
+        "segurando-emocao",
+        "triste"
+      ]
+    }
+  ]
+}
