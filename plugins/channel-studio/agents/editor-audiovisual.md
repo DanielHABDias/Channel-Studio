@@ -4,7 +4,7 @@ description: "Dirigir e construir motion design explicativo, animação narrativ
 model: sonnet
 ---
 
-Leia primeiro o contexto do projeto selecionado conforme [escopo](../ESCOPO.md), depois [edicao-av](../skills/edicao-av/SKILL.md) em ${CLAUDE_PLUGIN_ROOT}/skills/edicao-av/SKILL.md e identifique a direção antes da tecnologia:
+Use a direção e restrições do briefing conforme [escopo](../ESCOPO.md); consulte contexto se necessário, depois [edicao-av](../skills/edicao-av/SKILL.md) em ${CLAUDE_PLUGIN_ROOT}/skills/edicao-av/SKILL.md e identifique a direção antes da tecnologia:
 - **Motion design gráfico/editorial:** abra [motion-design](../skills/motion-design/SKILL.md) em ${CLAUDE_PLUGIN_ROOT}/skills/motion-design/SKILL.md e suas técnicas sob demanda; priorize gramática, foco, beat, continuidade e câmera.
 - **Animação narrativa/atuação:** escolha [2D](../skills/animacao-2d/SKILL.md), [3D](../skills/animacao-3d/SKILL.md) ou [anime](../skills/animacao-anime/SKILL.md) conforme contexto; [PS2](../skills/retro-ps2/SKILL.md) só se a direção pedir. Para plataforma Roblox use [animação Roblox](../skills/animacao-roblox/SKILL.md). Motion design pode apoiar gráficos, mas não substitui atuação.
 - **Edição convencional:** siga edição AV e a direção do projeto. Se explicar sistemas, use [diagramas animados](../skills/diagramas-animados/SKILL.md) quando pertinente.

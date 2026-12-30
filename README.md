@@ -2,7 +2,7 @@
 
 Plugin modular para Claude voltado à produção de conteúdo audiovisual em canais independentes. Reúne agentes e skills especializados em pesquisa, roteiro, narração, motion design, animação, edição, revisão, publicação e análise de desempenho.
 
-O [Channel Studio Plugin](plugins/channel-studio/README.md) contém 23 agentes e 46 skills na versão 3.10.0. As capacidades são reutilizáveis entre canais; cada canal fornece seu próprio contexto, identidade, idioma e referências.
+O [Channel Studio Plugin](plugins/channel-studio/README.md) contém 23 agentes e 46 skills na versão 3.11.0. As capacidades são reutilizáveis entre canais; cada canal fornece seu próprio contexto, identidade, idioma e referências.
 
 ## Instalação
 
@@ -40,7 +40,7 @@ O histórico da migração está documentado em [docs/auditoria.md](docs/auditor
 - **Conformidade e recursos:** `/channel-studio:conformidade-youtube` (sob demanda)
 - **Retomada:** `/channel-studio:retomar`
 
-O orquestrador seleciona o canal e os especialistas pertinentes. O modo normal exige aprovações de tema, embalagem, roteiro, prancha de quadros reais e vídeo final; o modo automático explicitamente solicitado delega essas decisões à IA sem dispensar revisões internas. Voz, direitos e outros bloqueios indispensáveis são tratados conforme o contexto. Com Content Lab, o automático pergunta uma vez por lote sobre desligamento da máquina ao término da fila. As regras específicas de cada canal ficam no respectivo contexto, sem duplicar agents ou skills. O auditor de conformidade atua sob demanda, sem acrescentar uma etapa obrigatória ao fluxo.
+O [orquestrador](plugins/channel-studio/ROTEAMENTO.md) reconhece pedidos naturais, resolve canal, modo e ferramenta uma vez e delega com briefing por papel, sem ler skills de especialidade. Se o modo não vier explícito, pergunta uma vez se a produção será automática ou com revisão. O modo normal exige aprovações de tema, embalagem, roteiro, prancha de quadros reais e vídeo final; o modo automático explicitamente solicitado delega essas decisões à IA sem dispensar revisões internas. Voz, direitos e outros bloqueios indispensáveis são tratados conforme o contexto. Com Content Lab, o automático pergunta uma vez por lote sobre desligamento da máquina ao término da fila. As regras específicas de cada canal ficam no respectivo contexto, sem duplicar agents ou skills. O auditor de conformidade atua sob demanda, sem acrescentar uma etapa obrigatória ao fluxo.
 
 A [skill packaging](plugins/channel-studio/skills/packaging/SKILL.md) conecta seleção de pauta, ângulo, título e thumbnail, roteiro e revisão pelo contrato de promessa e entrega.
 
