@@ -130,6 +130,9 @@ video = (ROOT/"skills/video-longo/SKILL.md").read_text("utf-8")
 assert "PAUSA DO USUÁRIO — aprovar embalagem conjunta" in video
 for gate in ("Normal (padrão)", "Automático", "uma vez por lote", "prancha, só no normal", "aprovação final, só no normal"):
     assert gate in video, gate
+for nome in ("motion-composicao","motion-coreografia","motion-transicoes","motion-tipografia","motion-espacial"):
+    assert f"skills/{nome}/SKILL.md" in editor, nome
+assert "Antes do vídeo inteiro" in (ROOT/"skills/edicao-av/SKILL.md").read_text("utf-8")
 assert "modo do fluxo" in (ROOT/"skills/edicao-av/SKILL.md").read_text("utf-8")
 assert "template e um gerador" in (ROOT/"skills/thumbnails/SKILL.md").read_text("utf-8")
 for name in ("shorts","remotion","hyperframes","three-js","revisao-audiovisual"):
@@ -140,6 +143,7 @@ for role, skill in (("editor-audiovisual","edicao-av"),("revisor-audiovisual","r
     assert "../motion-design/SKILL.md" in (ROOT/"skills"/skill/"SKILL.md").read_text("utf-8")
 for a in agentes:
     fields, _ = cabecalho(a)
+    assert "Leitura obrigatória" in a.read_text("utf-8") and "`Lido:`" in a.read_text("utf-8"), a.name
     assert fields["model"] == ("opus" if a.stem in {"consultor-audiovisual","estrategista-de-temas","editor-audiovisual"} else "sonnet")
     assert re.search(r"skills/[a-z-]+/SKILL.md", a.read_text("utf-8"))
 market = json.loads((ROOT.parents[1]/".claude-plugin/marketplace.json").read_text("utf-8"))
