@@ -11,7 +11,7 @@ Abra o [handoff](HANDOFF.md) ao retomar. Preserve IDs VD_ e SH_ existentes. Post
 
 ## Edição
 
-A direção principal é motion design contínuo: [skill geral](../../skills/motion-design/SKILL.md) para ligar acontecimentos, traço, cor, profundidade e movimento. Motivos HQ discretos (halftone, contornos, sombras, cel shading) integram a ação, sem páginas inteiras ou excesso decorativo. Escolha fontes e cores conforme leitura, narrativa e contraste. Cada plano mostra a prova ou tem função clara. Legendas são opcionais conforme necessidade. Efeitos, trilhas e sincronismo seguem [design de som](../../skills/design-de-som/SKILL.md).
+A direção principal é motion design contínuo: [skill geral](../../skills/motion-design/SKILL.md) para ligar acontecimentos, traço, cor, profundidade e movimento. Motivos HQ discretos (halftone, contornos, sombras, cel shading) integram a ação, sem páginas inteiras ou excesso decorativo. Escolha fontes e cores conforme leitura, narrativa e contraste. Cada plano mostra a prova ou tem função clara. Legendas são opcionais conforme necessidade. Efeitos, trilhas e sincronismo seguem [design de som](../../skills/design-de-som/SKILL.md), com as preferências deste canal prevalecendo.
 
 - **Obra na tela:** o que é citado aparece. Material base: trechos de filmes, trailers, desenhos animados e jogos, personagens em PNG, imagens inteiras e HQs. Trechos entram sem o áudio deles; às vezes ao fundo, não o tempo todo nem em excesso, alternando com o resto em movimento. Não precisa cair na palavra exata, mas o vídeo no mudo tem de ser entendido pelas imagens, sem depender de legenda. Palavras na tela entram só em momentos pontuais.
 - **Sem desenho genérico:** não criar fogo, bicho, ícone ou caixa sem relação com a obra ou com HQ.
@@ -19,7 +19,15 @@ A direção principal é motion design contínuo: [skill geral](../../skills/mot
 - **Caixa de HQ:** retângulo branco ou amarelo com sombra sólida deslocada atrás, em cel shading.
 - **Fundo:** muda ao longo do vídeo, acompanhando o assunto; nunca a mesma cor do começo ao fim.
 - **Recursos de cinema:** em momento importante, fechar com barras pretas em cima e embaixo; zoom no rosto do personagem.
-- **Efeitos sonoros:** poucos e pontuais, para não embolar.
+- **Variedade:** cada passagem usa um mecanismo diferente. Não repita a mesma arte ou PNG, a mesma ação (como entrar em algo e sair) nem o mesmo fundo.
+- **Alternância de fundos:** cor sólida, cenário com o personagem recortado em 2.5D e HQ.
+- **HQ dosada:** cel shading, halftone e letra de HQ entram em momentos escolhidos, nem em todo plano, nem ausentes.
+- **3D:** cenários 3D são bem-vindos. Objeto 3D em destaque é exceção: integrado à cena e com motivo na fala, sem roubar o foco de repente.
+- **Acabamento:** explosões e objetos vêm do material das obras ou têm acabamento alto, realista ou desenhado; nada com cara de animação simples feita por código.
+- **Na tela:** cards, texto digitado e linhas ligando elementos são bem-vindos em momentos pontuais.
+- **Efeitos sonoros:** gravações reais, sem som sintetizado; poucos, pontuais e claramente abaixo da voz (referência aprovada: explosão cerca de 9 dB abaixo da fala).
+- **Música:** obrigatória no vídeo. Trilha cinematográfica instrumental, sem voz, como fundo que não disputa atenção; muda conforme o capítulo (mais tensa nos momentos tensos), com fades. Só faixa livre de direitos ou com licença que permita o uso sem reivindicação, com origem registrada.
+- **Ajuste de estilo:** enquanto a linguagem estiver sendo ajustada, entregue só amostras; pranchas depois da amostra aprovada.
 
 Planeje por âncoras verificáveis e use o [fluxo integrado](../../skills/edicao-av/references/content-lab.md), seguindo o [modo e a prancha do fluxo geral](../../skills/video-longo/SKILL.md). Longo encerra com tela final 15–20 s, salvo orientação contrária; visual livre com espaço para dois vídeos relacionados e o ícone do canal. Short encerra com respiro breve suficiente para leitura da tela final.
 
