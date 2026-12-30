@@ -7,7 +7,7 @@ description: "Construir e renderizar cenas originais."
 
 Aplique o [escopo](../../ESCOPO.md) ao pedido.
 
-Leia o contexto selecionado e separe direção editorial de tecnologia. Antes de escolher renderer, identifique se a entrega é motion design explicativo/gráfico, animação narrativa de atuação ou montagem convencional.
+Use a direção e as restrições do projeto no briefing; consulte o contexto selecionado e suas referências pertinentes quando necessário. Separe direção editorial de tecnologia. Antes de escolher renderer, identifique se a entrega é motion design explicativo/gráfico, animação narrativa de atuação ou montagem convencional.
 - Para motion design, siga a [direção de motion](../motion-design/SKILL.md), com mapa de beats, foco e elos planejados. Abra as técnicas especializadas sob demanda pelo índice dessa skill.
 - Para atuação animada, escolha [2D](../animacao-2d/SKILL.md), [3D](../animacao-3d/SKILL.md) ou [anime](../animacao-anime/SKILL.md) segundo a direção; se a plataforma exigir, [animação Roblox](../animacao-roblox/SKILL.md). Técnicas gráficas são apoio quando justificadas, não substituem interpretação/atuação.
 - Para montagem convencional, faça cortes motivados por ação, olhar, prova ou forma, preserve eixo de tela e use áudio antecipado/prolongado para conectar planos quando pertinente. Preserve a leitura e a liberdade de composição.

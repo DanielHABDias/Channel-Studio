@@ -1,5 +1,5 @@
 # Channel Studio Plugin
-No Claude Code, peça uma entrega específica ou use /channel-studio:setup e /channel-studio:analise-de-referencias. Consulte o [escopo](ESCOPO.md).
+No Claude Code, peça uma entrega específica ou use /channel-studio:setup e /channel-studio:analise-de-referencias. Para coordenação, abra o [índice de roteamento](ROTEAMENTO.md); para especialistas, aplique o [escopo](ESCOPO.md).
 
 ## Adicionar um canal
 Crie canais/<id>/<id>_contexto.md com um identificador curto em minúsculas. Registre público, idioma, voz se houver, direção visual, formatos e limites de publicação. Acrescente identidade e referências apenas quando úteis. Indique o ID ao chamar uma skill. Não é necessário alterar o plugin ou cadastrar agentes.

@@ -6,7 +6,7 @@ argument-hint: "[canal, tema ou objetivo, modo opcional]"
 
 # Da hipótese de clique à entrega
 
-Aplique o [escopo](../../ESCOPO.md) ao pedido recebido em $ARGUMENTS. Use o [índice de especialistas](../../README.md) sob demanda e a ficha de [packaging](../packaging/SKILL.md) da pauta ao final. Cada especialista executa sua etapa e acrescenta só o delta.
+Aplique o [escopo](../../ESCOPO.md) ao pedido recebido em $ARGUMENTS; coordenador usa [roteamento](../../ROTEAMENTO.md) e este fluxo. Links técnicos são para o especialista, que registra só o delta na ficha de [packaging](../packaging/SKILL.md).
 
 ## Modo de produção (vale também para Shorts e lotes)
 - **Normal (padrão):** cada PAUSA CRIATIVA exige confirmação da versão pelo usuário. Pule decisões já resolvidas. Não trate silêncio como aprovação.
@@ -28,7 +28,7 @@ Aplique o [escopo](../../ESCOPO.md) ao pedido recebido em $ARGUMENTS. Use o [ín
 8. **PAUSA CRIATIVA — aprovação final, só no normal.** Apresente vídeo revisado, versão, embalagem e metadados. Gestor-de-publicacao reúne a [entrega](../publicacao-multiplataforma/SKILL.md) após decisão humana no normal ou revisão interna concluída no automático.
 
 ## Retomada e exceções
-Em lote, coordene todos os projetos, registre modo, etapa, versão, decisão, jobId e evidência de cada item. Envie projetos prontos em ordem; fila serial segue sem IA aguardando. Se pesquisa mudar promessa ou correção alterar roteiro, reabra apenas decisões atingidas. Se mudar a composição, invalide a prancha e a aprovação correspondente. Para bloqueio tente recuperação autorizada; nunca avance com revisão bloqueada.
+Em lote, agrupe papéis conforme escopo; registre por item modo, etapa, versão, decisão, jobId e evidência de cada item. Envie projetos prontos em ordem; fila serial segue sem IA aguardando. Se pesquisa mudar promessa ou correção alterar roteiro, reabra apenas decisões atingidas. Se mudar a composição, invalide a prancha e a aprovação correspondente. Tente recuperação autorizada; não avance com revisão bloqueada.
 
 O [seletor](scripts/etapa.mjs) usa evidências atuais: true só com prova; modo automático registrado como `modo:automatico` com `temaDefinido`, `embalagemRevisada` (não falsas aprovações). Use IDs/fingerprint de composição/prancha, estado/nextAction reais do job, plano compatível e disponibilidade do motor. Marque áudio/render só após verificar arquivos. O seletor não concede permissões.
 

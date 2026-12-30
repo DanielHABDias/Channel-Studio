@@ -4,6 +4,8 @@ import hashlib
 import json
 import re
 import sys
+import tempfile
+from importlib.util import spec_from_file_location, module_from_spec
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1] / "plugins/channel-studio"
@@ -151,7 +153,17 @@ guide = integration.read_text("utf-8")
 for key in ("contentlab:operar", "contentlab_status", "contentlab_tools", "pipeline_start", "job_status", "queue_shutdown", "motion_preview", "motion_preview_get", "motion_preview_approve", "visualFingerprint", "âncoras", "blocos", "fila global"):
     assert key in guide, key
 scope = (ROOT/"ESCOPO.md").read_text("utf-8")
-assert "pergunte uma vez" in scope and "Pule a pergunta" in scope
+route = (ROOT/"ROTEAMENTO.md").read_text("utf-8")
+assert "pergunte uma vez" in route and "Pule a pergunta" in route
+assert "Você quer produção automática ou com revisão?" in route
+assert "nunca presuma automático" in route
+assert "Agrupe somente lacunas indispensáveis" in route
+assert "não abra skills nem referências técnicas" in route
+assert "não repita resolução" in scope and "Um escritor por projeto" in scope
+assert "revisores independentes" in scope and "mesma thread nas correções" in scope
+for a in agentes:
+    assert a.stem in route, a.stem
+    assert "skills:" not in cabecalho(a)[0], a.stem
 assert "Projetos 2.0" in scope and "agente especialista" in scope
 for name in ("edicao-av", "video-longo", "narracao", "setup", "shorts", "retomar"):
     assert "content-lab.md" in (ROOT/"skills"/name/"SKILL.md").read_text("utf-8"), name
@@ -188,6 +200,36 @@ for file in [*ROOT.rglob("*"), *Path(__file__).parent.glob("*.py"), *(ROOT.paren
     data = file.read_text("utf-8")
     for canal in canais:
         assert not re.search(r"canais/"+re.escape(canal.name)+r"/",data,re.I), file
+
+# Contrato de entrada: interpretação semântica pelo coordenador, lacunas determinísticas.
+spec = spec_from_file_location("canais", ROOT/"scripts/canais.py")
+canais_mod = module_from_spec(spec)
+spec.loader.exec_module(canais_mod)
+with tempfile.TemporaryDirectory() as tmp:
+    raiz = Path(tmp)
+    for nome in ("a", "b"):
+        pacote = raiz/"canais"/nome
+        pacote.mkdir(parents=True)
+        (pacote/(nome+"_contexto.md")).write_text("teste "+nome, encoding="utf-8")
+    # "quero um vídeo" com projeto ativo: só modo, sem ler os outros pacotes.
+    escolhido = canais_mod.selecionar(raiz, ativo="a")
+    assert escolhido["id"] == "a" and escolhido["caminho"] == "canais/a/a_contexto.md"
+    assert len(escolhido["revisao"]) == 64
+    assert canais_mod.lacunas_entrada(escolhido["acao"], video_completo=True, precisa_ferramenta=True, ferramenta="lab") == ["modo"]
+    # Sem canal: perguntar canal + modo conjuntamente, adiar ferramenta do contexto.
+    aberto = canais_mod.selecionar(raiz)
+    assert aberto == {"acao":"selecionar","opcoes":["a","b"]}
+    assert canais_mod.lacunas_entrada(aberto["acao"], video_completo=True, precisa_ferramenta=True) == ["canal","modo"]
+    assert canais_mod.lacunas_entrada(aberto["acao"], video_completo=True, modo="automatico") == ["canal"]
+    # Modo explícito e contexto/ferramenta selecionados: nenhum gate repetido.
+    assert canais_mod.lacunas_entrada("continuar", video_completo=True, modo="automatico", precisa_ferramenta=True, ferramenta="lab") == []
+    assert canais_mod.lacunas_entrada("continuar", video_completo=True, modo="normal", precisa_ferramenta=True, ferramenta="lab") == []
+    assert canais_mod.lacunas_entrada("continuar", video_completo=True, modo="normal", precisa_ferramenta=True) == ["ferramenta"]
+    assert canais_mod.lacunas_entrada("continuar", formato_ambiguo=True, video_completo=True) == ["formato","modo"]
+    assert canais_mod.lacunas_entrada("continuar", video_completo=False) == []
+    # Pedido explícito substitui projeto anterior; revisão identifica mudança de contexto.
+    outro = canais_mod.selecionar(raiz, pedido="b", ativo="a")
+    assert outro["id"] == "b" and outro["revisao"] != escolhido["revisao"]
 
 if erros:
     print("\n".join(erros))
