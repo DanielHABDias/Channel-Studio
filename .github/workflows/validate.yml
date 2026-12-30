@@ -19,7 +19,7 @@ jobs:
       - run: node --test scripts/motion.test.mjs scripts/layout.test.mjs scripts/etapa.test.mjs scripts/roblox-animation.test.mjs
       - run: python scripts/test_contexto.py
       - run: python -m pip install 'Pillow==11.3.0'
-      - run: find plugins/channel-studio/canais -name 'test_thumbnail.py' -exec python {} +
+      - run: find plugins/channel-studio/canais -name 'test_thumbnail.py' -exec python {} \;
       - run: find plugins/channel-studio/canais -name 'test_pose_pack.py' -exec python {} +
       - run: python scripts/test_gates.py
       - run: find plugins/channel-studio/canais -name '*.test.mjs' -exec node --test {} +
