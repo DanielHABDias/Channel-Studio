@@ -1,21 +1,31 @@
 ---
 name: motion-design
-description: "Projetar movimento editorial."
+description: "Dirigir motion graphics explicativo/editorial com continuidade entre beats, composição, ritmo e movimento autoral. Abre as técnicas específicas conforme o plano."
 ---
 
-# Projetar movimento editorial
+# Direção de motion design
 
-Aplique o [escopo](../../ESCOPO.md) ao pedido.
+Leia o [escopo](../../ESCOPO.md) e o contexto do projeto antes de decidir sua linguagem visual. Motion design explica, demonstra e articula ideias por transformação gráfica. Não é sinônimo de atuação animada de personagens nem de motor de render. A identidade do canal governa o resultado, sem paleta, preset, duração, fonte ou renderer obrigatório.
 
-Associe cada verbo a uma mudança visual. Em JS/TS calcule u = Math.max(0,Math.min(1,(frame-inicio)/duracao)) com duração positiva e use u*u*(3-2*u) para suavizar entrada e saída. Escalone planos, mantenha leitura estável e corte no acento. Revise primeiro, meio e último frame e a transição em movimento.
+## Do argumento ao movimento
+1. **Conceito visual:** defina a proposição e o que a imagem fará entender. Escolha uma lógica visual que possa evoluir: mudança de estado, percurso espacial, transformação material, causa, escala ou sistema que se revela. Prefira ativos concretos do tema, quando adequados e autorizados, a cartões genéricos. Não substitua prova por decoração.
+2. **Gramática:** derive paleta/contraste, tipografia, superfícies, luz, profundidade e intensidade do projeto. Dê hierarquia à figura principal, apoios e fundo. Referências servem para aprender mecanismo e ritmo, não para reproduzir um estilo inteiro ou material protegido.
+3. **Mapa de beats:** para cada mudança semântica registre intervalo ou âncoras de fala, informação, estado inicial, ação, foco, estado final e ligação da saída à chegada. Não transforme cada frase numa tela. Consulte [planejamento e aceite](references/plano-e-criterios.md) para o mapa e o teste de toda a sequência. Encadeie ações e reserve repouso suficiente para leitura. Varie as durações pela narrativa, sem grade uniforme de cenas.
+4. **Continuidade:** trate os beats como regiões/estados de um universo gráfico que evolui, mesmo quando implementados em arquivos separados. Construa cada emenda com motivação: elemento persiste ou se transforma; câmera segue uma âncora, aproxima-se e revela o próximo espaço; geometria abre o próximo plano; gesto causa mudança; evidência muda de contexto. O espectador pode atravessar mundos muito distintos sem perceber o corte quando a projeção e a velocidade se encadeiam. Evite slides que se substituem por fades, zooms cosméticos ou efeitos repetidos. Na direção contínua não use cortes aparentes, passagem lateral genérica ou whoosh para separar telas; a troca pode ser um corte técnico invisível por correspondência/oclusão. Corte direto visível só se a direção do projeto determinar outra linguagem.
+5. **Tempo:** mova primeiro o que comunica. Sobreponha chegada e saída quando a leitura permitir; sincronize a confirmação da ação com a fala. Música e SFX reforçam o acento, não exigem corte por pulso. Acelere quando o conceito está claro, desacelere para evidência difícil. As cenas precisam evoluir enquanto a narração avança; não substitua ação por wobble, flutuação ou brilho repetitivo para preencher tempo. Alterne revelações graduais de informação, câmera com destino, comportamento demonstrável e ações que modificam o plano. Repouso tem função de leitura, preparo ou confirmação.
+6. **Produção:** construa mundo e objetos com IDs estáveis e parâmetros. Use tempo absoluto para composição reprodutível. Valide a passagem mais difícil antes de multiplicar técnicas e refaça as que parecem slides. Use [edição AV](../edicao-av/SKILL.md) para composição, fila e entrega, [design de som](../design-de-som/SKILL.md) para mix e [revisão audiovisual](../revisao-audiovisual/SKILL.md) para aprovação técnica.
 
-Use desenho progressivo quando o traço explica origem ou percurso. No SVG, meça getTotalLength(), aplique [revelação](scripts/motion.mjs) ao stroke e faça o preenchimento entrar após o contorno. Para morphing alinhe sentido, ponto inicial e número de vértices, reamostre antes de interpolar. Para topologias incompatíveis use máscara. Preserve a âncora durante a transformação. Teste tempos fora de ordem, texto e contraste.
+## Repertório técnico sob demanda
+| Necessidade | Abra |
+| --- | --- |
+| Entradas, saídas, sobreposição, easing, ritmo, física gráfica, acentos sonoros | [motion-coreografia](../motion-coreografia/SKILL.md) |
+| Objeto-âncora, morph, match cut, câmera atravessando, máscara e continuidade espacial | [motion-transicoes](../motion-transicoes/SKILL.md) |
+| Tipografia cinética, revelação de palavras, números, trilhas de texto | [motion-tipografia](../motion-tipografia/SKILL.md) |
+| Leitura, cor, luz focal, enquadramento, câmera 2D/2.5D/3D | [motion-composicao](../motion-composicao/SKILL.md) |
+| Traços, preenchimento, desenho técnico, plantas, visão explodida, desmontagem e construção | [motion-espacial](../motion-espacial/SKILL.md) |
+| Relação, estado, fluxo de software ou dados verificáveis | [diagramas-animados](../diagramas-animados/SKILL.md) |
 
-Para manter continuidade, escolha um elemento comum entre os dois estados e use sua forma, posição ou cor para ligar os planos. Amplie a superfície até cobrir o quadro e revele o destino sem salto de luminância. Sincronize a mudança ao novo conceito e dê tempo de leitura. Prefira corte direto ou imobilidade quando a transformação distrair.
+Combine as técnicas pertinentes, carregando-as sob demanda. Se a direção for narrativa de personagem, escolha 2D, 3D ou anime conforme contexto. Remotion, HyperFrames, Three.js ou outro recurso são decisões de implementação; não mude o Content Lab nem restrinja o código autoral.
 
-## Construção de cenas vivas
-- Planeje por beat: informação nova, elemento de foco e estado inicial/final. Crie a composição pela hierarquia, silhueta, contraste de cor e tamanho, espaço negativo e direção do olhar; não transforme roteiro em slides.
-- Quando o conceito nasce de uma forma, desenhe o contorno, revele preenchimento e dê vida por movimento, escala ou transformação coerente. Traços simultâneos comunicam conjunto; progressivos mostram percurso; escalone somente se a ordem acrescentar informação. Use [revealGroup](scripts/motion.mjs) para iniciar traços juntos ou em sequência.
-- Distribua primeiro plano, foco e fundo em profundidades distintas. Use sombra e parallax proporcionais; câmera acompanha o ponto de interesse com deslocamento suave, não zoom constante. [cameraPoint](scripts/motion.mjs) converte coordenadas do mundo em tela com influência da profundidade.
-- Conecte estados por forma, trajetória ou cor compartilhada; preserve escala, posição e velocidade no encontro. Use match cut, transformação, máscara, aproximação ou abertura conforme a relação narrativa. Cores salientam mudanças de significado, não apenas ornamentam. Sincronize acentos com o áudio real e dê tempo de leitura.
-- Separe layout de timing. Mantenha movimento determinístico por quadro, confira começo/meio/fim e continuidade quando acessar tempos fora de ordem. Os helpers são opcionais; crie código próprio quando o conceito pedir.
+## Aceite
+Inspecione primeiro/meio/fim e cada fronteira, além do movimento em velocidade real. O espectador deve saber para onde olhar, entender o que mudou, ver a prova no tempo certo e perceber que a chegada decorre da saída na direção contínua. Nenhuma fronteira da direção contínua pode parecer troca de slide, mesmo se o trecho tiver bom efeito decorativo. Revise busca de tempos fora de ordem e leitura no aspecto de entrega. Aprovação de frames isolados ou render sem erro não comprova qualidade criativa.

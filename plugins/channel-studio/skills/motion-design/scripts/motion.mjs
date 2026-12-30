@@ -30,3 +30,32 @@ export function cameraPoint(point,camera,depth=1) {
   const zoom=1+(camera.zoom-1)*depth
   return {x:(point.x-camera.x*depth)*zoom,y:(point.y-camera.y*depth)*zoom}
 }
+
+// Projeção q = C + zoom*(U-F); inverte para uma câmera cujo assunto U
+// permanece na posição q mesmo que o zoom mude. Unidade: a do plano.
+export function cameraForAnchor(anchor, screen, center, zoom) {
+  if (![anchor.x,anchor.y,screen.x,screen.y,center.x,center.y,zoom].every(Number.isFinite) || zoom<=0) throw RangeError('camera')
+  return { x:anchor.x-(screen.x-center.x)/zoom, y:anchor.y-(screen.y-center.y)/zoom, zoom }
+}
+
+// Curva analítica dividida na projeção. Distâncias assinadas e durações
+// diferentes são possíveis, mas a razão d/duração deve casar no corte.
+export function carriedCurve(t,{seam,travelOut,travelIn,durationOut,durationIn,order=3}) {
+  if (![t,seam,travelOut,travelIn,durationOut,durationIn,order].every(Number.isFinite) || durationOut<=0 || durationIn<=0 || order<=1) throw RangeError('seam')
+  if (t===seam) return 0
+  if (t<seam) {
+    const u=Math.max(0,Math.min(1,(t-(seam-durationOut))/durationOut))
+    return travelOut*(u**order-1)
+  }
+  const u=Math.max(0,Math.min(1,(t-seam)/durationIn))
+  return travelIn*(1-(1-u)**order)
+}
+
+// Verificador de telemetria (não classifica estética sozinho).
+// Instantes ordenados e posição de tela; escala aparente em log para Z.
+export function seamVelocity(before,at,after) {
+  const frames=[before,at,after]
+  if (!frames.every(f=>f && [f.t,f.x,f.y,f.scale].every(Number.isFinite) && f.scale>0) || !(before.t<at.t && at.t<after.t)) throw RangeError('samples')
+  const v=(a,b)=>({x:(b.x-a.x)/(b.t-a.t), y:(b.y-a.y)/(b.t-a.t), z:(Math.log(b.scale)-Math.log(a.scale))/(b.t-a.t)})
+  return {exit:v(before,at),enter:v(at,after)}
+}

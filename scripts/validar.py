@@ -96,6 +96,15 @@ for ref in ("processo", "incidentes", "seguranca"):
 editor = (ROOT/"agents/editor-audiovisual.md").read_text("utf-8")
 for name in ("remotion","hyperframes","three-js","retro-ps2","motion-design","animacao-anime"):
     assert f"skills/{name}/SKILL.md" in editor
+motion = ROOT/"skills/motion-design/SKILL.md"
+modules = ("motion-coreografia","motion-transicoes","motion-tipografia","motion-composicao","motion-espacial")
+for nome in modules:
+    assert nome in nomes
+    assert f"../{nome}/SKILL.md" in motion.read_text("utf-8")
+    assert (ROOT/"skills"/nome/"references/receitas.md").is_file()
+    assert f"../{nome}/SKILL.md" in (ROOT/"skills/revisao-audiovisual/SKILL.md").read_text("utf-8")
+assert "Motion design gráfico/editorial" in editor and "Animação narrativa/atuação" in editor
+assert "A tecnologia é escolha separada" in editor
 for name in ("shorts","remotion","hyperframes","three-js","revisao-audiovisual"):
     assert "../edicao-av/SKILL.md" in (ROOT/"skills"/name/"SKILL.md").read_text("utf-8")
 for role, skill in (("editor-audiovisual","edicao-av"),("revisor-audiovisual","revisao-audiovisual")):

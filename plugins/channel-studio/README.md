@@ -30,7 +30,7 @@ A ferramenta de produção é definida pelo contexto do canal ou pelo pedido, um
 - [especialista-em-midia](agents/especialista-em-midia.md) → [pesquisa-de-midia](skills/pesquisa-de-midia/SKILL.md)
 - [diretor-de-narracao](agents/diretor-de-narracao.md) → [narracao](skills/narracao/SKILL.md)
 - [designer-de-audio-e-musica](agents/designer-de-audio-e-musica.md) → [design-de-som](skills/design-de-som/SKILL.md)
-- [editor-audiovisual](agents/editor-audiovisual.md) → [edicao-av](skills/edicao-av/SKILL.md), [animação anime](skills/animacao-anime/SKILL.md) ou [PS2](skills/retro-ps2/SKILL.md) sob demanda
+- [editor-audiovisual](agents/editor-audiovisual.md) → [edicao-av](skills/edicao-av/SKILL.md), [motion design](skills/motion-design/SKILL.md), [animação anime](skills/animacao-anime/SKILL.md) ou [PS2](skills/retro-ps2/SKILL.md) sob demanda
 - [especialista-em-shorts](agents/especialista-em-shorts.md) → [shorts](skills/shorts/SKILL.md)
 - [especialista-em-posts](agents/especialista-em-posts.md) → [posts](skills/posts/SKILL.md)
 - [revisor-audiovisual](agents/revisor-audiovisual.md) → [revisao-audiovisual](skills/revisao-audiovisual/SKILL.md)
@@ -40,6 +40,9 @@ A ferramenta de produção é definida pelo contexto do canal ou pelo pedido, um
 - [consultor-audiovisual](agents/consultor-audiovisual.md) → [consultoria-audiovisual](skills/consultoria-audiovisual/SKILL.md)
 - [analista-de-referencias](agents/analista-de-referencias.md) → [analise-de-referencias](skills/analise-de-referencias/SKILL.md)
 - [auditor-de-conformidade](agents/auditor-de-conformidade.md) → [conformidade-youtube](skills/conformidade-youtube/SKILL.md) (sob demanda)
+
+## Direção de motion design
+Para motion gráfico/editorial, [motion-design](skills/motion-design/SKILL.md) é a porta de entrada. Selecione só o necessário dentre [coreografia](skills/motion-coreografia/SKILL.md), [transições](skills/motion-transicoes/SKILL.md), [tipografia cinética](skills/motion-tipografia/SKILL.md), [composição e câmera](skills/motion-composicao/SKILL.md), [construção espacial](skills/motion-espacial/SKILL.md) ou [diagramas animados](skills/diagramas-animados/SKILL.md). Contexto decide a gramática; renderer é decisão independente. Para animação narrativa, o editor escolhe 2D, 3D ou anime segundo o projeto.
 
 ## Auditoria opcional
 Use `/channel-studio:conformidade-youtube <id> prevenção` ou `/channel-studio:conformidade-youtube <id> recurso YPP` com aviso sem dados pessoais. Para preservar evidências basta o [manifesto opcional](skills/conformidade-youtube/references/processo.md). Nenhuma etapa adicional na produção.
