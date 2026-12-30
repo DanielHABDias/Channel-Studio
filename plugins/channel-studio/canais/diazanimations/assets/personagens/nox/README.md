@@ -1,10 +1,13 @@
-# Nox — arquivo de referências visuais
+# Nox — contrato de modelo 3D reutilizável
 
-| Estilo histórico | Traje especial | Roupa casual |
-|---|---|---|
-| Anime | [PNG](anime/traje-especial.png) | [PNG](anime/roupa-casual.png) |
-| PS2/2.5D poligonal | [PNG](ps2/traje-especial.png) | [PNG](ps2/roupa-casual.png) |
+**Estado:** ainda sem imagem, ficha visual ou modelo 3D aprovado para a nova estética Roblox-like. As referências antigas de anime/PS2 foram retiradas do pacote; o [manifesto de ativos](../../manifest.json) não registra arquivo inexistente. Não gerar ou adotar substituto como aprovado sem revisão real.
 
-As quatro fichas originais de 1536×1024 incluem corpo inteiro e close-up. São registros históricos, preservados integralmente, não o estilo vigente, um rig, nem materiais prontos de produção. O [manifesto](../../manifest.json) mantém origem e integridade. Não sobrescreva nem recorte os originais de forma destrutiva.
+## O que preparar após a definição visual
+1. Ficha de mesma identidade em corpo inteiro **frente, costas e lateral**, com vistas adicionais quando necessárias. Fixar dimensões, silhueta, proporções, materiais e cores para que as vistas descrevam o mesmo personagem. Incluir close-up de rosto humano (capuz abaixado) e aparência canônica de capuz vestido, com olhos luminosos sobre rosto sombrio. Aprovação da ficha visual é distinta da aprovação do rig.
+2. Criar **um modelo 3D original reutilizável**, em escala e coordenadas consistentes; geometria e materiais reutilizados entre cenas, rig com pivôs anatômicos, articulações, apoio de pés, mãos/props e orientação do olhar. Usar [ficha canônica](../../../identidade/README.md) e [receita de rig](../../../../../skills/animacao-roblox/references/rig-e-cena.md). Não construir personagem diferente para cada episódio.
+3. Variantes do mesmo modelo: estados capuz abaixado/vestido e controles de expressão, olhos, sobrancelha, boca (quando visível), orientação do olhar e pescoço. Capuz e face não podem se atravessar; o estado sombrio conserva identidade e legibilidade dos olhos. Expressões e poses alteráveis por código/rig, não somente PNG achatado. Detalhes de roupa e rig seguem a versão visual aprovada; não presumir figurino ainda por definir.
+4. Definir pontos de ancoragem separados para energia de cada mão, pés, olhos e efeitos amarelos, além de apoio/pega, de modo que o editor consiga variar ação e intensidade sem alterar modelo nem alugar outro personagem. Os poderes continuam opcionais por história; respeitar a ficha canônica.
+5. Provar pose neutra e ação/reação com contatos e rosto legível, variantes de capuz e expressões em movimento; vídeo real, busca determinística do mesmo quadro, sombras e consistência de escala. Revisar antes de multiplicar cenas. Não basta folha de vistas ou rig que compila.
 
-Para a nova linguagem 3D, leia [identidade vigente](../../../identidade/README.md) e [animação Roblox-like](../../../../../skills/animacao-roblox/SKILL.md). Preserve os atributos canônicos pertinentes e prepare uma nova ficha/rig original conforme a direção aprovada, com vistas, pivôs, escala, contatos e expressões. Guarde derivados por projeto/cena. Não declare um novo visual como aprovado sem evidência. A referência antiga não decide proporções, textura ou roupa de um novo modelo automaticamente.
+## Registro após aprovação
+Manifestar por ID e versão os arquivos efetivamente recebidos/aprovados, origem, direitos de uso, caminho, formato e SHA/tamanho conforme padrão do pacote. Separar referência visual de fonte, rig e derivados por projeto/cena. Preservar a versão-base; alterar a pose/expressão sem substituir o modelo canônico. Nenhum caminho hipotético de modelo deve ser anunciado como arquivo existente. A organização do renderer é definida pela produção; Roblox Studio não é requisito.
