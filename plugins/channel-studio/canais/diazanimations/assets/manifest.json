@@ -176,6 +176,25 @@
       "rights": "creator-authorized-for-diazanimations-brand-archive",
       "status": "APPROVED",
       "notes": "Foto de perfil quadrada aprovada; arquivo original, sem conversão, recorte ou reexportação. Acervo de identidade, sem publicação automática."
+    },
+    {
+      "id": "brand.youtube.banner",
+      "name": "diazanimations-banner.jpg",
+      "kind": "channel-banner-image",
+      "path": "assets/brand/youtube/diazanimations-banner.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 988502,
+      "dimensions": {
+        "width": 2560,
+        "height": 1440
+      },
+      "alpha_supported": false,
+      "sha256": "07cdbfb464c3382ecf71ea0a0525ea02de2995516266c567ed51b4e81029d393",
+      "git_blob_sha1": "0ed75702d903095570cd1bb05247b6f14acbf8f6",
+      "source": "Arte original final de meio-termo gerada para Daniel Dias e explicitamente aprovada em 30/12/2026 para identidade do DiazAnimations (Diaz Animation); arquivo íntegro.",
+      "rights": "creator-authorized-for-diazanimations-brand-archive",
+      "status": "APPROVED",
+      "notes": "Banner horizontal aprovado; arquivo JPEG original, sem conversão, recorte ou reexportação. Acervo de identidade, sem publicação automática."
     }
   ]
 }
