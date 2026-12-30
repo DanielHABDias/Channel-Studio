@@ -11,7 +11,12 @@ Abra o [handoff](HANDOFF.md) ao retomar. Preserve IDs VD_ e SH_ existentes. Post
 
 ## Edição
 
-A direção principal é motion design contínuo: [skill geral](../../skills/motion-design/SKILL.md) para ligar acontecimentos, traço, cor, profundidade e movimento. Motivos HQ discretos (halftone, contornos, caixas, sombras, cel shading) integram a ação, sem páginas inteiras ou excesso decorativo. Escolha fontes e cores conforme leitura, narrativa e contraste. Cada plano mostra a prova ou tem função clara. Legendas são opcionais conforme necessidade. Efeitos, trilhas e sincronismo seguem [design de som](../../skills/design-de-som/SKILL.md).
+A direção principal é motion design contínuo: [skill geral](../../skills/motion-design/SKILL.md) para ligar acontecimentos, traço, cor, profundidade e movimento. Motivos HQ discretos (halftone, contornos, sombras, cel shading) integram a ação, sem páginas inteiras ou excesso decorativo. Escolha fontes e cores conforme leitura, narrativa e contraste. Cada plano mostra a prova ou tem função clara. Legendas são opcionais conforme necessidade. Efeitos, trilhas e sincronismo seguem [design de som](../../skills/design-de-som/SKILL.md).
+
+- **Obra na tela:** o que é citado aparece. Filme ou série: o clipe roda sem o áudio dele, inclusive ao fundo; HQ: a própria HQ; personagem: o personagem. Não precisa cair na palavra exata, mas o vídeo no mudo tem de ser entendido pelas imagens, sem depender de legenda. Palavras na tela entram só em momentos pontuais.
+- **Sem desenho genérico:** não criar fogo, bicho, ícone ou caixa sem relação com a obra ou com HQ.
+- **Caixa de HQ:** retângulo branco ou amarelo com sombra sólida deslocada atrás, em cel shading.
+- **Fundo:** muda ao longo do vídeo, acompanhando o assunto; nunca a mesma cor do começo ao fim.
 
 Planeje por âncoras verificáveis e use o [fluxo integrado](../../skills/edicao-av/references/content-lab.md), seguindo o [modo e a prancha do fluxo geral](../../skills/video-longo/SKILL.md). Longo encerra com tela final 15–20 s, salvo orientação contrária; visual livre com espaço para dois vídeos relacionados e o ícone do canal. Short encerra com respiro breve suficiente para leitura da tela final.
 
