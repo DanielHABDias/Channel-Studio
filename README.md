@@ -2,7 +2,7 @@
 
 Plugin modular para Claude voltado à produção de conteúdo audiovisual em canais independentes. Reúne agentes e skills especializados em pesquisa, roteiro, narração, motion design, animação, edição, revisão, publicação e análise de desempenho.
 
-O [Channel Studio Plugin](plugins/channel-studio/README.md) contém 23 agentes e 44 skills na versão 3.14.1. As capacidades são reutilizáveis entre canais; cada canal fornece seu próprio contexto, identidade, idioma e referências.
+O [Channel Studio Plugin](plugins/channel-studio/README.md) contém 23 agentes e 44 skills na versão 3.15.0. As capacidades são reutilizáveis entre canais; cada canal fornece seu próprio contexto, identidade, idioma e referências.
 
 ## Instalação
 
@@ -57,3 +57,5 @@ Para comparar fluxos, use o mesmo prompt, vídeo, ativos, modelo, cache, fps e r
 Preserve licenças e créditos. Consulte o [levantamento de fontes de motion](docs/motion-design-fontes.md), o [levantamento de fontes editoriais](docs/packaging-fontes.md) e a [auditoria de dependências e migração](docs/auditoria.md) antes de incorporar novos recursos externos.
 
 Para manutenção, a [pesquisa editorial e de animação 3D](docs/fontes-roteiro-narracao.md) documenta fontes conferidas, licenças e técnicas adaptadas para histórias e ensino. Não é leitura necessária para iniciar cada produção.
+
+Na direção Roblox-like, a [pesquisa de animação audiovisual](docs/fontes-animacao-roblox.md) registra fontes, licenças, exemplos e critérios de anatomia/atuação incorporados. É referência de manutenção; não carregue a pesquisa completa para cada vídeo.
