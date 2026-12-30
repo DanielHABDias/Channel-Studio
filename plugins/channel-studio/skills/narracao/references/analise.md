@@ -1,0 +1,7 @@
+# Direção de narração editorial, análise e informação
+O público ouve alguém que conduz um raciocínio: mantenha a voz própria do canal e as nuances do texto aprovado, sem converter opinião ou hipótese em prova. O tom pode ser curioso, provocativo ou bem-humorado quando o tema pede, mas não force suspense, interpretação dramática de personagem ou controvérsia.
+
+- Faça cada pergunta se distinguir da resposta; enfatize o contraste, nome, fato ou evidência decisiva, não palavras aleatórias. Pausa curta depois de uma conclusão importante; retome o raciocínio com naturalidade antes do próximo argumento. Em lista, diferencie itens pelo valor de cada um, não por ritmo idêntico ou contagem cantada.
+- Pronuncie nomes, obras e termos de maneira consistente; marque em guia de fala separado o que exige checagem. Preserve honestas ressalvas e o peso correspondente (hipótese, interpretação, fonte, certeza). Não trate leitura de uma fala de personagem como autorização para imitar a voz original.
+- Sincronize a locução com a obra, gráfico ou evidência realmente mostrada no tempo pertinente; toda palavra destacada, ação e efeito sonoro depende da âncora real, não de estimativa. Se elemento visual não confirma a alegação, devolva divergência ao roteirista/editor.
+- Em trecho de abertura, transição e prova, ouça a voz em velocidade natural e confirme cadência humana, clareza, silêncio e energia. Não use aceleração artificial para caber em duração estimada. Entregue mapa de falas, pronúncia, intenção, áudio autorizado e evidências conforme a skill principal.

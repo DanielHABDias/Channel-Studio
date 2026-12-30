@@ -27,7 +27,7 @@ Obrigatórias em todo motion design, por inteiro e com suas receitas: composiç�
 | Traços, preenchimento, desenho técnico, plantas, visão explodida, desmontagem e construção | [motion-espacial](../motion-espacial/SKILL.md) |
 | Relação, estado, fluxo de software ou dados verificáveis | [diagramas-animados](../diagramas-animados/SKILL.md) |
 
-Combine as técnicas conforme o plano. Se a direção for narrativa de personagem, escolha 2D, 3D ou anime conforme contexto. Remotion, HyperFrames, Three.js ou outro recurso são decisões de implementação; não mude o Content Lab nem restrinja o código autoral.
+Combine as técnicas conforme o plano. Se a direção for narrativa de personagem, escolha 2D ou 3D conforme contexto; para estética Roblox-like siga a técnica de animação pertinente. Remotion, HyperFrames, Three.js ou outro recurso são decisões de implementação; não mude o Content Lab nem restrinja o código autoral.
 
 ## Aceite
 Inspecione primeiro/meio/fim e cada fronteira, além do movimento em velocidade real. O espectador deve saber para onde olhar, entender o que mudou, ver a prova no tempo certo e perceber que a chegada decorre da saída na direção contínua. Nenhuma fronteira da direção contínua pode parecer troca de slide, mesmo se o trecho tiver bom efeito decorativo. Revise busca de tempos fora de ordem e leitura no aspecto de entrega. Aprovação de frames isolados ou render sem erro não comprova qualidade criativa.

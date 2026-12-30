@@ -34,7 +34,7 @@ A ferramenta de produção é definida pelo contexto do canal ou pelo pedido, um
 - [especialista-em-midia](agents/especialista-em-midia.md) → [pesquisa-de-midia](skills/pesquisa-de-midia/SKILL.md)
 - [diretor-de-narracao](agents/diretor-de-narracao.md) → [narracao](skills/narracao/SKILL.md)
 - [designer-de-audio-e-musica](agents/designer-de-audio-e-musica.md) → [design-de-som](skills/design-de-som/SKILL.md)
-- [editor-audiovisual](agents/editor-audiovisual.md) → [edicao-av](skills/edicao-av/SKILL.md), [motion design](skills/motion-design/SKILL.md), [animação anime](skills/animacao-anime/SKILL.md) ou [PS2](skills/retro-ps2/SKILL.md), com leitura obrigatória conforme o tipo de edição
+- [editor-audiovisual](agents/editor-audiovisual.md) → [edicao-av](skills/edicao-av/SKILL.md), [motion design](skills/motion-design/SKILL.md), [animação 2D](skills/animacao-2d/SKILL.md), [3D](skills/animacao-3d/SKILL.md) e [Roblox-like](skills/animacao-roblox/SKILL.md), com leitura obrigatória conforme o tipo de edição
 - [especialista-em-shorts](agents/especialista-em-shorts.md) → [shorts](skills/shorts/SKILL.md)
 - [especialista-em-posts](agents/especialista-em-posts.md) → [posts](skills/posts/SKILL.md)
 - [revisor-audiovisual](agents/revisor-audiovisual.md) → [revisao-audiovisual](skills/revisao-audiovisual/SKILL.md)

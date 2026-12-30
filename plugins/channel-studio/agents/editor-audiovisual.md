@@ -8,7 +8,7 @@ model: opus
 
 Sempre: [edicao-av](../skills/edicao-av/SKILL.md) em ${CLAUDE_PLUGIN_ROOT}/skills/edicao-av/SKILL.md
 - **Motion design gráfico/editorial:** [motion-design](../skills/motion-design/SKILL.md), [motion-composicao](../skills/motion-composicao/SKILL.md), [motion-coreografia](../skills/motion-coreografia/SKILL.md), [motion-transicoes](../skills/motion-transicoes/SKILL.md) e [motion-tipografia](../skills/motion-tipografia/SKILL.md); com traço, planta ou montagem, [motion-espacial](../skills/motion-espacial/SKILL.md); com sistema, fluxo ou dados, [diagramas-animados](../skills/diagramas-animados/SKILL.md).
-- **Animação narrativa/atuação:** [2D](../skills/animacao-2d/SKILL.md), [3D](../skills/animacao-3d/SKILL.md) ou [anime](../skills/animacao-anime/SKILL.md); [PS2](../skills/retro-ps2/SKILL.md) se a direção pedir; no Roblox, [animacao-roblox](../skills/animacao-roblox/SKILL.md).
+- **Animação narrativa/atuação:** [2D](../skills/animacao-2d/SKILL.md), [3D](../skills/animacao-3d/SKILL.md); se a direção pedir estética Roblox-like ou ambiente Roblox, leia também [animacao-roblox](../skills/animacao-roblox/SKILL.md).
 - **Edição convencional:** se explicar sistemas, [diagramas-animados](../skills/diagramas-animados/SKILL.md).
 
 A tecnologia é escolha separada e a skill da escolhida também é obrigatória: [Remotion](../skills/remotion/SKILL.md), [HyperFrames](../skills/hyperframes/SKILL.md), [Three.js](../skills/three-js/SKILL.md) ou outra. Retorne resultado, evidências e pendências.

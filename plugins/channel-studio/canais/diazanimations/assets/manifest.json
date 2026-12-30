@@ -16,7 +16,8 @@
       "git_blob_sha1": "cbabd2bc439b8fc9c8d1b092fdc1797ee4a15953",
       "source": "Arte original gerada para Daniel Dias em 28/12/2026 a partir do Nox fornecido pelo criador",
       "rights": "creator-authorized-for-DiazAnimations",
-      "status": "APPROVED_CANONICAL_REFERENCE"
+      "status": "ARCHIVED_HISTORICAL_REFERENCE",
+      "previous_status": "APPROVED_CANONICAL_REFERENCE"
     },
     {
       "id": "nox.ps2.traje-especial",
@@ -33,7 +34,8 @@
       "git_blob_sha1": "380ec483a8caaf7f9aac1ffa8c266117119d023a",
       "source": "Arte original gerada para Daniel Dias em 28/12/2026 a partir do Nox fornecido pelo criador",
       "rights": "creator-authorized-for-DiazAnimations",
-      "status": "APPROVED_ALTERNATE_REFERENCE"
+      "status": "ARCHIVED_HISTORICAL_REFERENCE",
+      "previous_status": "APPROVED_ALTERNATE_REFERENCE"
     },
     {
       "id": "nox.anime.roupa-casual",
@@ -50,7 +52,8 @@
       "git_blob_sha1": "01af21e3b55963fbc9e56b6883dc3720e779883c",
       "source": "Arte original gerada para Daniel Dias em 28/12/2026 a partir do Nox fornecido pelo criador",
       "rights": "creator-authorized-for-DiazAnimations",
-      "status": "AVAILABLE_FOR_EDITORIAL_SELECTION"
+      "status": "ARCHIVED_HISTORICAL_REFERENCE",
+      "previous_status": "AVAILABLE_FOR_EDITORIAL_SELECTION"
     },
     {
       "id": "nox.ps2.roupa-casual",
@@ -67,7 +70,8 @@
       "git_blob_sha1": "dea692d88ccfb414d5acf5485366bc2ed2eab281",
       "source": "Arte original gerada para Daniel Dias em 28/12/2026 a partir do Nox fornecido pelo criador",
       "rights": "creator-authorized-for-DiazAnimations",
-      "status": "AVAILABLE_FOR_EDITORIAL_SELECTION"
+      "status": "ARCHIVED_HISTORICAL_REFERENCE",
+      "previous_status": "AVAILABLE_FOR_EDITORIAL_SELECTION"
     }
   ]
 }

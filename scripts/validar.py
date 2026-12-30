@@ -96,7 +96,7 @@ for skill in skills:
 for ref in ("processo", "incidentes", "seguranca"):
     assert (audit.parent/"references"/(ref+".md")).is_file()
 editor = (ROOT/"agents/editor-audiovisual.md").read_text("utf-8")
-for name in ("remotion","hyperframes","three-js","retro-ps2","motion-design","animacao-anime"):
+for name in ("remotion","hyperframes","three-js","animacao-roblox","motion-design","animacao-2d","animacao-3d"):
     assert f"skills/{name}/SKILL.md" in editor
 motion = ROOT/"skills/motion-design/SKILL.md"
 modules = ("motion-coreografia","motion-transicoes","motion-tipografia","motion-composicao","motion-espacial")
@@ -107,6 +107,18 @@ for nome in modules:
     assert f"../{nome}/SKILL.md" in (ROOT/"skills/revisao-audiovisual/SKILL.md").read_text("utf-8")
 assert "Motion design gráfico/editorial" in editor and "Animação narrativa/atuação" in editor
 assert "A tecnologia é escolha separada" in editor
+assert "animacao-anime" not in nomes and "retro-ps2" not in nomes
+for papel, skill, tipos in (
+    ("roteirista", "roteiro", ("historias", "informativos", "tecnicos", "listas-e-rankings")),
+    ("diretor-de-narracao", "narracao", ("historias", "analise", "tecnicos")),
+):
+    body=(ROOT/"skills"/skill/"SKILL.md").read_text("utf-8")
+    for tipo in tipos:
+        assert f"references/{tipo}.md" in body
+        assert (ROOT/"skills"/skill/"references"/(tipo+".md")).is_file()
+    assert "leia" in (ROOT/"agents"/(papel+".md")).read_text("utf-8").lower()
+assert "references/rig-e-cena.md" in (ROOT/"skills/animacao-roblox/SKILL.md").read_text("utf-8")
+assert (ROOT/"skills/animacao-roblox/LICENSE").is_file()
 # Packaging é compartilhado entre especialistas e não substitui contexto/fluxo.
 packaging = ROOT/"skills/packaging/SKILL.md"
 assert "packaging" in nomes
