@@ -1,0 +1,7 @@
+# Composição responsiva nos formatos encomendados
+Separe conteúdo e marcas de tempo da disposição espacial. Cada beat recebe width, height, fps, frame, limites da interface por destino, texto localizado e foco da mídia. Derive tudo do quadro de saída. Reutilize componentes e IDs se houver 16:9 e 9:16 encomendados; em uma única entrega valide só o formato devido. O [módulo de layout](../scripts/layout.mjs) fornece retângulos em pixels com margens fracionárias e uma região opcional de legendas. Passe valores medidos na plataforma, sem assumir uma margem universal.
+
+- Organize prova e explicação lado a lado no horizontal e em pilha no vertical quando fizer sentido. Preserve a hierarquia e a ordem de leitura. Se o conteúdo não couber, distribua a demonstração em etapas. Não recorte o centro do master.
+- Dimensione tipografia e espaçamento pelo lado curto. Meça linhas com a fonte carregada e o texto real. Quebre por sentido, preserve palavras-chave e pagine ao atingir o limite de leitura. Em código, mantenha indentação e destaque somente o trecho necessário.
+- Para fotos e vídeos, transforme a caixa do assunto junto com a mídia. Use contain para conteúdo indivisível. Só use cover se a área importante continuar visível durante toda a ação. Recalcule âncoras e trajetórias após mudar o layout.
+- Confira prévias em entrada, maior ocupação, transições e saída em cada formato solicitado. Se forem dois, compare o mesmo tempo narrativo; após correção reteste formatos atingidos. Exporte apenas as variantes solicitadas.
