@@ -5,7 +5,15 @@ description: "Dirigir gravação ou voz sintética."
 
 # Dirigir gravação ou voz sintética
 
-Aplique o [escopo](../../ESCOPO.md) ao pedido.
+Aplique o [escopo](../../ESCOPO.md) ao pedido. Leia roteiro aprovado, público, idioma, autorização do perfil e tipo registrado antes de preparar a voz. Leia **integralmente** a referência aplicável à atuação (história, informativo/lista ou técnico); em híbrido, leia apenas as pertinentes a cada bloco. Se tipo não registrado em pedido direto, identifique pela intenção e registre.
+
+| Tipo | Direção obrigatória |
+|---|---|
+| História narrada/dramatizada | [Voz narrativa](references/historias.md) |
+| Informativo, análise, curiosidade editorial, lista/ranking | [Voz editorial](references/analise.md) |
+| Técnico: explicação curiosa ou tutorial | [Voz técnica](references/tecnicos.md) |
+
+Não transforme um tipo de vídeo no outro. Narração aplica o roteiro; mudanças de conteúdo retornam ao roteirista e preservam a aprovação vigente.
 
 Marque intenção, respirações, ênfase e pronúncias no idioma escolhido. Confira consentimento da voz, licença do motor/perfil e destino de uso. Prefira naturalidade: pontuação, ritmo e pausas; evite reações exageradas e mudanças de timbre. Compare leituras curtas quando necessário, registre perfil e parâmetros validados.
 

@@ -13,14 +13,14 @@ Se o canal tiver `referencias/voz.md` ou exemplos de fala, leia antes de escreve
 
 ## Seleção do tipo de roteiro
 
-Escolha pela experiência que o público deve ter, não pelo nome do canal. Abra apenas o guia predominante; em híbridos, consulte outro guia somente para os blocos que precisarem dele.
+Escolha pela experiência que o público deve ter, não pelo nome do canal. Registre tipo predominante (história, lista, informativo ou técnico) e modalidade técnica quando houver no briefing/roteiro; a **leitura integral do guia selecionado é obrigatória antes de escrever e revisar**. Em híbridos, leia também guia dos blocos pertinentes. Revisor e diretor de narração recebem esse tipo; não inferem pelo canal nem reabrem escolha válida.
 
 | Tipo | Quando usar | Guia |
 | --- | --- | --- |
 | História | Acompanhar personagens, conflitos, escolhas ou acontecimentos em narrativa dramática | [Storytelling e loop de retenção](references/historias.md) |
 | Lista/ranking | Apresentar vários exemplos, recomendações ou posições (Top 10, comparativo) | [Listas e rankings](references/listas-e-rankings.md) |
 | Informativo | Explicar um tema, tese, fenômeno, análise ou curiosidade | [Informativos](references/informativos.md) |
-| Técnico | Ensinar a executar, compreender ou solucionar um problema de código, ferramenta ou processo | [Técnicos](references/tecnicos.md) |
+| Técnico | Curiosidade sobre por que/como funciona tecnologia, ou ensino passo a passo de código, ferramenta e processo | [Técnicos: explicação e tutorial](references/tecnicos.md) |
 
 ## Estrutura comum
 
