@@ -25,3 +25,6 @@ Analise todos os elos. Se o plano tiver apenas descrição de entradas e saídas
 - Fixe o bug na estrutura (beat, foco, relação entre planos, timeline ou coordenadas) antes de ajustar a decoração. Revalide os intervalos afetados e vizinhos. Não apresente sequência incompleta como produção final se não puder inspecionar o movimento e a sincronia.
 
 A [revisão audiovisual](../../revisao-audiovisual/SKILL.md) é a inspeção do produto entregue. A ferramenta é independente: a mesma direção pode ser implementada por um ou vários módulos, 2D/2.5D/3D e qualquer renderer disponível.
+
+## Prova de direção no trecho crítico
+No mapa de beats já existente (não uma segunda planilha), assinale qual elemento mantém identidade visuoespacial na emenda, como câmera/escala/velocidade projetadas se encadeiam, o que não se move, e em que instante o espectador compreende a mudança. Com blueprint/desmontagem, os rótulos acompanham pontos da peça através de projeção; separe deslocamento de desmontagem de funcionamento real. Com dados ou código, trace o estado verificável até seu resultado. Compare antes/durante/depois e em reprodução contínua, também sem fala; uma fórmula suave, um render sem erro ou três stills bonitos não comprovam continuidade. Mantenha direção e material do canal, sem copiá-los de demonstrações externas.

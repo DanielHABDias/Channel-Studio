@@ -6,8 +6,8 @@ export function conferir(d) {
   const erros = [], alertas = []
   const exigir = (ok, campo) => { if (!ok) erros.push(campo) }
   exigir(curto || d.formato === 'longo', 'formato')
-  exigir(/(^|[^\p{L}])falou[^\p{L}]*$/iu.test(d.fala || ''), 'despedida')
-  exigir(d.fontes?.trim() && !/\b(segundo (as|os|a|o) (resenhas?|sinopses?|sites?|fontes?|wiki)|pela sinopse|as fontes divergem|até onde a hq mostra)\b/i.test(d.fala), 'fontes')
+  if (!curto && (!d.idioma || d.idioma === 'pt-BR')) exigir(/(^|[^\p{L}])falou[^\p{L}]*$/iu.test(d.fala || ''), 'despedida')
+  exigir(d.fontes?.trim(), 'fontes')
   exigir(d.a?.trim() && d.capaA, 'A')
   exigir(curto ? !d.b && !d.capaB : d.b?.trim() && d.b.trim() !== d.a?.trim() && d.capaB, 'B')
   exigir(d.direitos === true,'direitos')
@@ -15,7 +15,7 @@ export function conferir(d) {
     exigir(d.telaFinalAutorizada === true || (d.telaFinal >= 15 && d.telaFinal <= 20),'fim')
     exigir(d.espacoTelaFinal === true,'espaço para dois vídeos e ícone')
   }
-  if (!(d.chamadas >= (curto ? 1 : 2))) alertas.push('chamadas')
+  if ((!curto && !(d.chamadas >= 2)) || (curto && d.derivadoDoLongo === true && !(d.chamadas >= 1))) alertas.push('chamadas')
   return {erros, alertas}
 }
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {

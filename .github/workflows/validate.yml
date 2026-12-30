@@ -18,6 +18,9 @@ jobs:
       - run: python -m compileall -q plugins scripts
       - run: node --test scripts/motion.test.mjs scripts/layout.test.mjs scripts/etapa.test.mjs scripts/anime.test.mjs
       - run: python scripts/test_contexto.py
+      - run: python -m pip install 'Pillow==11.3.0'
+      - run: find plugins/channel-studio/canais -name 'test_thumbnail.py' -exec python {} +
+      - run: python scripts/test_gates.py
       - run: find plugins/channel-studio/canais -name '*.test.mjs' -exec node --test {} +
       - run: python -m unittest discover -s plugins/channel-studio/skills/revisao-audiovisual/scripts -p 'test_*.py'
 
@@ -29,4 +32,6 @@ jobs:
           ffmpeg -loglevel error -f lavfi -i testsrc2=s=320x180:r=24:d=2 -c:v mpeg4 teste.mp4
           python plugins/channel-studio/scripts/amostra.py teste.mp4 cache
           python plugins/channel-studio/scripts/amostra.py teste.mp4 cache
-          python -c "import glob,json; assert len(json.load(open(glob.glob('cache/*/manifesto.json')[0]))['amostras_s']) == 12"
+          python plugins/channel-studio/scripts/amostra.py teste.mp4 cache --todos-quadros
+          python -c "import glob,json; m=json.load(open(glob.glob('cache/all-v1-*/manifesto.json')[0])); assert m['total_quadros'] == 48 and m['frames'][-1]['index'] == 47 and not m['analise_visual_concluida']"
+          python -c "import glob,json; assert len(json.load(open(glob.glob('cache/v1-*/manifesto.json')[0]))['amostras_s']) == 12"

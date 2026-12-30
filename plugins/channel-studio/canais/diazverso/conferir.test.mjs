@@ -6,3 +6,9 @@ for(const patch of [{fala:'fim'},{b:'A'},{telaFinal:21},{espacoTelaFinal:false},
 assert.deepEqual(conferir({...longo,telaFinal:22,telaFinalAutorizada:true,nox:false,obraSemEspelho:true}).erros,[])
 assert.deepEqual(conferir({...longo,formato:'short',b:'',capaB:false,telaFinal:2,cauda:2}).erros,[])
 assert.equal(conferir({...longo,chamadas:0}).alertas.length,1)
+
+assert.deepEqual(conferir({...longo,fala:'Até onde a HQ mostra, a hipótese vale. Falou!'}).erros,[])
+assert.deepEqual(conferir({...longo,idioma:'en',fala:'See you next time.'}).erros,[])
+const curto = {...longo,formato:'short',b:'',capaB:false,fala:'Fim.',chamadas:0}
+assert.deepEqual(conferir(curto),{erros:[],alertas:[]})
+assert.deepEqual(conferir({...curto,derivadoDoLongo:true}).alertas,['chamadas'])
