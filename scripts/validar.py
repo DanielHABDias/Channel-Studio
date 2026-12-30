@@ -124,7 +124,11 @@ for papel, skill in (
     assert "../packaging/SKILL.md" in (ROOT/"skills"/skill/"SKILL.md").read_text("utf-8")
 for doc in ("ESCOPO.md","README.md","skills/video-longo/SKILL.md"):
     assert "packaging/SKILL.md" in (ROOT/doc).read_text("utf-8")
-assert "PAUSA DO USUÁRIO — aprovar embalagem conjunta" in (ROOT/"skills/video-longo/SKILL.md").read_text("utf-8")
+video = (ROOT/"skills/video-longo/SKILL.md").read_text("utf-8")
+assert "PAUSA DO USUÁRIO — aprovar embalagem conjunta" in video
+for gate in ("Normal (padrão)", "Automático", "uma vez por lote", "prancha, só no normal", "aprovação final, só no normal"):
+    assert gate in video, gate
+assert "modo do fluxo" in (ROOT/"skills/edicao-av/SKILL.md").read_text("utf-8")
 assert "template e um gerador" in (ROOT/"skills/thumbnails/SKILL.md").read_text("utf-8")
 for name in ("shorts","remotion","hyperframes","three-js","revisao-audiovisual"):
     assert "../edicao-av/SKILL.md" in (ROOT/"skills"/name/"SKILL.md").read_text("utf-8")
@@ -144,7 +148,7 @@ assert not (ROOT/".mcp.json").exists(), "Content Lab é integração opcional, n
 integration = ROOT/"skills/edicao-av/references/content-lab.md"
 assert integration.is_file()
 guide = integration.read_text("utf-8")
-for key in ("contentlab:operar", "contentlab_status", "contentlab_tools", "pipeline_start", "job_status", "queue_shutdown", "âncoras", "blocos", "fila global"):
+for key in ("contentlab:operar", "contentlab_status", "contentlab_tools", "pipeline_start", "job_status", "queue_shutdown", "motion_preview", "motion_preview_get", "motion_preview_approve", "visualFingerprint", "âncoras", "blocos", "fila global"):
     assert key in guide, key
 scope = (ROOT/"ESCOPO.md").read_text("utf-8")
 assert "pergunte uma vez" in scope and "Pule a pergunta" in scope
