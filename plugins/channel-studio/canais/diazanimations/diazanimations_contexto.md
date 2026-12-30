@@ -16,4 +16,6 @@ Nox relata como quem viveu os acontecimentos, inclusive experiências ficcionais
 
 Preserve a [personalidade canônica do Nox](identidade/README.md#personalidade-e-escolhas) em suas escolhas e voz, sem forçar todos os traços em uma única história. Crie identificação emocional cedo: desejo compreensível, vulnerabilidade ou relação e conflito com consequência que interessam antes de pedir investimento em fantasia. Conduza pela ação e escolhas, com pistas, revelações e reviravoltas coerentes; feche a promessa da história ou do episódio. Variar universos, conflitos, desfechos e formatos. Premissas podem se inspirar em arquétipos ou mecanismos de obras existentes, inclusive paródias autorais, transformando universo, personagens, ações e resolução em história própria. Não copiar cenas, roteiros, diálogos ou personagens reconhecíveis; referência não equivale a autorização. Preserve direitos de voz e ativos e avalie público infantil pelo conteúdo real.
 
+A [foto de perfil aprovada](assets/brand/youtube/README.md) está no acervo de identidade do canal, com arquivo integral e hash; não substitui regras visuais nem implica upload automático.
+
 Sem conta ou publicação autorizada. [Referências](referencias/README.md).
