@@ -3,6 +3,8 @@ Nome provisório; canal ainda não criado. Público prioritário global de desen
 
 Conteúdo educativo: explicações de programação e IA (ex.: Spring Boot), tutoriais de instalação, novidades de ferramentas e repositórios, demonstrações e comparativos de modelos. Mostrar resultado reproduzível, requisitos, código, erros e tradeoffs. Comparações com tarefas, versões, custos e tempos equivalentes; usar motion design e captura de tela legível quando útil. Direção provisória em [guia visual](identidade/README.md). Residência Brasil; sem VPN ou localização falsa; medir público, retenção e desempenho por idioma.
 
+A [foto de perfil aprovada](assets/brand/youtube/README.md) está no acervo de identidade do canal, com arquivo integral e hash; não substitui regras visuais nem implica upload automático.
+
 Sem conta ou publicação autorizada. [Referências](referencias/README.md).
 
 ## Continuidade visual

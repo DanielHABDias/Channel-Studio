@@ -1,4 +1,6 @@
 # DiazVerso (Diazverso)
+Canal ativo correto: [@DiazVersoYT](https://www.youtube.com/@DiazVersoYT), ID `UCK8dDTS8Qkm2nHmNOE53qVA`. Use este canal para pesquisa de vídeos reais, Analytics e referências; não usar o canal antigo como destino ou referência vigente. [Foto de perfil e banner atuais](assets/brand/youtube/README.md) arquivados.
+
 Cultura pop e super-heróis para fãs brasileiros. Produção pelo **Content Lab**, voz sintética clonada autorizada do Daniel; visual e texto em PT-BR, narração PT-BR como master e EN adaptada para compartilhar o mesmo vídeo. Conversa bem-humorada, prova da obra na tela e motion design contínuo.
 
 ## Produção

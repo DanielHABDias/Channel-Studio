@@ -1070,6 +1070,24 @@
         "segurando-emocao",
         "triste"
       ]
+    },
+    {
+      "id": "brand.youtube.profile",
+      "name": "diazcode-perfil.png",
+      "kind": "channel-profile-image",
+      "path": "assets/brand/youtube/diazcode-perfil.png",
+      "mime_type": "image/png",
+      "size_bytes": 1255432,
+      "dimensions": {
+        "width": 1254,
+        "height": 1254
+      },
+      "alpha_supported": false,
+      "git_blob_sha1": "8b67aab3d4cae0128634b01a475640a9a2f7dfd4",
+      "source": "Arte original gerada para Daniel Dias e explicitamente aprovada em 30/12/2026 para identidade do DiazCode; arquivo íntegro.",
+      "rights": "creator-authorized-for-diazcode-brand-archive",
+      "status": "APPROVED",
+      "notes": "Foto de perfil quadrada aprovada; arquivo original, sem conversão, recorte ou reexportação. Acervo de identidade, sem publicação automática."
     }
   ]
 }
