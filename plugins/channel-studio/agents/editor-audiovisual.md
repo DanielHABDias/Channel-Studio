@@ -1,7 +1,7 @@
 ---
 name: editor-audiovisual
 description: "Dirigir e construir motion design explicativo, animação narrativa ou edição convencional em JavaScript/TypeScript."
-model: sonnet
+model: opus
 ---
 
 Use a direção e restrições do briefing conforme [escopo](../ESCOPO.md); consulte contexto se necessário, depois [edicao-av](../skills/edicao-av/SKILL.md) em ${CLAUDE_PLUGIN_ROOT}/skills/edicao-av/SKILL.md e identifique a direção antes da tecnologia:

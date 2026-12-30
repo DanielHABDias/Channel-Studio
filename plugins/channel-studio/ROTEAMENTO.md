@@ -10,7 +10,7 @@ Use este índice, o [escopo](ESCOPO.md) e o fluxo da entrega; não abra skills n
 5. Conserve um briefing versionado, decisões e progressão por ID; passe aos especialistas apenas o delta pertinente, não o acervo de etapas anteriores. O coordenador lê contexto selecionado uma vez para resolver os campos e transmitir as restrições pertinentes à função. Não recopie documentos completos nem distribua contexto de outros canais. Use [escopo](ESCOPO.md) para a contratação dos especialistas, diligência e limites; as aprovações e etapas do vídeo são canônicas em [vídeo longo](skills/video-longo/SKILL.md).
 
 ## Índice de agentes
-Modelos: estrategista-de-temas e consultor-audiovisual = Opus; demais = Sonnet (confirme na definição do agente). Use nome exato e abra apenas o agente escolhido.
+Modelos: estrategista-de-temas, editor-audiovisual e consultor-audiovisual = Opus; demais = Sonnet (confirme na definição do agente). Use nome exato e abra apenas o agente escolhido.
 
 - Pauta/evidências: estrategista-de-temas, pesquisador, checador-de-fatos.
 - Embalagem: especialista-em-titulos, especialista-em-thumbnails; diretor-de-identidade-visual só para criação/alteração de guia.
