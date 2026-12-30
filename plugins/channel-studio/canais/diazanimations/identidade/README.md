@@ -1,19 +1,26 @@
-# Identidade visual — Nox humanoide
+# Identidade de Nox — ficha canônica de DiazAnimations
 
-Direção principal vigente: personagem original 3D de formas blocadas e arredondadas, encenado em linguagem Roblox-like, conforme [animação Roblox-like](../../../skills/animacao-roblox/SKILL.md); sem HUD por padrão. A aparência final do novo rig de Nox ainda requer uma referência aprovada. Não presuma que qualquer ficha histórica já seja o novo modelo.
+**Direção aprovada:** personagem humano original em 3D Roblox-like, integrado a cenários 3D da mesma linguagem. Formas blocadas arredondadas e atuação expressiva, sem reproduzir avatares de terceiros. Nox é o protagonista e narrador. Esta ficha define atributos e poderes. A [prancha visual aprovada](../assets/personagens/nox/roblox/prancha-visual.png) apresenta seis vistas (frente, lateral e costas com capuz vestido e abaixado); não é uma malha, rig nem prova de atuação. Ainda não há modelo 3D funcional aprovado.
 
-## Referências históricas do personagem (não são modelos vigentes)
-- [Anime — traje especial](../assets/personagens/nox/anime/traje-especial.png) e [roupa casual](../assets/personagens/nox/anime/roupa-casual.png): preservam identidade e detalhes de figurino anteriormente trabalhados.
-- [PS2/2.5D — traje especial](../assets/personagens/nox/ps2/traje-especial.png) e [roupa casual](../assets/personagens/nox/ps2/roupa-casual.png): arquivo de exploração visual anterior.
-Não renderizar no estilo histórico por padrão nem usar a ficha como rig 3D; aproveitar somente atributos de identidade ainda válidos.
+## Aparência
+- Humano de pele clara, cabelo castanho e pupilas amarelas. Roupa puxada ao roxo; desenho, materiais, acessórios e proporções partem da prancha aprovada; resolver apenas detalhes que o rig exigir. Não impor um uniforme especial ou cor fixa de cada peça sem essa definição.
+- Capuz abaixado: o rosto humano aparece, com cabelo e pupilas da identidade. Capuz vestido: aparência canônica de Nox, interior sombrio do capuz, rosto escuro com olhos amarelos luminosos. Sem pele, nariz ou boca desenhados sobre essa sombra. A mudança entre estados não troca a identidade do personagem.
+- Preservar o mesmo rosto, silhueta, escala, roupa e paleta entre vistas e poses da mesma versão. Expressões, direção do olhar, posição do capuz e gestos mudam conforme a atuação; não trocar o modelo para cada quadro. Luz do ambiente pode alterar o aspecto, não o cânone.
+- As referências anime/PS2 anteriores foram retiradas do pacote por decisão do criador; não usar como ativos vigentes. A representação canônica de capuz do personagem em outro canal permanece intacta. O novo modelo deve respeitar a prancha aprovada deste canal, sem reinterpretar livremente suas proporções ou aparência.
 
-Capuz levantado: o interior escurece completamente o rosto, só olhos luminosos amarelos; não desenhar pele, boca ou nariz na sombra. Capuz abaixado: pele clara, cabelo castanho, olhos amarelo-dourados, atributos de rosto da identidade; proporções do novo rig só após definição visual. Luvas pretas preservam a silhueta e não são pele escura. Acentos vermelho vivo e azul elétrico de glitch discreto. Traje especial guarda marca triangular/amarelo e botas; casual usa roupa simples, sem brasão de herói. Fixar camiseta, calçado, cabelo e demais detalhes por cena, sem alternar entre poses; resolver divergências menores da ficha antes da produção.
+## Personalidade e escolhas
+Nox é determinado e resiliente: levanta-se diante dos desafios mesmo quando sente medo, cansaço ou derrota. É genuinamente bondoso, procura reconhecer o bem nas outras pessoas, ama animais e pode ser enganado justamente por confiar ou acreditar na recuperação de alguém. A bondade não elimina limites, discernimento nem consequências.
 
-Paleta orientadora, ajustável à luz do plano: preto/carvão #18191F, vermelho #EF2435, amarelo #FFD740, azul elétrico #258BFF. Contraste preto/vermelho prioritário; mundos coloridos e visualmente ricos, cores fortes nas ações e revelações, fundos subordinados ao foco, respiro visual. Não usar cintilação rápida nem saturação indiscriminada. Para preparação das fichas e sprites, consulte [guia de ativos](../assets/personagens/nox/README.md).
+É misericordioso: oferece segunda chance, inclusive a quem já foi seu adversário, e procura perdoar. Protege os outros e aceita sacrifícios pessoais quando necessário. Quando não houver alternativa para evitar dano maior, pode recorrer à força letal pelo bem maior, como conflito moral grave e não vingança, prazer ou solução fácil. Trate qualquer escolha desse tipo por suas consequências e de maneira adequada ao público; não a use como obrigação de trama.
+
+Esses traços orientam a coerência de escolhas, voz e reação em todas as histórias; não exigem demonstrar cada um em todos os episódios. Nox pode errar, sofrer, aprender e hesitar, sem alterar sua personalidade arbitrariamente para facilitar uma reviravolta.
 
 ## Identidade dos poderes (cânone)
+Use apenas quando o roteiro os pedir. A cor comunica a natureza da habilidade, não mera iluminação de cena.
+- **Vermelho e azul:** uma mão canaliza energia vermelha, a outra azul; preserve a atribuição escolhida na ficha/rig aprovada, sem presumir lado enquanto não definido. Permitem carregar mãos e pés para golpes energizados, emitir feixes e bolas de energia, e correr com rastros vermelho e azul.
+- **Roxo/violeta — fusão:** ao combinar as duas energias, os fluxos convergem para roxo, com potência maior que as energias isoladas. A corrida em fusão roxa é mais veloz; a imagem e coreografia devem tornar essa diferença perceptível. Não tratar o roxo dos efeitos como uma terceira fonte independente nem confundir com a roupagem roxa.
+- **Amarelo/dourado:** pupilas/olhos característicos, laser ocular, escudos/barreiras e cura. Não atribuir isso a vermelho/azul só por regras antigas. Diferencie um efeito amarelo pelo tipo de ação, e não como brilho genérico.
+- Não invente origem, limites, custos ou habilidade adicional; só estabeleça regras narrativas quando a história precisar e preserve a continuidade. Outros personagens têm identidade própria.
 
-- **Azul elétrico (#258BFF) e vermelho vivo (#EF2435):** energia física do Nox; escudos e barreiras, projéteis/ondas de energia, socos e chutes energizados, e rastros de corrida em alta velocidade. As duas cores podem coexistir ou alternar conforme o golpe e o enquadramento; não atribuir efeitos distintos a cada cor sem definição narrativa.
-- **Roxo/violeta:** quando Nox combina as energias vermelha e azul, a fusão produz um golpe de energia mais forte. Visualmente, mostrar os dois fluxos convergindo para roxo na intensificação do golpe; não é uma terceira fonte de poder nem simples decoração. Guardar a fusão para momentos de maior potência, de acordo com a história.
-- **Amarelo/dourado (#FFD740):** olhos luminosos e manifestações de poderes oculares e mentais. Não usar amarelo como cor principal de escudos, golpes físicos ou rastros de velocidade do Nox.
-- A cor comunica a natureza da habilidade, não apenas a iluminação da cena. Preservar essa regra em thumbnails, VFX, storyboards e animações, quando a história utilizar poderes. Outros personagens podem usar suas próprias cores. A origem, os limites e o repertório exato de poderes serão definidos conforme cada história, sem inventar uma lista canônica adicional.
+## Produção
+O [contrato de modelo reutilizável](../assets/personagens/nox/README.md) descreve vistas, variantes e rig. O editor aplica [animação Roblox-like](../../../skills/animacao-roblox/SKILL.md) e [3D](../../../skills/animacao-3d/SKILL.md) à atuação, contatos e prova em movimento.
