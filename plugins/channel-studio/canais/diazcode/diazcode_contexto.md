@@ -1,5 +1,5 @@
 # DiazCode
-Nome provisório; canal ainda não criado. Público prioritário global de desenvolvedores e estudantes. Idioma original inglês, narração com voz sintética natural autorizada, com dublagem PT-BR adicional revisada quando disponível; texto visual e código em idioma principal, títulos/descrições/miniaturas localizados quando a plataforma permitir. Alcançar Brasil e exterior com um único vídeo multilíngue, sem prometer distribuição ou receita.
+Nome provisório; canal ainda não criado. Público prioritário global de desenvolvedores e estudantes. Idioma original inglês, com narração natural pela voz clonada autorizada do próprio Daniel; dublagem PT-BR adicional revisada quando disponível. Conceber roteiro e visual para os dois idiomas: conservar código, termos técnicos de uso universal e nomes de tecnologias em inglês; evitar texto que só funcione em português. Quando uma copy ou outro texto linguístico for necessário, localizar por faixa/versão visual ou thumbnail conforme a plataforma permitir, sem sacrificar clareza. Títulos e descrições localizados por idioma quando disponíveis. Alcançar Brasil e exterior com um único vídeo multilíngue, sem prometer distribuição ou receita.
 
 ## Conteúdo e didática
 Três pilares práticos:
@@ -25,6 +25,9 @@ Trilha lo-fi instrumental leve e contínua quando adequada, baixa o suficiente p
 
 ## Nox — mascote 2D recorrente
 O editor audiovisual deve considerar e inserir o [acervo próprio do DiazCode](assets/brand/nox/README.md) como recurso recorrente ao longo dos vídeos, selecionando poses que ajudam a ensinar, apontar, reagir ou dar personalidade; não é obrigatório em toda cena, abertura ou encerramento. O desenho aprovado é compacto e blocado, com capuz preto/roxo, face em sombra, olhos amarelos, detalhes vermelhos/azuis e triângulo dourado. Não trocar pelo Nox de outros canais, não transformar em modelo 3D e não espelhar as cores assimétricas. Escolher a pose pelo [catálogo](assets/brand/nox/poses/catalogo.json) e conferir o gesto na [prancha](assets/brand/nox/prancha-poses.png). Preservar a leitura de código, diagramas e interface; o mascote não substitui demonstração visual nem interrompe a continuidade de motion.
+
+## Títulos
+Prometer ensino simples de um conceito, descoberta relevante ou façanha real e verificável. A promessa forte deve corresponder ao que o vídeo demonstra; nunca prometer resultado falso, garantia de desempenho ou métrica inventada. Título e miniatura completam-se sem redundância.
 
 ## Miniaturas
 O especialista-em-thumbnails segue a [direção e uso do gerador aprovado](referencias/thumbnail.md), utilizando o [compositor próprio](thumbnail.py) para capas de vídeos longos. Nox canônico 2D sempre na miniatura, posicionado à esquerda, centro ou direita; 2–4 ícones em bases com volume 3D, cores de marca, inclinação, brilho e sombra; fundo reconhecível, desfocado e escurecido. Copy superior curta e opcional em Oxanium, sem contorno preto. Os parâmetros variam conforme a promessa, sem espelhar Nox nem reutilizar compositor de outro canal.
