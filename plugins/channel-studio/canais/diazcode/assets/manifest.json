@@ -1088,6 +1088,25 @@
       "rights": "creator-authorized-for-diazcode-brand-archive",
       "status": "APPROVED",
       "notes": "Foto de perfil quadrada aprovada; arquivo original, sem conversão, recorte ou reexportação. Acervo de identidade, sem publicação automática."
+    },
+    {
+      "id": "brand.youtube.banner",
+      "name": "diazcode-banner.jpg",
+      "kind": "channel-banner-image",
+      "path": "assets/brand/youtube/diazcode-banner.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 775432,
+      "dimensions": {
+        "width": 2560,
+        "height": 1440
+      },
+      "alpha_supported": false,
+      "sha256": "a5996edfbe099f0e4e430ef2f211d6066b40ff22897728f08f740fde88776c11",
+      "git_blob_sha1": "0682e65eefa46605607b8684aed68f2c81752942",
+      "source": "Arte original v3 gerada para Daniel Dias e explicitamente aprovada em 30/12/2026 para identidade do DiazCode; arquivo íntegro.",
+      "rights": "creator-authorized-for-diazcode-brand-archive",
+      "status": "APPROVED",
+      "notes": "Banner horizontal aprovado; arquivo JPEG original, sem conversão, recorte ou reexportação. Acervo de identidade, sem publicação automática."
     }
   ]
 }
