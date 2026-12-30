@@ -18,6 +18,8 @@ A direção principal é motion design contínuo: [skill geral](../../skills/mot
 - **Fontes de HQ:** com o sombreado típico de quadrinhos.
 - **Caixa de HQ:** retângulo branco ou amarelo com sombra sólida deslocada atrás, em cel shading.
 - **Fundo:** muda ao longo do vídeo, acompanhando o assunto; nunca a mesma cor do começo ao fim.
+- **Recursos de cinema:** em momento importante, fechar com barras pretas em cima e embaixo; zoom no rosto do personagem.
+- **Efeitos sonoros:** poucos e pontuais, para não embolar.
 
 Planeje por âncoras verificáveis e use o [fluxo integrado](../../skills/edicao-av/references/content-lab.md), seguindo o [modo e a prancha do fluxo geral](../../skills/video-longo/SKILL.md). Longo encerra com tela final 15–20 s, salvo orientação contrária; visual livre com espaço para dois vídeos relacionados e o ícone do canal. Short encerra com respiro breve suficiente para leitura da tela final.
 
