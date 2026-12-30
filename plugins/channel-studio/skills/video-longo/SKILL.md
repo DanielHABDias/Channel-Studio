@@ -8,13 +8,13 @@ argument-hint: "[canal e tema ou objetivo]"
 
 Aplique o [escopo](../../ESCOPO.md) ao pedido recebido em $ARGUMENTS. Se faltar algum dado, use o contexto confirmado e esclareça apenas lacunas que impeçam avançar.
 
-Use o [índice de especialistas](../../README.md) para abrir apenas as técnicas necessárias. Os nomes indicam responsabilidades. Ajuste a sequência ao material aprovado. Cada etapa é feita pelo agente dela (Coordenação do escopo).
+Use o [índice de especialistas](../../README.md) para abrir apenas as técnicas necessárias. Use a ficha de [packaging](../packaging/SKILL.md) da pauta à versão final; cada especialista acrescenta seu delta. Os nomes indicam responsabilidades. Ajuste a sequência ao material aprovado. Cada etapa é feita pelo agente dela (Coordenação do escopo).
 
 ## Pontos de intervenção
 Execute só o escopo pedido. Antes de cada pausa confira a escolha, a versão e a evidência no projeto. Pule decisões já resolvidas. Apresente a entrega e peça apenas a decisão indicada. Pare até receber resposta. Não trate silêncio como aprovação. As etapas automáticas avançam sem confirmação por agente.
 
 1. **PAUSA DO USUÁRIO — escolher tema.** Se o usuário já escolheu a pauta, prossiga. Senão, estrategista-de-temas apresenta opções de tema e recorte com pergunta, público, evidência e oportunidade. Aguarde a seleção.
-2. **PAUSA DO USUÁRIO — aprovar embalagem conjunta.** Antes de escrever, especialista-em-titulos e especialista-em-thumbnails apresentam título e proposta visual juntos, com a promessa e a prova esperada. Preserve variantes aprovadas. Acione diretor-de-identidade-visual só para criar ou alterar o guia.
+2. **PAUSA DO USUÁRIO — aprovar embalagem conjunta.** Antes de escrever, especialista-em-titulos e especialista-em-thumbnails apresentam título e proposta visual juntos, com a promessa, a contribuição distinta de cada superfície e a prova esperada. Preserve variantes aprovadas. Acione diretor-de-identidade-visual só para criar ou alterar o guia.
 3. **ETAPA AUTOMÁTICA — pesquisar, escrever e revisar.** pesquisador reúne fontes, roteirista desenvolve o texto, checador-de-fatos verifica afirmações e revisor-de-roteiro avalia a narrativa. Corrija automaticamente os achados e confira a mesma versão. **PAUSA DO USUÁRIO** — Entregue o roteiro revisado para aprovação antes da produção.
 4. **ETAPA AUTOMÁTICA — aplicar a voz do contexto.** Use a decisão do canal ou do pedido. Se o modo estiver indefinido, **PAUSA DO USUÁRIO** para defini-lo. O diretor-de-narracao aplica [narração](../narracao/SKILL.md).
    - **PAUSA DO USUÁRIO** — Voz humana sem tomada válida — entregue roteiro aprovado e direção de gravação. Avise “Agora preciso da sua gravação desta versão. Envie o áudio para eu retomar pela sincronização.” Pause. Ao receber, confira versão, integridade e duração, transcreva e sincronize. Não volte à pauta.

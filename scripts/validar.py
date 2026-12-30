@@ -105,6 +105,27 @@ for nome in modules:
     assert f"../{nome}/SKILL.md" in (ROOT/"skills/revisao-audiovisual/SKILL.md").read_text("utf-8")
 assert "Motion design gráfico/editorial" in editor and "Animação narrativa/atuação" in editor
 assert "A tecnologia é escolha separada" in editor
+# Packaging é compartilhado entre especialistas e não substitui contexto/fluxo.
+packaging = ROOT/"skills/packaging/SKILL.md"
+assert "packaging" in nomes
+for ref in ("temas-e-angulos", "titulo-e-capa", "roteiro-e-retencao", "revisao-e-evidencia"):
+    assert f"references/{ref}.md" in packaging.read_text("utf-8")
+    assert (packaging.parent/"references"/(ref+".md")).is_file()
+for papel, skill in (
+    ("estrategista-de-temas","estrategia-de-temas"),
+    ("especialista-em-titulos","titulos"),
+    ("especialista-em-thumbnails","thumbnails"),
+    ("roteirista","roteiro"),
+    ("revisor-de-roteiro","revisao-de-roteiro"),
+    ("especialista-em-shorts","shorts"),
+    ("revisor-de-publicacao","revisao-de-publicacao"),
+):
+    assert "skills/packaging/SKILL.md" in (ROOT/"agents"/(papel+".md")).read_text("utf-8")
+    assert "../packaging/SKILL.md" in (ROOT/"skills"/skill/"SKILL.md").read_text("utf-8")
+for doc in ("ESCOPO.md","README.md","skills/video-longo/SKILL.md"):
+    assert "packaging/SKILL.md" in (ROOT/doc).read_text("utf-8")
+assert "PAUSA DO USUÁRIO — aprovar embalagem conjunta" in (ROOT/"skills/video-longo/SKILL.md").read_text("utf-8")
+assert "template e um gerador" in (ROOT/"skills/thumbnails/SKILL.md").read_text("utf-8")
 for name in ("shorts","remotion","hyperframes","three-js","revisao-audiovisual"):
     assert "../edicao-av/SKILL.md" in (ROOT/"skills"/name/"SKILL.md").read_text("utf-8")
 for role, skill in (("editor-audiovisual","edicao-av"),("revisor-audiovisual","revisao-audiovisual")):

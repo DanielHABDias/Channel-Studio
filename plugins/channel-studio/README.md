@@ -6,12 +6,16 @@ Crie canais/<id>/<id>_contexto.md com um identificador curto em minúsculas. Reg
 
 ## Fluxos
 - [`/channel-studio:video-longo`](skills/video-longo/SKILL.md) canal e tema ou objetivo
+- [`/channel-studio:packaging`](skills/packaging/SKILL.md) canal e ideia ou vídeo
 - [`/channel-studio:shorts`](skills/shorts/SKILL.md) canal e trecho ou ideia
 - [`/channel-studio:posts`](skills/posts/SKILL.md) canal, rede e objetivo
 - [`/channel-studio:analise-de-referencias`](skills/analise-de-referencias/SKILL.md) fonte e pergunta
 - [`/channel-studio:analise-de-desempenho`](skills/analise-de-desempenho/SKILL.md) canal, período e dados
 - [`/channel-studio:publicacao-multiplataforma`](skills/publicacao-multiplataforma/SKILL.md) versão, destino e ação
 - [`/channel-studio:retomar`](skills/retomar/SKILL.md) canal e projeto
+
+## Packaging editorial
+A skill [packaging](skills/packaging/SKILL.md) reúne tema, ângulo, título, capa, hook e payoff em um contrato compartilhado entre especialistas. Abra só as referências pertinentes; o canal define identidade, formatos e variantes. O fluxo de vídeo mantém as aprovações já previstas.
 
 ## Produção com Content Lab
 A ferramenta de produção é definida pelo contexto do canal ou pelo pedido, uma vez por projeto ou lote. Consulte [integração](skills/edicao-av/references/content-lab.md) quando escolher Content Lab: MCP ativo, narração sintética em blocos, edição ancorada por fala, fila serial e retomada por ID. Os agentes do estúdio definem a criação e a revisão; o Lab executa o processamento.

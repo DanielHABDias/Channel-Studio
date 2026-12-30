@@ -2,7 +2,7 @@
 
 Plugin modular para Claude voltado à produção de conteúdo audiovisual em canais independentes. Reúne agentes e skills especializados em pesquisa, roteiro, narração, motion design, animação, edição, revisão, publicação e análise de desempenho.
 
-O [Channel Studio Plugin](plugins/channel-studio/README.md) contém 23 agentes e 45 skills na versão 3.8.0. As capacidades são reutilizáveis entre canais; cada canal fornece seu próprio contexto, identidade, idioma e referências.
+O [Channel Studio Plugin](plugins/channel-studio/README.md) contém 23 agentes e 46 skills na versão 3.9.0. As capacidades são reutilizáveis entre canais; cada canal fornece seu próprio contexto, identidade, idioma e referências.
 
 ## Instalação
 
@@ -32,6 +32,7 @@ O histórico da migração está documentado em [docs/auditoria.md](docs/auditor
 ## Produção
 
 - **Vídeo longo:** `/channel-studio:video-longo`
+- **Packaging:** `/channel-studio:packaging`
 - **Shorts:** `/channel-studio:shorts`
 - **Posts:** `/channel-studio:posts`
 - **Referências:** `/channel-studio:analise-de-referencias`
@@ -40,6 +41,8 @@ O histórico da migração está documentado em [docs/auditoria.md](docs/auditor
 - **Retomada:** `/channel-studio:retomar`
 
 O orquestrador seleciona o canal e os especialistas pertinentes. As pausas de aprovação distinguem decisões criativas das etapas automáticas: tema, embalagem, roteiro, voz conforme o contexto e vídeo final. As regras específicas de cada canal ficam no respectivo contexto, sem duplicar agents ou skills. O auditor de conformidade atua sob demanda, sem acrescentar uma etapa obrigatória ao fluxo.
+
+A [skill packaging](plugins/channel-studio/skills/packaging/SKILL.md) conecta seleção de pauta, ângulo, título e thumbnail, roteiro e revisão pelo contrato de promessa e entrega.
 
 Consulte o [guia do plugin](plugins/channel-studio/README.md) para adicionar um canal e ver a lista de agentes e skills.
 
@@ -51,4 +54,4 @@ Lotes são opcionais por canal e etapa. Reserve renders, transcrição e extraç
 
 Para comparar fluxos, use o mesmo prompt, vídeo, ativos, modelo, cache, fps e resolução. Registre tokens, tempo humano, render local, revisões, legibilidade, ritmo, sincronia e aderência em avaliação cega. Uma amostra é indicativa.
 
-Preserve licenças e créditos. Consulte o [levantamento de fontes de motion](docs/motion-design-fontes.md) e a [auditoria de dependências e migração](docs/auditoria.md) antes de incorporar novos recursos externos.
+Preserve licenças e créditos. Consulte o [levantamento de fontes de motion](docs/motion-design-fontes.md), o [levantamento de fontes editoriais](docs/packaging-fontes.md) e a [auditoria de dependências e migração](docs/auditoria.md) antes de incorporar novos recursos externos.

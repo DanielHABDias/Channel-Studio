@@ -1,6 +1,6 @@
 # Escopo comum
 ## Entrada por pedido natural ou comando
-**ETAPA AUTOMÁTICA** — Encaminhe “vamos criar um vídeo” a [vídeo](skills/video-longo/SKILL.md), “vamos criar um post” a [posts](skills/posts/SKILL.md) e curtos a [Shorts](skills/shorts/SKILL.md). Aplique a mesma seleção na retomada, publicação, desempenho e qualquer entrega dependente de canal. Dispense canal em tarefas técnicas ou análises independentes.
+**ETAPA AUTOMÁTICA** — Encaminhe “vamos criar um vídeo” a [vídeo](skills/video-longo/SKILL.md), “vamos criar um post” a [posts](skills/posts/SKILL.md), curtos a [Shorts](skills/shorts/SKILL.md) e pedidos de embalagem conjunta a [packaging](skills/packaging/SKILL.md), usando os especialistas pertinentes. Aplique a mesma seleção na retomada, publicação, desempenho e qualquer entrega dependente de canal. Dispense canal em tarefas técnicas ou análises independentes.
 
 Descubra os pacotes pela presença de canais/<id>/<id>_contexto.md na raiz instalada, sem ler os conteúdos. Use [canais.py](scripts/canais.py) sem argumento para listar ou com ID para resolver. Se o pedido identificar o canal ou o projeto ativo apontar inequivocamente para ele, siga direto. Uma seleção explícita prevalece sobre o contexto anterior. Nunca deduza o canal só pelo tema.
 

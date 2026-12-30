@@ -7,7 +7,7 @@ description: "Avaliar a narrativa, gancho, progressão e retenção conforme o t
 
 Aplique o [escopo](../../ESCOPO.md) ao pedido. Identifique o tipo predominante e consulte somente o guia correspondente no [roteiro](../roteiro/SKILL.md). Em híbridos, avalie cada bloco pela função que cumpre.
 
-Registre a expectativa após o gancho e onde recebe resposta. Marque por trecho repetição, salto lógico, pausa ausente e perda de tensão. Priorize cortes pelo efeito na compreensão, preserve a voz e devolva dúvidas factuais ao checador.
+Abra [packaging](../packaging/SKILL.md) e [revisão e evidência](../packaging/references/revisao-e-evidencia.md). Confira a expectativa do par título-capa contra o início, a progressão e a entrega. Registre a expectativa após o gancho e onde recebe resposta. Marque por trecho repetição, salto lógico, pausa ausente e perda de tensão. Priorize cortes pelo efeito na compreensão, preserve a voz e devolva dúvidas factuais ao checador.
 
 - História: identifique protagonista, risco e urgência; examine os ciclos de curiosidade, virada coerente e novo gancho. Sinalize exposição excessiva, conflito sem consequência, surpresa arbitrária e promessa não paga. Em série, confira a entrega local e a continuidade; alternativas A/B são opcionais e devem ter relação com a escolha narrativa.
 - Lista/ranking: confira critério declarado, progressão, valor distinto de cada item e posição justificada.
