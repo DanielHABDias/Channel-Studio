@@ -6,6 +6,12 @@ Animação narrativa de personagens e cenários 3D originais, em linguagem visua
 
 Cenários vivos e coloridos, direção cinematográfica, iluminação cuidadosa com propósito dramático, contraste legível, profundidade e variedade de composição. Three.js é o motor de execução e animação do canal; use o GLB e os controladores do Nox. Blender é somente fonte editável/modelagem, não motor alternativo deste canal. Cortes, reação, ação, câmera e pausas acompanham a emoção. Não transformar atuação narrativa em motion design de gráficos. Quando a história fizer uso de poderes, siga o [cânone cromático](identidade/README.md#identidade-dos-poderes-cânone); poderes não são obrigação de toda história.
 
+## Som
+Trilha instrumental cinematográfica, com arco de intensidade, tensão, pausas e emoção coerentes com a história. Evitar vocal na música de fundo para preservar a narração; utilizar faixas próprias ou devidamente licenciadas, sem uso de música protegida não autorizada. Efeitos e silêncio apoiam a ação e atuação sem disputar o foco.
+
+## Títulos
+Evidenciar uma premissa da história identificável e intrigante, despertando curiosidade com conflito, fantasia ou descoberta. Preservar a reviravolta final; não inventar acontecimento nem dar uma resposta que a história não entrega. Título e capa formam o mesmo contrato narrativo.
+
 ## Miniaturas
 Para conceito, execução e revisão de capas do DiazAnimations, o especialista-em-thumbnails lê a [direção de thumbnails narrativas](identidade/thumbnail.md) juntamente com as skills de thumbnails e packaging. Nox expressivo e cenário 3D da história, conflito/fantasia legível e cores vibrantes; composição própria por história, sem template nem script fixo. Texto, balão e seta apenas quando acrescentarem informação. A auditoria de Custki e Kryzoon fica no [acervo de referências](referencias/README.md), sob demanda; não é leitura obrigatória da produção.
 
