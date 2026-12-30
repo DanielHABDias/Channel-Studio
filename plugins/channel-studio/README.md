@@ -15,7 +15,7 @@ Crie canais/<id>/<id>_contexto.md com um identificador curto em minúsculas. Reg
 - [`/channel-studio:retomar`](skills/retomar/SKILL.md) canal e projeto
 
 ## Packaging editorial
-A skill [packaging](skills/packaging/SKILL.md) reúne tema, ângulo, título, capa, hook e payoff em um contrato compartilhado entre especialistas. Abra só as referências pertinentes; o canal define identidade, formatos e variantes. O fluxo de vídeo mantém as aprovações já previstas.
+A skill [packaging](skills/packaging/SKILL.md) reúne tema, ângulo, título, capa, hook e payoff em um contrato compartilhado entre especialistas. Abra só as referências pertinentes; o canal define identidade, formatos e variantes. O [fluxo de vídeo](skills/video-longo/SKILL.md) define o modo normal com aprovações e o automático explícito; ambos mantêm revisões internas.
 
 ## Produção com Content Lab
 A ferramenta de produção é definida pelo contexto do canal ou pelo pedido, uma vez por projeto ou lote. Consulte [integração](skills/edicao-av/references/content-lab.md) quando escolher Content Lab: MCP ativo, narração sintética em blocos, edição ancorada por fala, fila serial e retomada por ID. Os agentes do estúdio definem a criação e a revisão; o Lab executa o processamento.

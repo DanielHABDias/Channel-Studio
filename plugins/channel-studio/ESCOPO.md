@@ -7,7 +7,7 @@ Descubra os pacotes pela presença de canais/<id>/<id>_contexto.md na raiz insta
 **PAUSA DO USUÁRIO** — Sem seleção inequívoca, mostre os IDs disponíveis, peça a escolha e pare. Se o ID pedido não existir, informe isso e ofereça os disponíveis. Sem pacotes, solicite a localização do contexto. Após a escolha, leia apenas o contexto selecionado e abra referências sob demanda. Não repita a escolha na mesma produção.
 
 ## Aplicação
-O contexto seleciona capacidades, idioma, voz, estilo e formato. Sem indicação, não presuma personagem, narração, animação, técnica retrô ou continuidade gráfica. Respeite aprovações, limite as alterações ao pedido e preserve versões. Abra outras skills citadas pelo nome apenas se necessárias em skills/<nome>/SKILL.md.
+Para vídeos longos, Shorts e lotes, siga o [modo de produção e pontos de intervenção](skills/video-longo/SKILL.md#modo-de-produção-vale-também-para-shorts-e-lotes). O contexto seleciona capacidades, idioma, voz, estilo e formato. Sem indicação, não presuma personagem, narração, animação, técnica retrô ou continuidade gráfica. Respeite aprovações, limite as alterações ao pedido e preserve versões. Abra outras skills citadas pelo nome apenas se necessárias em skills/<nome>/SKILL.md.
 
 **PAUSA DO USUÁRIO — ferramenta de produção.** Para produzir ou editar vídeo, se o pedido, o contexto do canal ou o projeto não indicar a ferramenta, pergunte uma vez se deseja usar o Content Lab. Pule a pergunta com escolha explícita ou já registrada no contexto, inclusive em lote/retomada. Se escolhido, encaminhe aos especialistas o [fluxo integrado](skills/edicao-av/references/content-lab.md) e confirme MCP/skill e capacidades reais. Não instale nem troque ferramenta por inferência.
 
