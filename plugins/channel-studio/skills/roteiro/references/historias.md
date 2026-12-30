@@ -38,4 +38,4 @@ Na pauta, registre por beat o estado emocional/ação, a aposta, pergunta, pista
 
 Referência de princípio: [Bolt, explicação de quatro etapas de retenção em storytelling](https://www.instagram.com/reel/DhagGS5yqST/). A adaptação acima é orientação editorial, não cópia do roteiro original.
 
-Na revisão independente, retire a sinopse e peça ao revisor que diga o que o personagem quer, o que mudou, qual pista justificou a decisão e como se sentiu no final. Se não conseguir, revise os beats, não acrescente exposição indiscriminada. A pesquisa de técnicas está registrada no [levantamento editorial](../../../../../docs/fontes-roteiro-narracao.md), sem importar exemplos ou fórmulas de retenção de plataformas externas.
+Na revisão independente, retire a sinopse e peça ao revisor que diga o que o personagem quer, o que mudou, qual pista justificou a decisão e como se sentiu no final. Se não conseguir, revise os beats, não acrescente exposição indiscriminada. A pesquisa de técnicas está registrada no levantamento editorial de manutenção do repositório, sem importar exemplos ou fórmulas de retenção de plataformas externas.

@@ -55,3 +55,5 @@ Lotes são opcionais por canal e etapa. Reserve renders, transcrição e extraç
 Para comparar fluxos, use o mesmo prompt, vídeo, ativos, modelo, cache, fps e resolução. Registre tokens, tempo humano, render local, revisões, legibilidade, ritmo, sincronia e aderência em avaliação cega. Uma amostra é indicativa.
 
 Preserve licenças e créditos. Consulte o [levantamento de fontes de motion](docs/motion-design-fontes.md), o [levantamento de fontes editoriais](docs/packaging-fontes.md) e a [auditoria de dependências e migração](docs/auditoria.md) antes de incorporar novos recursos externos.
+
+Para manutenção, a [pesquisa editorial e de animação 3D](docs/fontes-roteiro-narracao.md) documenta fontes conferidas, licenças e técnicas adaptadas para histórias e ensino. Não é leitura necessária para iniciar cada produção.
