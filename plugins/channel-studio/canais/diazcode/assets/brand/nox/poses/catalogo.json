@@ -1,0 +1,866 @@
+{
+  "versao": 2,
+  "descricao": "Poses 2D individuais do Nox DiazCode. Seleção editorial por intenção, não por palavras-gatilho nem obrigação de uso. Direção indica o lado do público na tela, não mão do personagem.",
+  "canonica": "parado.png",
+  "tons": {
+    "abertura": "primeira aparição, \"oi\"",
+    "base": "neutro, transição",
+    "explicacao": "explica um fato ou mostra algo",
+    "enfase": "\"olha isso\", destaque",
+    "opiniao": "opinião do canal",
+    "piada": "ironia, piada, \"te peguei\"",
+    "pergunta": "pergunta, dúvida",
+    "surpresa": "revelação, \"sério?\"",
+    "discordancia": "discorda, critica",
+    "ressalva": "\"mas calma\", contraponto",
+    "bastidor": "curiosidade, bastidor, segredo",
+    "erro": "erro, decisão ruim, vergonha alheia",
+    "tristeza": "perda, morte, decepção",
+    "descoberta": "conclusão, \"aí que está\"",
+    "aprovacao": "acerto, elogio",
+    "vitoria": "vitória, sucesso"
+  },
+  "poses": {
+    "acenando": {
+      "arquivo": "acenando.png",
+      "gesto": "Uma mão erguida acenando",
+      "olhos": "Arcos felizes",
+      "tons": [
+        "abertura"
+      ],
+      "dimensoes": {
+        "width": 1218,
+        "height": 1292
+      },
+      "caixa_visivel": [
+        189,
+        67,
+        1098,
+        1254
+      ]
+    },
+    "analisando-provas": {
+      "arquivo": "analisando-provas.png",
+      "gesto": "Segura dois recortes de prova separados na altura da cintura",
+      "olhos": "Amarelos angulares, concentrados",
+      "tons": [
+        "explicacao",
+        "descoberta"
+      ],
+      "especial": true,
+      "dimensoes": {
+        "width": 1218,
+        "height": 1292
+      },
+      "caixa_visivel": [
+        188,
+        68,
+        1002,
+        1257
+      ]
+    },
+    "apontando": {
+      "arquivo": "apontando.png",
+      "gesto": "Braço esticado apontando para a direita da tela",
+      "olhos": "Amarelos retangulares, neutros",
+      "tons": [
+        "opiniao",
+        "enfase"
+      ],
+      "direcao_tela": "direita",
+      "dimensoes": {
+        "width": 1218,
+        "height": 1292
+      },
+      "caixa_visivel": [
+        189,
+        67,
+        1148,
+        1255
+      ]
+    },
+    "apontando-b": {
+      "arquivo": "apontando-b.png",
+      "gesto": "Aponta para quem assiste",
+      "olhos": "Amarelos retangulares, neutros",
+      "tons": [
+        "opiniao",
+        "enfase"
+      ],
+      "direcao_tela": "frente",
+      "dimensoes": {
+        "width": 1218,
+        "height": 1292
+      },
+      "caixa_visivel": [
+        187,
+        66,
+        1000,
+        1258
+      ]
+    },
+    "apontando-cima": {
+      "arquivo": "apontando-cima.png",
+      "gesto": "Aponta para cima na tela",
+      "direcao_tela": "cima",
+      "tons": [
+        "explicacao",
+        "enfase"
+      ],
+      "dimensoes": {
+        "width": 1218,
+        "height": 1292
+      },
+      "caixa_visivel": [
+        162,
+        69,
+        1079,
+        1255
+      ]
+    },
+    "apontando-diagonal-baixo-direita": {
+      "arquivo": "apontando-diagonal-baixo-direita.png",
+      "gesto": "Aponta para baixo e para direita na tela",
+      "direcao_tela": "baixo-direita",
+      "tons": [
+        "explicacao",
+        "enfase"
+      ],
+      "dimensoes": {
+        "width": 1218,
+        "height": 1292
+      },
+      "caixa_visivel": [
+        188,
+        66,
+        1057,
+        1258
+      ]
+    },
+    "apontando-diagonal-baixo-esquerda": {
+      "arquivo": "apontando-diagonal-baixo-esquerda.png",
+      "gesto": "Aponta para baixo e para esquerda na tela",
+      "direcao_tela": "baixo-esquerda",
+      "tons": [
+        "explicacao",
+        "enfase"
+      ],
+      "dimensoes": {
+        "width": 1218,
+        "height": 1292
+      },
+      "caixa_visivel": [
+        129,
+        66,
+        998,
+        1258
+      ]
+    },
+    "apontando-diagonal-cima-direita": {
+      "arquivo": "apontando-diagonal-cima-direita.png",
+      "gesto": "Aponta para cima e para direita na tela",
+      "direcao_tela": "cima-direita",
+      "tons": [
+        "explicacao",
+        "enfase"
+      ],
+      "dimensoes": {
+        "width": 1218,
+        "height": 1292
+      },
+      "caixa_visivel": [
+        189,
+        68,
+        1146,
+        1256
+      ]
+    },
+    "apontando-diagonal-cima-esquerda": {
+      "arquivo": "apontando-diagonal-cima-esquerda.png",
+      "gesto": "Aponta para cima e para esquerda na tela",
+      "direcao_tela": "cima-esquerda",
+      "tons": [
+        "explicacao",
+        "enfase"
+      ],
+      "dimensoes": {
+        "width": 1218,
+        "height": 1292
+      },
+      "caixa_visivel": [
+        85,
+        68,
+        1002,
+        1258
+      ]
+    },
+    "apontando-esquerda": {
+      "arquivo": "apontando-esquerda.png",
+      "gesto": "Aponta para esquerda na tela",
+      "direcao_tela": "esquerda",
+      "tons": [
+        "explicacao",
+        "enfase"
+      ],
+      "dimensoes": {
+        "width": 1218,
+        "height": 1292
+      },
+      "caixa_visivel": [
+        42,
+        65,
+        1002,
+        1257
+      ]
+    },
+    "arminha": {
+      "arquivo": "arminha.png",
+      "gesto": "Gesto de arminha com os dedos para a esquerda da tela, piscando",
+      "olhos": "Piscando",
+      "tons": [
+        "piada",
+        "opiniao"
+      ],
+      "direcao_tela": "esquerda",
+      "dimensoes": {
+        "width": 1218,
+        "height": 1292
+      },
+      "caixa_visivel": [
+        189,
+        69,
+        1001,
+        1257
+      ]
+    },
+    "assustado": {
+      "arquivo": "assustado.png",
+      "gesto": "Mãos para cima perto do rosto, corpo recuando",
+      "olhos": "Grandes e redondos",
+      "tons": [
+        "surpresa"
+      ],
+      "dimensoes": {
+        "width": 1218,
+        "height": 1292
+      },
+      "caixa_visivel": [
+        191,
+        66,
+        1001,
+        1245
+      ]
+    },
+    "bracos-abertos": {
+      "arquivo": "bracos-abertos.png",
+      "gesto": "Braços abertos apresentando o espaço ao redor",
+      "tons": [
+        "abertura",
+        "explicacao",
+        "enfase"
+      ],
+      "olhos": "Arcos felizes",
+      "dimensoes": {
+        "width": 1355,
+        "height": 1160
+      },
+      "caixa_visivel": [
+        73,
+        35,
+        1280,
+        1119
+      ]
+    },
+    "bracos-cruzados": {
+      "arquivo": "bracos-cruzados.png",
+      "gesto": "Braços cruzados no peito",
+      "olhos": "Estreitos, céticos",
+      "tons": [
+        "discordancia"
+      ],
+      "dimensoes": {
+        "width": 1218,
+        "height": 1292
+      },
+      "caixa_visivel": [
+        193,
+        66,
+        1001,
+        1257
+      ]
+    },
+    "cabeca-quente": {
+      "arquivo": "cabeca-quente.png",
+      "gesto": "Punhos fechados baixos; brilho âmbar localizado dentro do alto do capuz",
+      "olhos": "Angulares e irritados",
+      "tons": [
+        "discordancia",
+        "erro"
+      ],
+      "especial": true,
+      "dimensoes": {
+        "width": 1218,
+        "height": 1292
+      },
+      "caixa_visivel": [
+        187,
+        65,
+        1000,
+        1256
+      ]
+    },
+    "calma": {
+      "arquivo": "calma.png",
+      "gesto": "Palma à frente do peito, cotovelo baixo",
+      "olhos": "Fendas amarelas suaves",
+      "tons": [
+        "ressalva"
+      ],
+      "dimensoes": {
+        "width": 1218,
+        "height": 1292
+      },
+      "caixa_visivel": [
+        191,
+        69,
+        1000,
+        1255
+      ]
+    },
+    "chocado-silencio": {
+      "arquivo": "chocado-silencio.png",
+      "gesto": "Corpo imóvel e braços baixos com luvas abertas",
+      "olhos": "Pequenos quadrados luminosos",
+      "tons": [
+        "surpresa"
+      ],
+      "especial": true,
+      "dimensoes": {
+        "width": 1218,
+        "height": 1292
+      },
+      "caixa_visivel": [
+        189,
+        69,
+        1004,
+        1256
+      ]
+    },
+    "cochichando": {
+      "arquivo": "cochichando.png",
+      "gesto": "Mão do lado do rosto, como quem conta segredo",
+      "olhos": "Um aberto, outro piscando",
+      "tons": [
+        "bastidor"
+      ],
+      "dimensoes": {
+        "width": 1218,
+        "height": 1292
+      },
+      "caixa_visivel": [
+        178,
+        64,
+        975,
+        1254
+      ]
+    },
+    "comemorando": {
+      "arquivo": "comemorando.png",
+      "gesto": "Os dois punhos para cima",
+      "olhos": "Arcos felizes",
+      "tons": [
+        "vitoria"
+      ],
+      "dimensoes": {
+        "width": 1218,
+        "height": 1292
+      },
+      "caixa_visivel": [
+        142,
+        68,
+        1073,
+        1251
+      ]
+    },
+    "contando-historia": {
+      "arquivo": "contando-historia.png",
+      "gesto": "Palma apresenta um acontecimento ao lado e indicador da outra mão introduz o próximo",
+      "olhos": "Amarelos com brilhos estrelados de empolgação",
+      "tons": [
+        "explicacao",
+        "bastidor"
+      ],
+      "especial": true,
+      "dimensoes": {
+        "width": 1218,
+        "height": 1292
+      },
+      "caixa_visivel": [
+        159,
+        69,
+        1102,
+        1252
+      ]
+    },
+    "desconfiado": {
+      "arquivo": "desconfiado.png",
+      "gesto": "Mãos atrás do corpo; olhar lateral avaliando",
+      "olhos": "Assimétricos e céticos",
+      "tons": [
+        "pergunta",
+        "ressalva"
+      ],
+      "especial": true,
+      "dimensoes": {
+        "width": 1218,
+        "height": 1292
+      },
+      "caixa_visivel": [
+        192,
+        70,
+        996,
+        1245
+      ]
+    },
+    "detetive-chapeu": {
+      "arquivo": "detetive-chapeu.png",
+      "gesto": "Chapéu de detetive sobre o capuz, óculos quadrados claros e lupa erguida",
+      "olhos": "Amarelos sólidos luminosos, sem pupilas, boca ou nariz",
+      "tons": [
+        "bastidor",
+        "descoberta"
+      ],
+      "especial": true,
+      "dimensoes": {
+        "width": 1218,
+        "height": 1292
+      },
+      "caixa_visivel": [
+        207,
+        34,
+        985,
+        1225
+      ]
+    },
+    "detetive-pista": {
+      "arquivo": "detetive-pista.png",
+      "gesto": "Com chapéu e óculos quadrados claros, segura cartão de evidência e aponta para ele",
+      "olhos": "Amarelos luminosos",
+      "tons": [
+        "descoberta",
+        "explicacao"
+      ],
+      "especial": true,
+      "dimensoes": {
+        "width": 1218,
+        "height": 1292
+      },
+      "caixa_visivel": [
+        227,
+        13,
+        980,
+        1247
+      ]
+    },
+    "digitando": {
+      "arquivo": "digitando.png",
+      "gesto": "Mãos digitando em teclado diante do corpo",
+      "tons": [
+        "explicacao",
+        "base"
+      ],
+      "olhos": "Amarelos angulares, concentrados",
+      "dimensoes": {
+        "width": 1218,
+        "height": 1292
+      },
+      "caixa_visivel": [
+        191,
+        69,
+        999,
+        1255
+      ]
+    },
+    "emocionado": {
+      "arquivo": "emocionado.png",
+      "gesto": "Mãos sobre o peito sem cobrir emblema",
+      "olhos": "Amarelos brilhantes com pequenas lágrimas",
+      "tons": [
+        "tristeza",
+        "aprovacao"
+      ],
+      "especial": true,
+      "dimensoes": {
+        "width": 1218,
+        "height": 1292
+      },
+      "caixa_visivel": [
+        187,
+        68,
+        1003,
+        1254
+      ]
+    },
+    "esgotado": {
+      "arquivo": "esgotado.png",
+      "gesto": "Braços soltos e pendentes; luvas relaxadas",
+      "olhos": "Amarelos baixos, expressão cansada",
+      "tons": [
+        "erro",
+        "tristeza"
+      ],
+      "especial": true,
+      "dimensoes": {
+        "width": 1218,
+        "height": 1292
+      },
+      "caixa_visivel": [
+        191,
+        70,
+        1000,
+        1248
+      ]
+    },
+    "explicando": {
+      "arquivo": "explicando.png",
+      "gesto": "Palma aberta à direita da tela, como quem apresenta conceito",
+      "olhos": "Arcos felizes",
+      "tons": [
+        "explicacao"
+      ],
+      "direcao_tela": "direita",
+      "dimensoes": {
+        "width": 1218,
+        "height": 1292
+      },
+      "caixa_visivel": [
+        182,
+        68,
+        1097,
+        1254
+      ]
+    },
+    "explicando-b": {
+      "arquivo": "explicando-b.png",
+      "gesto": "Delimita uma caixa invisível com as mãos",
+      "olhos": "Amarelos angulares, focados",
+      "tons": [
+        "explicacao"
+      ],
+      "dimensoes": {
+        "width": 1218,
+        "height": 1292
+      },
+      "caixa_visivel": [
+        188,
+        66,
+        1002,
+        1256
+      ]
+    },
+    "explicando-centro": {
+      "arquivo": "explicando-centro.png",
+      "gesto": "Mãos abertas ao centro, em alturas diferentes",
+      "olhos": "Amarelos atentos",
+      "tons": [
+        "explicacao"
+      ],
+      "dimensoes": {
+        "width": 1218,
+        "height": 1292
+      },
+      "caixa_visivel": [
+        190,
+        68,
+        1001,
+        1256
+      ]
+    },
+    "facepalm": {
+      "arquivo": "facepalm.png",
+      "gesto": "Mão cobrindo o rosto, cabeça baixa",
+      "olhos": "Um encoberto e outro semicerrado",
+      "tons": [
+        "erro"
+      ],
+      "dimensoes": {
+        "width": 1218,
+        "height": 1292
+      },
+      "caixa_visivel": [
+        169,
+        67,
+        991,
+        1257
+      ]
+    },
+    "high-five": {
+      "arquivo": "high-five.png",
+      "gesto": "Palma aberta para o público, a outra mão na cintura",
+      "olhos": "Arcos felizes",
+      "tons": [
+        "vitoria",
+        "aprovacao"
+      ],
+      "dimensoes": {
+        "width": 1218,
+        "height": 1292
+      },
+      "caixa_visivel": [
+        143,
+        48,
+        1169,
+        1255
+      ]
+    },
+    "ideia": {
+      "arquivo": "ideia.png",
+      "gesto": "Indicador erguido junto à cabeça",
+      "olhos": "Arcos felizes",
+      "tons": [
+        "descoberta"
+      ],
+      "dimensoes": {
+        "width": 1218,
+        "height": 1292
+      },
+      "caixa_visivel": [
+        190,
+        67,
+        1001,
+        1257
+      ]
+    },
+    "investigativo": {
+      "arquivo": "investigativo.png",
+      "gesto": "Lupa diante do corpo, olhar atento",
+      "olhos": "Amarelos atentos e estreitos",
+      "tons": [
+        "bastidor",
+        "descoberta"
+      ],
+      "especial": true,
+      "dimensoes": {
+        "width": 1218,
+        "height": 1292
+      },
+      "caixa_visivel": [
+        201,
+        64,
+        996,
+        1243
+      ]
+    },
+    "joinha": {
+      "arquivo": "joinha.png",
+      "gesto": "Polegar para cima na frente do corpo",
+      "olhos": "Um quadrado amarelo e outro fechado em arco",
+      "tons": [
+        "aprovacao"
+      ],
+      "dimensoes": {
+        "width": 1218,
+        "height": 1292
+      },
+      "caixa_visivel": [
+        188,
+        66,
+        1001,
+        1257
+      ]
+    },
+    "julgando": {
+      "arquivo": "julgando.png",
+      "gesto": "Uma palma horizontal de veredito; outro braço baixo",
+      "olhos": "Estreitos e nivelados",
+      "tons": [
+        "opiniao",
+        "discordancia"
+      ],
+      "especial": true,
+      "dimensoes": {
+        "width": 1218,
+        "height": 1292
+      },
+      "caixa_visivel": [
+        197,
+        67,
+        1064,
+        1247
+      ]
+    },
+    "mao-na-cabeca": {
+      "arquivo": "mao-na-cabeca.png",
+      "gesto": "Uma mão apoiada no capuz",
+      "olhos": "Amarelos curvados para baixo",
+      "tons": [
+        "erro",
+        "ressalva"
+      ],
+      "dimensoes": {
+        "width": 1218,
+        "height": 1292
+      },
+      "caixa_visivel": [
+        177,
+        50,
+        1016,
+        1258
+      ]
+    },
+    "maos-na-cintura": {
+      "arquivo": "maos-na-cintura.png",
+      "gesto": "As duas mãos na cintura, peito para frente",
+      "olhos": "Determinados",
+      "tons": [
+        "opiniao",
+        "enfase"
+      ],
+      "dimensoes": {
+        "width": 1218,
+        "height": 1292
+      },
+      "caixa_visivel": [
+        189,
+        66,
+        1004,
+        1258
+      ]
+    },
+    "ombros": {
+      "arquivo": "ombros.png",
+      "gesto": "Braços abertos, palmas para cima, ombros erguidos",
+      "olhos": "Meio fechados, de tédio",
+      "tons": [
+        "pergunta",
+        "discordancia"
+      ],
+      "dimensoes": {
+        "width": 1218,
+        "height": 1292
+      },
+      "caixa_visivel": [
+        154,
+        68,
+        1064,
+        1257
+      ]
+    },
+    "parado": {
+      "arquivo": "parado.png",
+      "gesto": "Em pé, braços relaxados",
+      "olhos": "Amarelos luminosos de cantos arredondados",
+      "tons": [
+        "base",
+        "explicacao"
+      ],
+      "dimensoes": {
+        "width": 1218,
+        "height": 1292
+      },
+      "caixa_visivel": [
+        189,
+        69,
+        1002,
+        1258
+      ]
+    },
+    "pensando": {
+      "arquivo": "pensando.png",
+      "gesto": "Mão no queixo",
+      "olhos": "Amarelos semicerrados",
+      "tons": [
+        "pergunta"
+      ],
+      "dimensoes": {
+        "width": 1218,
+        "height": 1292
+      },
+      "caixa_visivel": [
+        191,
+        68,
+        999,
+        1258
+      ]
+    },
+    "pensando-b": {
+      "arquivo": "pensando-b.png",
+      "gesto": "Mão fechada junto ao rosto",
+      "olhos": "Amarelos assimétricos, um acompanhado de arco",
+      "tons": [
+        "pergunta"
+      ],
+      "dimensoes": {
+        "width": 1218,
+        "height": 1292
+      },
+      "caixa_visivel": [
+        183,
+        62,
+        969,
+        1226
+      ]
+    },
+    "rindo": {
+      "arquivo": "rindo.png",
+      "gesto": "Mãos na barriga, corpo inclinado para trás",
+      "olhos": "Arcos felizes inclinados",
+      "tons": [
+        "piada"
+      ],
+      "dimensoes": {
+        "width": 1218,
+        "height": 1292
+      },
+      "caixa_visivel": [
+        188,
+        79,
+        994,
+        1244
+      ]
+    },
+    "segurando-emocao": {
+      "arquivo": "segurando-emocao.png",
+      "gesto": "Uma mão no peito sem cobrir emblema; outra estendida com empatia",
+      "olhos": "Amarelos inclinados, empáticos",
+      "tons": [
+        "tristeza",
+        "ressalva"
+      ],
+      "especial": true,
+      "dimensoes": {
+        "width": 1218,
+        "height": 1292
+      },
+      "caixa_visivel": [
+        189,
+        67,
+        1019,
+        1258
+      ]
+    },
+    "triste": {
+      "arquivo": "triste.png",
+      "gesto": "Mãos unidas baixas, ombros caídos",
+      "olhos": "Amarelos inclinados para baixo",
+      "tons": [
+        "tristeza"
+      ],
+      "dimensoes": {
+        "width": 1218,
+        "height": 1292
+      },
+      "caixa_visivel": [
+        203,
+        83,
+        980,
+        1241
+      ]
+    }
+  },
+  "prancha": {
+    "arquivo": "../prancha-poses.png",
+    "ordem": "alfabetica",
+    "poses": 44
+  }
+}
