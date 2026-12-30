@@ -2,21 +2,162 @@
   "format_version": "1.0",
   "assets": [
     {
+      "id": "nox.roblox.modelo",
+      "name": "Nox-DiazAnimation.glb",
+      "kind": "character-rig-glb",
+      "path": "assets/personagens/nox/roblox/Nox-DiazAnimation.glb",
+      "mime_type": "model/gltf-binary",
+      "size_bytes": 4316520,
+      "git_blob_sha1": "94473434c00711bdcaa457e6846c47ebd5064789",
+      "source": "Modelo autoral Nox aprovado por Daniel Dias em 30/12/2026, seis malhas R6 derivadas de Forrf’s Rig Lite MIT; restante original. Pranchas e vídeo renderizados do modelo real.",
+      "rights": "creator-authorized-for-DiazAnimations; R6 base MIT, preserve LICENSE-FORRF.txt",
+      "status": "APPROVED_CANONICAL_3D_MODEL"
+    },
+    {
+      "id": "nox.roblox.fonte-blender",
+      "name": "Nox-DiazAnimation-Rig.blend",
+      "kind": "editable-character-rig",
+      "path": "assets/personagens/nox/roblox/Nox-DiazAnimation-Rig.blend",
+      "mime_type": "application/x-blender",
+      "size_bytes": 3408989,
+      "git_blob_sha1": "0bb8cb61f39cab6de42af9fb8d00cc576f1dff34",
+      "source": "Modelo autoral Nox aprovado por Daniel Dias em 30/12/2026, seis malhas R6 derivadas de Forrf’s Rig Lite MIT; restante original. Pranchas e vídeo renderizados do modelo real.",
+      "rights": "creator-authorized-for-DiazAnimations; R6 base MIT, preserve LICENSE-FORRF.txt",
+      "status": "APPROVED_CANONICAL_SOURCE"
+    },
+    {
+      "id": "nox.roblox.fonte-rebuild",
+      "name": "Nox-DiazAnimation-Fonte.zip",
+      "kind": "reproducible-source",
+      "path": "assets/personagens/nox/roblox/Nox-DiazAnimation-Fonte.zip",
+      "mime_type": "application/zip",
+      "size_bytes": 51744,
+      "git_blob_sha1": "430a79fd6609a022ac702955375ff1b0eb3b2a99",
+      "source": "Modelo autoral Nox aprovado por Daniel Dias em 30/12/2026, seis malhas R6 derivadas de Forrf’s Rig Lite MIT; restante original. Pranchas e vídeo renderizados do modelo real.",
+      "rights": "creator-authorized-for-DiazAnimations; R6 base MIT, preserve LICENSE-FORRF.txt",
+      "status": "APPROVED_REPRODUCIBLE_SOURCE"
+    },
+    {
       "id": "nox.roblox.prancha-visual",
-      "name": "prancha-visual.png",
+      "name": "prancha-visual.jpg",
       "kind": "character-turnaround-reference",
-      "path": "assets/personagens/nox/roblox/prancha-visual.png",
-      "mime_type": "image/png",
-      "size_bytes": 1698825,
-      "dimensions": {
-        "width": 1536,
-        "height": 1024
-      },
-      "git_blob_sha1": "69786d8dd8a4c6e06ff18f71cd22867ea6a1a2e4",
-      "source": "Arte original gerada e revisada para Daniel Dias em 30/12/2026, autorizada pelo criador como referência visual de Nox",
-      "rights": "creator-authorized-for-DiazAnimations",
+      "path": "assets/personagens/nox/roblox/prancha-visual.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 529013,
+      "git_blob_sha1": "53ae5a517c1a76737c48813e25e40f454b9b3eaf",
+      "source": "Modelo autoral Nox aprovado por Daniel Dias em 30/12/2026, seis malhas R6 derivadas de Forrf’s Rig Lite MIT; restante original. Pranchas e vídeo renderizados do modelo real.",
+      "rights": "creator-authorized-for-DiazAnimations; R6 base MIT, preserve LICENSE-FORRF.txt",
       "status": "APPROVED_CANONICAL_VISUAL_REFERENCE",
-      "scope": "six-view visual turnaround only; not a mesh, rig or animation"
+      "dimensions": {
+        "width": 1520,
+        "height": 1616
+      }
+    },
+    {
+      "id": "nox.roblox.prancha-expressoes",
+      "name": "prancha-expressoes.jpg",
+      "kind": "character-expression-reference",
+      "path": "assets/personagens/nox/roblox/prancha-expressoes.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 1467944,
+      "git_blob_sha1": "f825bf03fafa357bc07a648fa7d2ae09079ccf29",
+      "source": "Modelo autoral Nox aprovado por Daniel Dias em 30/12/2026, seis malhas R6 derivadas de Forrf’s Rig Lite MIT; restante original. Pranchas e vídeo renderizados do modelo real.",
+      "rights": "creator-authorized-for-DiazAnimations; R6 base MIT, preserve LICENSE-FORRF.txt",
+      "status": "APPROVED_EXPRESSION_REFERENCE",
+      "dimensions": {
+        "width": 2000,
+        "height": 2160
+      }
+    },
+    {
+      "id": "nox.roblox.demonstracao",
+      "name": "demonstracao.mp4",
+      "kind": "character-rig-motion-proof",
+      "path": "assets/personagens/nox/roblox/demonstracao.mp4",
+      "mime_type": "video/mp4",
+      "size_bytes": 1462001,
+      "git_blob_sha1": "72df742411ae06487ce68e9bd2cf2ea88a5d3c28",
+      "source": "Modelo autoral Nox aprovado por Daniel Dias em 30/12/2026, seis malhas R6 derivadas de Forrf’s Rig Lite MIT; restante original. Pranchas e vídeo renderizados do modelo real.",
+      "rights": "creator-authorized-for-DiazAnimations; R6 base MIT, preserve LICENSE-FORRF.txt",
+      "status": "VALIDATED_MOTION_PROOF",
+      "dimensions": {
+        "width": 480,
+        "height": 480
+      },
+      "duration_seconds": 5.5,
+      "has_audio": false
+    },
+    {
+      "id": "nox.roblox.controlador-face",
+      "name": "nox-face.mjs",
+      "kind": "parametric-face-controller",
+      "path": "assets/personagens/nox/roblox/nox-face.mjs",
+      "mime_type": "text/javascript",
+      "size_bytes": 8639,
+      "git_blob_sha1": "20b8f3e6dd6fbab214231cfcf228c878a9303701",
+      "source": "Modelo autoral Nox aprovado por Daniel Dias em 30/12/2026, seis malhas R6 derivadas de Forrf’s Rig Lite MIT; restante original. Pranchas e vídeo renderizados do modelo real.",
+      "rights": "creator-authorized-for-DiazAnimations; R6 base MIT, preserve LICENSE-FORRF.txt",
+      "status": "VALIDATED_CONTROLLER"
+    },
+    {
+      "id": "nox.roblox.controlador-rig",
+      "name": "nox-rig.mjs",
+      "kind": "rig-controller",
+      "path": "assets/personagens/nox/roblox/nox-rig.mjs",
+      "mime_type": "text/javascript",
+      "size_bytes": 8097,
+      "git_blob_sha1": "ec1cb49682b8d142a8a30db81056bf595910a36c",
+      "source": "Modelo autoral Nox aprovado por Daniel Dias em 30/12/2026, seis malhas R6 derivadas de Forrf’s Rig Lite MIT; restante original. Pranchas e vídeo renderizados do modelo real.",
+      "rights": "creator-authorized-for-DiazAnimations; R6 base MIT, preserve LICENSE-FORRF.txt",
+      "status": "VALIDATED_CONTROLLER"
+    },
+    {
+      "id": "nox.roblox.teste-controlador",
+      "name": "test-rig.mjs",
+      "kind": "rig-test",
+      "path": "assets/personagens/nox/roblox/test-rig.mjs",
+      "mime_type": "text/javascript",
+      "size_bytes": 3868,
+      "git_blob_sha1": "22c5483d867c20b56476786187a0c2c3dfa4d60b",
+      "source": "Modelo autoral Nox aprovado por Daniel Dias em 30/12/2026, seis malhas R6 derivadas de Forrf’s Rig Lite MIT; restante original. Pranchas e vídeo renderizados do modelo real.",
+      "rights": "creator-authorized-for-DiazAnimations; R6 base MIT, preserve LICENSE-FORRF.txt",
+      "status": "VALIDATION_SOURCE"
+    },
+    {
+      "id": "nox.roblox.teste-controlador-result",
+      "name": "controller-validation.json",
+      "kind": "rig-validation-report",
+      "path": "assets/personagens/nox/roblox/controller-validation.json",
+      "mime_type": "application/json",
+      "size_bytes": 401,
+      "git_blob_sha1": "0a0d592c18d3fe53b399bec95ccb87f2a14eff96",
+      "source": "Modelo autoral Nox aprovado por Daniel Dias em 30/12/2026, seis malhas R6 derivadas de Forrf’s Rig Lite MIT; restante original. Pranchas e vídeo renderizados do modelo real.",
+      "rights": "creator-authorized-for-DiazAnimations; R6 base MIT, preserve LICENSE-FORRF.txt",
+      "status": "VALIDATED_REPORT"
+    },
+    {
+      "id": "nox.roblox.teste-malha",
+      "name": "rig-validation.json",
+      "kind": "rig-validation-report",
+      "path": "assets/personagens/nox/roblox/rig-validation.json",
+      "mime_type": "application/json",
+      "size_bytes": 14038,
+      "git_blob_sha1": "4f20d7acdba3ee522b9f99ab82a9711def09b35b",
+      "source": "Modelo autoral Nox aprovado por Daniel Dias em 30/12/2026, seis malhas R6 derivadas de Forrf’s Rig Lite MIT; restante original. Pranchas e vídeo renderizados do modelo real.",
+      "rights": "creator-authorized-for-DiazAnimations; R6 base MIT, preserve LICENSE-FORRF.txt",
+      "status": "VALIDATED_REPORT"
+    },
+    {
+      "id": "nox.roblox.licenca-base",
+      "name": "LICENSE-FORRF.txt",
+      "kind": "license-notice",
+      "path": "assets/personagens/nox/roblox/LICENSE-FORRF.txt",
+      "mime_type": "text/plain",
+      "size_bytes": 1065,
+      "git_blob_sha1": "62eaaa1ae753d8539e56b213d1c0f6ffd6374495",
+      "source": "Forrf’s Rig Lite MIT, https://github.com/notforrf/ForrfsRigLite, commit 528fd1d4d24ea03a7a04cd4fbdee790454d260f7",
+      "rights": "creator-authorized-for-DiazAnimations; R6 base MIT, preserve LICENSE-FORRF.txt",
+      "status": "LICENSE_NOTICE"
     }
   ]
 }

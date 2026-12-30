@@ -1,0 +1,763 @@
+{
+  "rig": "NOX",
+  "bones": [
+    "Root",
+    "Pelvis",
+    "Torso",
+    "Head",
+    "EyeBeam_L",
+    "EyeBeam_R",
+    "MentalAnchor",
+    "Shoulder_L",
+    "Elbow_L",
+    "Wrist_L",
+    "EnergyHand_L",
+    "Grip_L",
+    "Shoulder_R",
+    "Elbow_R",
+    "Wrist_R",
+    "EnergyHand_R",
+    "Grip_R",
+    "ShieldAnchor",
+    "ChestAnchor",
+    "FusionAnchor",
+    "Hip_L",
+    "Knee_L",
+    "Ankle_L",
+    "EnergyFoot_L",
+    "FootContact_L",
+    "Hip_R",
+    "Knee_R",
+    "Ankle_R",
+    "EnergyFoot_R",
+    "FootContact_R"
+  ],
+  "mesh_count": 78,
+  "vertices": 21003,
+  "mesh_regions": [
+    {
+      "object": "NoxFaceMesh",
+      "region": "Head",
+      "verts": 517
+    },
+    {
+      "object": "Torso",
+      "region": "Torso",
+      "verts": 42
+    },
+    {
+      "object": "Left Arm",
+      "region": "Arm_L",
+      "verts": 423
+    },
+    {
+      "object": "Right Arm",
+      "region": "Arm_R",
+      "verts": 423
+    },
+    {
+      "object": "Left Leg",
+      "region": "Leg_L",
+      "verts": 423
+    },
+    {
+      "object": "Right Leg",
+      "region": "Leg_R",
+      "verts": 423
+    },
+    {
+      "object": "Streetwear | corpo jaqueta",
+      "region": "Torso",
+      "verts": 480
+    },
+    {
+      "object": "Jaqueta | barra roxa 2.09",
+      "region": "Torso",
+      "verts": 490
+    },
+    {
+      "object": "Jaqueta | barra roxa 2.16",
+      "region": "Torso",
+      "verts": 490
+    },
+    {
+      "object": "Jaqueta | zip central",
+      "region": "Torso",
+      "verts": 30
+    },
+    {
+      "object": "Jaqueta | zip central luz",
+      "region": "Torso",
+      "verts": 30
+    },
+    {
+      "object": "Gola esportiva 0",
+      "region": "Torso",
+      "verts": 650
+    },
+    {
+      "object": "Gola esportiva 1",
+      "region": "Torso",
+      "verts": 650
+    },
+    {
+      "object": "Gola esportiva 2",
+      "region": "Torso",
+      "verts": 650
+    },
+    {
+      "object": "Cordão Nox",
+      "region": "Torso",
+      "verts": 30
+    },
+    {
+      "object": "Pingente Nox triangular",
+      "region": "Torso",
+      "verts": 40
+    },
+    {
+      "object": "Streetwear | manga -1",
+      "region": "Arm_L",
+      "verts": 384
+    },
+    {
+      "object": "Manga | acabamento roxo -12.47",
+      "region": "Arm_L",
+      "verts": 490
+    },
+    {
+      "object": "Manga | acabamento roxo -12.55",
+      "region": "Arm_L",
+      "verts": 490
+    },
+    {
+      "object": "Manga | friso energia -1",
+      "region": "Arm_L",
+      "verts": 490
+    },
+    {
+      "object": "Manga | faixa cromática -1",
+      "region": "Arm_L",
+      "verts": 144
+    },
+    {
+      "object": "Streetwear | manga 1",
+      "region": "Arm_R",
+      "verts": 384
+    },
+    {
+      "object": "Manga | acabamento roxo 12.47",
+      "region": "Arm_R",
+      "verts": 490
+    },
+    {
+      "object": "Manga | acabamento roxo 12.55",
+      "region": "Arm_R",
+      "verts": 490
+    },
+    {
+      "object": "Manga | friso energia 1",
+      "region": "Arm_R",
+      "verts": 490
+    },
+    {
+      "object": "Manga | faixa cromática 1",
+      "region": "Arm_R",
+      "verts": 144
+    },
+    {
+      "object": "Jeans | perna -1",
+      "region": "Leg_L",
+      "verts": 432
+    },
+    {
+      "object": "Tênis | sola -1",
+      "region": "Leg_L",
+      "verts": 192
+    },
+    {
+      "object": "Tênis | corpo -1",
+      "region": "Leg_L",
+      "verts": 192
+    },
+    {
+      "object": "Tênis | biqueira -1",
+      "region": "Leg_L",
+      "verts": 40
+    },
+    {
+      "object": "Tênis | cadarço -10",
+      "region": "Leg_L",
+      "verts": 20
+    },
+    {
+      "object": "Tênis | cadarço -11",
+      "region": "Leg_L",
+      "verts": 20
+    },
+    {
+      "object": "Tênis | cadarço -12",
+      "region": "Leg_L",
+      "verts": 20
+    },
+    {
+      "object": "Tênis | vivo de cor -1",
+      "region": "Leg_L",
+      "verts": 30
+    },
+    {
+      "object": "Tênis | filete roxo -1",
+      "region": "Leg_L",
+      "verts": 490
+    },
+    {
+      "object": "Jeans | perna 1",
+      "region": "Leg_R",
+      "verts": 432
+    },
+    {
+      "object": "Tênis | sola 1",
+      "region": "Leg_R",
+      "verts": 192
+    },
+    {
+      "object": "Tênis | corpo 1",
+      "region": "Leg_R",
+      "verts": 192
+    },
+    {
+      "object": "Tênis | biqueira 1",
+      "region": "Leg_R",
+      "verts": 40
+    },
+    {
+      "object": "Tênis | cadarço 10",
+      "region": "Leg_R",
+      "verts": 20
+    },
+    {
+      "object": "Tênis | cadarço 11",
+      "region": "Leg_R",
+      "verts": 20
+    },
+    {
+      "object": "Tênis | cadarço 12",
+      "region": "Leg_R",
+      "verts": 20
+    },
+    {
+      "object": "Tênis | vivo de cor 1",
+      "region": "Leg_R",
+      "verts": 30
+    },
+    {
+      "object": "Tênis | filete roxo 1",
+      "region": "Leg_R",
+      "verts": 490
+    },
+    {
+      "object": "Hair | continuous scalp",
+      "region": "Head",
+      "verts": 1216
+    },
+    {
+      "object": "Hair | flowing nape 0",
+      "region": "Head",
+      "verts": 216
+    },
+    {
+      "object": "Hair | flowing nape 1",
+      "region": "Head",
+      "verts": 216
+    },
+    {
+      "object": "Hair | flowing nape 2",
+      "region": "Head",
+      "verts": 216
+    },
+    {
+      "object": "Hair | flowing nape 3",
+      "region": "Head",
+      "verts": 216
+    },
+    {
+      "object": "Hair | flowing nape 4",
+      "region": "Head",
+      "verts": 216
+    },
+    {
+      "object": "Hair | flowing nape 5",
+      "region": "Head",
+      "verts": 216
+    },
+    {
+      "object": "Hair | flowing nape 6",
+      "region": "Head",
+      "verts": 216
+    },
+    {
+      "object": "Hair | flowing nape 7",
+      "region": "Head",
+      "verts": 216
+    },
+    {
+      "object": "Hair | flowing nape 8",
+      "region": "Head",
+      "verts": 216
+    },
+    {
+      "object": "Hair | flowing nape 9",
+      "region": "Head",
+      "verts": 216
+    },
+    {
+      "object": "Hair | flowing nape 10",
+      "region": "Head",
+      "verts": 216
+    },
+    {
+      "object": "Hair | temple -1.0",
+      "region": "Head",
+      "verts": 216
+    },
+    {
+      "object": "Hair | temple -1.1",
+      "region": "Head",
+      "verts": 216
+    },
+    {
+      "object": "Hair | temple -1.2",
+      "region": "Head",
+      "verts": 216
+    },
+    {
+      "object": "Hair | temple -1.3",
+      "region": "Head",
+      "verts": 216
+    },
+    {
+      "object": "Hair | temple 1.0",
+      "region": "Head",
+      "verts": 216
+    },
+    {
+      "object": "Hair | temple 1.1",
+      "region": "Head",
+      "verts": 216
+    },
+    {
+      "object": "Hair | temple 1.2",
+      "region": "Head",
+      "verts": 216
+    },
+    {
+      "object": "Hair | temple 1.3",
+      "region": "Head",
+      "verts": 216
+    },
+    {
+      "object": "Hair | swept fringe 0",
+      "region": "Head",
+      "verts": 216
+    },
+    {
+      "object": "Hair | swept fringe 1",
+      "region": "Head",
+      "verts": 216
+    },
+    {
+      "object": "Hair | swept fringe 2",
+      "region": "Head",
+      "verts": 216
+    },
+    {
+      "object": "Hair | swept fringe 3",
+      "region": "Head",
+      "verts": 216
+    },
+    {
+      "object": "Hair | swept fringe 4",
+      "region": "Head",
+      "verts": 216
+    },
+    {
+      "object": "Hair | swept fringe 5",
+      "region": "Head",
+      "verts": 216
+    },
+    {
+      "object": "Hair | swept fringe 6",
+      "region": "Head",
+      "verts": 216
+    },
+    {
+      "object": "Hair | swept fringe 7",
+      "region": "Head",
+      "verts": 216
+    },
+    {
+      "object": "Hair | crown flow 0",
+      "region": "Head",
+      "verts": 216
+    },
+    {
+      "object": "Hair | crown flow 1",
+      "region": "Head",
+      "verts": 216
+    },
+    {
+      "object": "Hair | crown flow 2",
+      "region": "Head",
+      "verts": 216
+    },
+    {
+      "object": "Hair | crown flow 3",
+      "region": "Head",
+      "verts": 216
+    },
+    {
+      "object": "Hair | crown flow 4",
+      "region": "Head",
+      "verts": 216
+    },
+    {
+      "object": "Hair | crown flow 5",
+      "region": "Head",
+      "verts": 216
+    }
+  ],
+  "hair": [
+    {
+      "name": "Hair | flowing nape 0",
+      "root_vertices": 36,
+      "targets": [
+        "WindX",
+        "WindY",
+        "Spike"
+      ],
+      "phase": 0.0
+    },
+    {
+      "name": "Hair | flowing nape 1",
+      "root_vertices": 36,
+      "targets": [
+        "WindX",
+        "WindY",
+        "Spike"
+      ],
+      "phase": 0.19
+    },
+    {
+      "name": "Hair | flowing nape 2",
+      "root_vertices": 36,
+      "targets": [
+        "WindX",
+        "WindY",
+        "Spike"
+      ],
+      "phase": 0.38
+    },
+    {
+      "name": "Hair | flowing nape 3",
+      "root_vertices": 36,
+      "targets": [
+        "WindX",
+        "WindY",
+        "Spike"
+      ],
+      "phase": 0.5700000000000001
+    },
+    {
+      "name": "Hair | flowing nape 4",
+      "root_vertices": 36,
+      "targets": [
+        "WindX",
+        "WindY",
+        "Spike"
+      ],
+      "phase": 0.76
+    },
+    {
+      "name": "Hair | flowing nape 5",
+      "root_vertices": 36,
+      "targets": [
+        "WindX",
+        "WindY",
+        "Spike"
+      ],
+      "phase": 0.95
+    },
+    {
+      "name": "Hair | flowing nape 6",
+      "root_vertices": 36,
+      "targets": [
+        "WindX",
+        "WindY",
+        "Spike"
+      ],
+      "phase": 1.1400000000000001
+    },
+    {
+      "name": "Hair | flowing nape 7",
+      "root_vertices": 36,
+      "targets": [
+        "WindX",
+        "WindY",
+        "Spike"
+      ],
+      "phase": 1.33
+    },
+    {
+      "name": "Hair | flowing nape 8",
+      "root_vertices": 36,
+      "targets": [
+        "WindX",
+        "WindY",
+        "Spike"
+      ],
+      "phase": 1.52
+    },
+    {
+      "name": "Hair | flowing nape 9",
+      "root_vertices": 36,
+      "targets": [
+        "WindX",
+        "WindY",
+        "Spike"
+      ],
+      "phase": 1.71
+    },
+    {
+      "name": "Hair | flowing nape 10",
+      "root_vertices": 36,
+      "targets": [
+        "WindX",
+        "WindY",
+        "Spike"
+      ],
+      "phase": 1.9
+    },
+    {
+      "name": "Hair | temple -1.0",
+      "root_vertices": 36,
+      "targets": [
+        "WindX",
+        "WindY",
+        "Spike"
+      ],
+      "phase": 2.09
+    },
+    {
+      "name": "Hair | temple -1.1",
+      "root_vertices": 36,
+      "targets": [
+        "WindX",
+        "WindY",
+        "Spike"
+      ],
+      "phase": 2.2800000000000002
+    },
+    {
+      "name": "Hair | temple -1.2",
+      "root_vertices": 36,
+      "targets": [
+        "WindX",
+        "WindY",
+        "Spike"
+      ],
+      "phase": 2.47
+    },
+    {
+      "name": "Hair | temple -1.3",
+      "root_vertices": 36,
+      "targets": [
+        "WindX",
+        "WindY",
+        "Spike"
+      ],
+      "phase": 2.66
+    },
+    {
+      "name": "Hair | temple 1.0",
+      "root_vertices": 36,
+      "targets": [
+        "WindX",
+        "WindY",
+        "Spike"
+      ],
+      "phase": 2.85
+    },
+    {
+      "name": "Hair | temple 1.1",
+      "root_vertices": 36,
+      "targets": [
+        "WindX",
+        "WindY",
+        "Spike"
+      ],
+      "phase": 3.04
+    },
+    {
+      "name": "Hair | temple 1.2",
+      "root_vertices": 36,
+      "targets": [
+        "WindX",
+        "WindY",
+        "Spike"
+      ],
+      "phase": 3.23
+    },
+    {
+      "name": "Hair | temple 1.3",
+      "root_vertices": 36,
+      "targets": [
+        "WindX",
+        "WindY",
+        "Spike"
+      ],
+      "phase": 3.42
+    },
+    {
+      "name": "Hair | swept fringe 0",
+      "root_vertices": 36,
+      "targets": [
+        "WindX",
+        "WindY",
+        "Spike"
+      ],
+      "phase": 3.61
+    },
+    {
+      "name": "Hair | swept fringe 1",
+      "root_vertices": 36,
+      "targets": [
+        "WindX",
+        "WindY",
+        "Spike"
+      ],
+      "phase": 3.8
+    },
+    {
+      "name": "Hair | swept fringe 2",
+      "root_vertices": 36,
+      "targets": [
+        "WindX",
+        "WindY",
+        "Spike"
+      ],
+      "phase": 3.99
+    },
+    {
+      "name": "Hair | swept fringe 3",
+      "root_vertices": 36,
+      "targets": [
+        "WindX",
+        "WindY",
+        "Spike"
+      ],
+      "phase": 4.18
+    },
+    {
+      "name": "Hair | swept fringe 4",
+      "root_vertices": 36,
+      "targets": [
+        "WindX",
+        "WindY",
+        "Spike"
+      ],
+      "phase": 4.37
+    },
+    {
+      "name": "Hair | swept fringe 5",
+      "root_vertices": 36,
+      "targets": [
+        "WindX",
+        "WindY",
+        "Spike"
+      ],
+      "phase": 4.5600000000000005
+    },
+    {
+      "name": "Hair | swept fringe 6",
+      "root_vertices": 36,
+      "targets": [
+        "WindX",
+        "WindY",
+        "Spike"
+      ],
+      "phase": 4.75
+    },
+    {
+      "name": "Hair | swept fringe 7",
+      "root_vertices": 36,
+      "targets": [
+        "WindX",
+        "WindY",
+        "Spike"
+      ],
+      "phase": 4.94
+    },
+    {
+      "name": "Hair | crown flow 0",
+      "root_vertices": 36,
+      "targets": [
+        "WindX",
+        "WindY",
+        "Spike"
+      ],
+      "phase": 5.13
+    },
+    {
+      "name": "Hair | crown flow 1",
+      "root_vertices": 36,
+      "targets": [
+        "WindX",
+        "WindY",
+        "Spike"
+      ],
+      "phase": 5.32
+    },
+    {
+      "name": "Hair | crown flow 2",
+      "root_vertices": 36,
+      "targets": [
+        "WindX",
+        "WindY",
+        "Spike"
+      ],
+      "phase": 5.51
+    },
+    {
+      "name": "Hair | crown flow 3",
+      "root_vertices": 36,
+      "targets": [
+        "WindX",
+        "WindY",
+        "Spike"
+      ],
+      "phase": 5.7
+    },
+    {
+      "name": "Hair | crown flow 4",
+      "root_vertices": 36,
+      "targets": [
+        "WindX",
+        "WindY",
+        "Spike"
+      ],
+      "phase": 5.89
+    },
+    {
+      "name": "Hair | crown flow 5",
+      "root_vertices": 36,
+      "targets": [
+        "WindX",
+        "WindY",
+        "Spike"
+      ],
+      "phase": 6.08
+    }
+  ],
+  "face": "16 presets with independent parametric controls",
+  "no_hood": true
+}
