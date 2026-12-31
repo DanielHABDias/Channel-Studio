@@ -6,3 +6,6 @@ Teste próprio com um pedido HTTP que se transforma em resposta. Verificar se o 
 Na adaptação, acompanhar o mesmo valor desde a linha destacada até o cartão de resposta. Manter o valor legível enquanto a moldura muda de forma e conferir se a ligação dispensa um corte.
 
 Crédito a Handbook Academy. Usar apenas como inspiração para composição própria. Excluir logotipos, textos e mídia do Reel da entrega.
+
+## Miniaturas próprias
+[Direção, gerador e exemplo aprovado](thumbnail.md). O visual de capas usa a composição própria do DiazCode, não a estrutura de vídeos do Handbook Academy.

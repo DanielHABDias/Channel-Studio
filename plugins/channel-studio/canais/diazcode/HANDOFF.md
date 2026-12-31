@@ -1,4 +1,4 @@
-# Planejamento 2027
-Nome provisório escolhido. Sem produção iniciada.
+# DiazCode — direção vigente
+Canal educativo global de programação e IA. Idioma original inglês com voz clonada autorizada do Daniel; dublagem adicional PT-BR revisada quando disponível. Código, termos técnicos e tecnologias em inglês; localizar copy quando necessário. [Contexto canônico](diazcode_contexto.md) contém os três pilares (desenvolvimento, IA, projetos reais), públicos/pré-requisitos, didática, formato dos vídeos e som. Professor objetivo, exemplos e demonstrações verificáveis; títulos com promessa forte de ensino simples, descoberta ou façanha real. Shorts independentes sem obrigação de cortes dos longos.
 
-Identidade do mascote Nox 2D consolidada; consultar [acervo e catálogo](assets/brand/nox/README.md). Nenhuma produção de vídeo nem publicação iniciada.
+[Identidade visual](identidade/README.md) e [acervo do Nox 2D](assets/brand/nox/README.md): motion design contínuo e didático, IDE legível, ritmo de leitura, Nox recorrente onde ajuda a narrativa e sem espelhar. O Nox é obrigatório apenas nas capas do gerador DiazCode. [Miniaturas aprovadas](referencias/thumbnail.md): compositor próprio parametrizado com Nox, ícones tridimensionais estilizados, cenário escurecido e texto curto opcional; revisar a promessa/título e a leitura no celular antes de entregar. [Foto e banner](assets/brand/youtube/README.md) no acervo de identidade. Sem publicação autorizada.
